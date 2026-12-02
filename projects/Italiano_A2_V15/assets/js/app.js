@@ -93,7 +93,7 @@
     return reflective(v, ['o','i','a','amo','ate','ano'].map(e => stem+e));
   }
   function futureStem(v) {
-    const irregular = {andare:'andr',avere:'avr',dare:'dar',dire:'dir',dovere:'dovr',essere:'sar',fare:'far',mangiare:'manger',potere:'potr',vedere:'vedr',venire:'verr',stare:'star',rimanere:'rimarr',bere:'berr',vivere:'vivr',volere:'vorr'};
+    const irregular = {andare:'andr',avere:'avr',dare:'dar',dire:'dir',dovere:'dovr',essere:'sar',fare:'far',mangiare:'manger',potere:'potr',sapere:'sapr',vedere:'vedr',venire:'verr',stare:'star',rimanere:'rimarr',bere:'berr',vivere:'vivr',volere:'vorr'};
     if (irregular[v.id]) return irregular[v.id];
     if (v.id === 'esserci') return 'sar';
     const inf = baseInf(v), root = inf.slice(0, -3);
@@ -111,6 +111,14 @@
     return reflective(v, f);
   }
   const SUBJ = {
+    // Forme verificate per verbi già presenti nella biblioteca (precedentemente prive del congiuntivo).
+    condizionare:['condizioni','condizioni','condizioni','condizioniamo','condizioniate','condizionino'],
+    dividere:['divida','divida','divida','dividiamo','dividiate','dividano'],
+    emigrare:['emigri','emigri','emigri','emigriamo','emigriate','emigrino'],
+    formare:['formi','formi','formi','formiamo','formiate','formino'],
+    mettere:['metta','metta','metta','mettiamo','mettiate','mettano'],
+    riprendere:['riprenda','riprenda','riprenda','riprendiamo','riprendiate','riprendano'],
+    sapere:['sappia','sappia','sappia','sappiamo','sappiate','sappiano'],
     // Lezione 14: forme necessarie anche per l'imperativo e il congiuntivo.
     camminare:['cammini','cammini','cammini','camminiamo','camminiate','camminino'],
     ringraziare:['ringrazi','ringrazi','ringrazi','ringraziamo','ringraziate','ringrazino'],
@@ -205,6 +213,28 @@
     proseguire:['prosegua','prosegua','prosegua','proseguiamo','proseguiate','proseguano'],
     rispondere:['risponda','risponda','risponda','rispondiamo','rispondiate','rispondano'],
     restituire:['restituisca','restituisca','restituisca','restituiamo','restituiate','restituiscano'],
+    pensare:["pensi","pensi","pensi","pensiamo","pensiate","pensino"],
+    inserire:["inserisca","inserisca","inserisca","inseriamo","inseriate","inseriscano"],
+    stendere:["stenda","stenda","stenda","stendiamo","stendiate","stendano"],
+    emozionarsi:["emozioni","emozioni","emozioni","emozioniamo","emozioniate","emozionino"],
+    annoiarsi:["annoi","annoi","annoi","annoiamo","annoiate","annoino"],
+    vergognarsi:["vergogni","vergogni","vergogni","vergogniamo","vergogniate","vergognino"],
+    divertirsi:["diverta","diverta","diverta","divertiamo","divertiate","divertano"],
+    innamorarsi:["innamori","innamori","innamori","innamoriamo","innamoriate","innamorino"],
+    rubare:["rubi","rubi","rubi","rubiamo","rubiate","rubino"],
+    togliere:["tolga","tolga","tolga","togliamo","togliate","tolgano"],
+    stringere:["stringa","stringa","stringa","stringiamo","stringiate","stringano"],
+    respirare:["respiri","respiri","respiri","respiriamo","respiriate","respirino"],
+    smettere:["smetta","smetta","smetta","smettiamo","smettiate","smettano"],
+    sognare:["sogni","sogni","sogni","sogniamo","sogniate","sognino"],
+    rispettare:["rispetti","rispetti","rispetti","rispettiamo","rispettiate","rispettino"],
+    gettare:["getti","getti","getti","gettiamo","gettiate","gettino"],
+    oltrepassare:["oltrepassi","oltrepassi","oltrepassi","oltrepassiamo","oltrepassiate","oltrepassino"],
+    disconnettere:["disconnetta","disconnetta","disconnetta","disconnettiamo","disconnettiate","disconnettano"],
+    bloccare:["blocchi","blocchi","blocchi","blocchiamo","blocchiate","blocchino"],
+    riavviare:["riavvii","riavvii","riavvii","riavviamo","riavviate","riavviino"],
+    sospendere:["sospenda","sospenda","sospenda","sospendiamo","sospendiate","sospendano"],
+    rallentare:["rallenti","rallenti","rallenti","rallentiamo","rallentiate","rallentino"],
     // Verbi inseriti con la Lezione 15: forme verificate per la navigazione nell’Armadio.
     incamminarsi:["incammini", "incammini", "incammini", "incamminiamo", "incamminiate", "incamminino"],
     stendersi:["stenda", "stenda", "stenda", "stendiamo", "stendiate", "stendano"],
@@ -273,6 +303,7 @@
   }
   function imperativo(v) {
     const irregular = {
+      sapere:['—','sappi','sappia','sappiamo','sappiate','sappiano'],
       essere:['—','sii','sia','siamo','siate','siano'],
       avere:['—','abbi','abbia','abbiamo','abbiate','abbiano'],
       andare:['—','va’ / vai','vada','andiamo','andate','vadano'],
@@ -282,7 +313,16 @@
       venire:['—','vieni','venga','veniamo','venite','vengano'],
       chiamarsi:['—','chiamati','si chiami','chiamiamoci','chiamatevi','si chiamino'],
       lavarsi:['—','lavati','si lavi','laviamoci','lavatevi','si lavino'],
-      stare:['—','sta’ / stai','stia','stiamo','state','stiano']
+      stare:['—','sta’ / stai','stia','stiamo','state','stiano'],
+      arrabbiarsi:["—","arrabbiati","si arrabbi","arrabbiamoci","arrabbiatevi","si arrabbino"],
+      emozionarsi:["—","emozionati","si emozioni","emozioniamoci","emozionatevi","si emozionino"],
+      annoiarsi:["—","annoiati","si annoi","annoiamoci","annoiatevi","si annoino"],
+      vergognarsi:["—","vergognati","si vergogni","vergogniamoci","vergognatevi","si vergognino"],
+      divertirsi:["—","divertiti","si diverta","divertiamoci","divertitevi","si divertano"],
+      innamorarsi:["—","innamorati","si innamori","innamoriamoci","innamoratevi","si innamorino"],
+      preoccuparsi:["—","preoccupati","si preoccupi","preoccupiamoci","preoccupatevi","si preoccupino"],
+      spaventarsi:["—","spaventati","si spaventi","spaventiamoci","spaventatevi","si spaventino"],
+      stendersi:["—","stenditi","si stenda","stendiamoci","stendetevi","si stendano"]
     };
     if(irregular[v.id])return irregular[v.id];
     if(['esserci','nascere','piacere','volere','dovere','potere'].includes(v.id))return null;
@@ -333,7 +373,7 @@
     const rows=f.map((form,i)=>`<tr><td>${t.labels ? t.labels[i] : (isSubj ? 'che ' : '')+PERSONE[i]}</td><td>${form}</td></tr>`).join('');
     return `<section class="tense-box" data-tense="${t.id}"><header class="tense-head"><div><strong>${t.titolo}</strong></div><span class="level-tag level-${t.livello}">${t.livello}</span></header><table class="tense-table"><tbody>${rows}</tbody></table></section>`;
   }
-  const VERBI_AGGIUNTI_V13 = new Set(['addormentare','addormentarsi','andarsene','salire','svegliarsi','alzarsi','pettinarsi','vestirsi','conoscersi','incontrarsi','spostarsi','trovarsi','riposarsi','ferirsi','vomitare','rimettere','perdere','ridere','guardare','trasferirsi','sposarsi','pagare','organizzare','difendere','lavare','vestire','alzare','sedersi','pettinare','iscriversi','convincersi','truccarsi','informarsi','sbagliarsi','riunirsi','organizzarsi','curare','curarsi','guardarsi','fermare','fermarsi','colpire','colpirsi','tagliare','tagliarsi','perdersi','dimenticare','dimenticarsi','preparare','prepararsi','mettersi','ammalarsi','licenziarsi','aspettare','entrare','piangere','farsi','diplomarsi','arrabbiarsi','accorgersi','licenziare']);
+  const VERBI_AGGIUNTI_V13 = new Set(["accendere","aiutare","arrestare","asciugare","asciugarsi","attraversare","cenare","compiere","comprare","coniugare","correre","corrispondere","diventare","durare","incontrare","insegnare","iscrivere","laurearsi","ottenere","proteggere","pulire","radersi","recitare","ricevere","ricominciare","salvare","scegliere","scivolare","sedere","seguire","sorridere","sostenere","sottolineare","spendere","superare","svegliare","trasformare","vedersi",'addormentare','addormentarsi','andarsene','salire','svegliarsi','alzarsi','pettinarsi','vestirsi','conoscersi','incontrarsi','spostarsi','trovarsi','riposarsi','ferirsi','vomitare','rimettere','perdere','ridere','guardare','trasferirsi','sposarsi','pagare','organizzare','difendere','lavare','vestire','alzare','sedersi','pettinare','iscriversi','convincersi','truccarsi','informarsi','sbagliarsi','riunirsi','organizzarsi','curare','curarsi','guardarsi','fermare','fermarsi','colpire','colpirsi','tagliare','tagliarsi','perdersi','dimenticare','dimenticarsi','preparare','prepararsi','mettersi','ammalarsi','licenziarsi','aspettare','entrare','piangere','farsi','diplomarsi','arrabbiarsi','accorgersi','licenziare']);
   function renderVerb(v) {
     if (v.id === 'andarsene') {
       byId('verb-details').innerHTML = `<div class="card"><h2>Andarsene</h2><p class="verb-meaning"><strong>Significato:</strong> Andare via; allontanarsi da un luogo. È un verbo pronominale, non un riflessivo in senso stretto.</p><div class="scrollbox"><table class="table"><thead><tr><th>Persona</th><th>Presente</th><th>Passato prossimo</th></tr></thead><tbody>${['me ne vado','te ne vai','se ne va','ce ne andiamo','ve ne andate','se ne vanno'].map((s,i)=>`<tr><td>${PERSONE[i]}</td><td>${s}</td><td>${['me ne sono andato/a','te ne sei andato/a','se ne è andato/a','ce ne siamo andati/e','ve ne siete andati/e','se ne sono andati/e'][i]}</td></tr>`).join('')}</tbody></table></div><p class="small muted">Le forme qui riportate sono limitate ai tempi necessari al ripasso della Lezione 07.</p></div>`;

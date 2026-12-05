@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com https://*.firebaseio.com; style-src 'self' 'unsafe-inline'; img-src 'self' https://googleusercontent.com https://*.googleusercontent.com data:; connect-src 'self' https://*.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com https://*.firebaseapp.com https://www.gstatic.com https://accounts.google.com https://apis.google.com; frame-src https://*.firebaseapp.com https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TeamMates</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="home auth-pending">
+<header><div class="header-inner"><a href="index.html" class="logo"><img class="icon" src="img/brand.svg" alt=""><span>Team<em>Mates</em><small>Tu punto de encuentro deportivo</small></span></a><nav aria-label="Navegación"><a class="nav-link" href="index.html"><img class="icon" src="img/home.svg" alt=""> Inicio</a><a class="nav-link" href="index.html#faqs"><img class="icon" src="img/faq.svg" alt=""> FAQ</a><a class="nav-link" id="nav-profile" href="index.html"><img class="icon" src="img/profile.svg" alt=""> <span>Iniciar sesión</span></a><div id="user-nav" class="hidden"><a href="profile.html" class="user-chip"><img id="nav-avatar" class="avatar" alt=""><span id="nav-name"></span></a></div></nav></div></header><main class="container home-container"><div id="public-view" class="hidden"><section class="hero"><div class="hero-copy"><h1>¿Falta uno para<br><em>el partido?</em></h1><p>Creá tu evento deportivo, organizá tu partido, completá el equipo o postulate como refuerzo para ser ese compañero que falta.</p></div></section><div class="disciplines"><span>⚽</span><span>🏐</span><span>🏀</span><span>🎾</span><span>🏃</span><p>Para todas las disciplinas </p></div><section class="features" aria-label="Qué podés hacer"><article class="feature"><img class="icon" src="img/create.svg" alt=""><strong>Creá tu partido o evento</strong><span>Organizá tu partido y compartí el enlace con tu equipo.</span></article><article class="feature"><img class="icon" src="img/confirm.svg" alt=""><strong>Confirmá tu asistencia</strong><span>Abrí el enlace del evento y confirmá que vas a jugar.</span></article><article class="feature"><img class="icon" src="img/sub.svg" alt=""><strong>Postulate como refuerzo</strong><span>Encontrá partidos que buscan al compañero que falta.</span></article></section><div class="public-info-notes"><aside class="share-note"><img class="icon" src="img/link.svg" alt=""> <span><strong>Compartí el enlace del evento</strong><br>Invitá a tu grupo por el medio que prefieras y organizá las confirmaciones desde TeamMates.</span></aside><section id="login-view" class="card share-note"><img class="icon" src="img/google.svg" alt="Google"><p>Para utilizar las funciones de TeamMates, necesitás iniciar sesión con tu cuenta de Google. Para hacerlo, seleccioná «Iniciar sesión» en la parte superior de esta página.</p></section><a class="share-note faq-link" href="faq.html"><img class="icon" src="img/faq.svg" alt=""><span>En nuestra sección de <strong>preguntas frecuentes</strong> encontrarás todos los detalles sobre el funcionamiento de TeamMates.</span></a></div></div>    <!-- Vista Autenticado -->
+    <section id="app-view" class="hidden">
+      <div class="dashboard-actions">
+        <button id="btn-gps" class="btn btn-outline">Buscar eventos cercanos</button>
+        <button id="btn-open-create" class="btn btn-primary">+ Crear partido o evento</button>
+      </div>
+
+      <h2 class="dashboard-title">Mis partidos y eventos activos</h2><div id="my-matches"></div><h2 class="dashboard-title">Mis refuerzos aceptados</h2><div id="accepted-matches"></div><h2 class="dashboard-title">Buscar eventos cercanos</h2><div class="search-selectors"><select id="filter-sport" aria-label="Deporte" required><option value="">Seleccioná un deporte</option></select>
+        <select id="search-radius" aria-label="Radio de búsqueda"><option value="5">Hasta 5 km</option><option value="10">Hasta 10 km</option><option value="15">Hasta 15 km</option></select>
+      </div>
+
+      <p id="search-status" class="muted" role="status"></p><div id="matches-list"></div>
+    </section>
+<section id="faqs" class="faq-section card hidden"></section><footer>TeamMates · Tu punto de encuentro deportivo</footer></main>
+
+  <!-- Modal Crear Partido -->
+  <div id="create-modal" class="modal hidden">
+    <div class="modal-content">
+      <div class="flex-between" style="margin-bottom: 16px;">
+        <h2>Crear partido o evento</h2>
+        <button id="btn-close-create" class="btn btn-outline" style="padding: 4px 10px;">✕</button>
+      </div>
+      <form id="create-match-form">
+        <div class="form-group">
+          <label>Título del evento</label>
+          <input type="text" id="m-title" minlength="5" maxlength="40" pattern="[^&lt;&gt;]+" placeholder="Ej.: Partido del sábado" required>
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label>Fecha</label>
+            <input type="date" id="m-date" required>
+          </div>
+          <div class="form-group">
+            <label>Hora</label>
+            <input type="time" id="m-time" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Nombre del establecimiento</label>
+          <input type="text" id="m-place" minlength="5" maxlength="50" pattern="[^&lt;&gt;]+" placeholder="Ej.: Complejo Deportivo San Martín" required>
+        </div>
+        <div class="form-group">
+          <label>Link de Google Maps</label>
+          <input type="url" id="m-maps" maxlength="2048" pattern="https:.*" placeholder="Google Maps → Compartir → Copiar enlace" required>
+          <a class="btn btn-outline" style="margin-top:6px" href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer">Abrir Google Maps</a>
+        </div>
+        <div class="form-group"><label for="m-sport">Disciplina deportiva *</label><select id="m-sport" required><option value="">Seleccioná un deporte</option><option value="futbol">Fútbol</option><option value="basketball">Basketball</option><option value="voley">Vóleibol</option></select></div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label>Formato *</label>
+            <select id="m-format" required><option value="">Seleccioná un formato</option></select>
+          </div>
+          <div class="form-group">
+            <label>Superficie</label>
+            <select id="m-surface" required><option value="">Seleccioná una superficie</option></select>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label>Intensidad</label>
+            <select id="m-intensity" required><option value="">Seleccioná una opción</option>
+              <option value="Recreativo">Recreativo</option>
+              <option value="Amateur">Amateur</option>
+              <option value="Profesional">Profesional</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Modalidad</label>
+            <select id="m-category" required><option value="">Seleccioná una opción</option>
+              <option value="Masculino">Masculino</option>
+              <option value="Femenino">Femenino</option>
+              <option value="Mixto">Mixto</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="m-cost">Costo por jugador</label>
+          <input type="text" id="m-cost" placeholder="Ej.: 10,50 — 0 si es gratis" maxlength="6" inputmode="decimal" pattern="[0-9]+([.,][0-9]{1,2})?" required>
+        </div>
+        <div class="form-group">
+          <label>Observaciones (opcional)</label>
+          <input type="text" id="m-notes" maxlength="90" placeholder="Ej: Traer remera oscura y clara">
+        </div>
+        <div class="form-group"><label for="m-capacity">Cantidad de plazas</label><input id="m-capacity" type="number" min="1" max="40" step="1" placeholder="Ej.: 10" required></div>
+        <div class="form-group"><label class="check-label"><input type="checkbox" id="m-attend" checked> Confirmo mi asistencia a este evento.</label></div>
+        <button type="submit" class="btn btn-primary btn-full">Publicar evento</button>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+<div id="loading" class="loading" role="status" aria-live="polite"><div><span class="loading-brand">Team<em>Mates</em></span><i class="spinner"></i><p id="loading-text">Cargando TeamMates…</p><button id="loading-retry" class="btn btn-outline hidden">Reintentar</button></div></div><script src="js/startup.js"></script></body>
+</html>

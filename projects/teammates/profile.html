@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com https://*.firebaseio.com; style-src 'self' 'unsafe-inline'; img-src 'self' https://googleusercontent.com https://*.googleusercontent.com data:; connect-src 'self' https://*.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com https://*.firebaseapp.com https://www.gstatic.com https://accounts.google.com https://apis.google.com; frame-src https://*.firebaseapp.com https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi perfil - TeamMates</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="auth-pending private-page">
+<header><div class="header-inner"><a href="index.html" class="logo"><img class="icon" src="img/brand.svg" alt=""><span>Team<em>Mates</em><small>Tu punto de encuentro deportivo</small></span></a><nav aria-label="Navegación"><a class="nav-link" href="index.html"><img class="icon" src="img/home.svg" alt=""> Inicio</a><a class="nav-link" href="index.html#faqs"><img class="icon" src="img/faq.svg" alt=""> FAQ</a><a class="nav-link" id="nav-profile" href="index.html"><img class="icon" src="img/profile.svg" alt=""> <span>Iniciar sesión</span></a><div id="user-nav" class="hidden"><a href="profile.html" class="user-chip"><img id="nav-avatar" class="avatar" alt=""><span id="nav-name"></span></a></div></nav></div></header>
+
+  <main class="container">
+    <div class="card profile-card"><div class="flex-between"><a class="btn btn-outline" href="index.html">← Volver</a><button id="btn-logout" class="btn btn-outline">Cerrar sesión</button></div>
+      <div style="text-align: center; margin-bottom: 20px;">
+        <img id="p-avatar" src="img/avatar.svg" alt="Foto" style="width: 72px; height: 72px; border-radius: 50%; margin-bottom: 8px;">
+        <h2>Tu Perfil de Jugador</h2>
+        <p class="muted">Completá tus datos para postularte a partidos.</p>
+      </div>
+
+      <form id="profile-form">
+        <div class="form-group">
+          <label>Nombre o Apodo *</label>
+          <input type="text" id="p-name" placeholder="Ej.: Juan Pérez" minlength="5" maxlength="30" pattern="[^&lt;&gt;]+" required>
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label>Edad *</label>
+            <input type="number" id="p-age" placeholder="Ej.: 25" min="18" max="80" step="1" required>
+          </div>
+          <div class="form-group">
+            <label>Sexo *</label>
+            <select id="p-gender" required><option value="">Seleccioná una opción</option>
+              <option value="Masculino">Masculino</option>
+              <option value="Femenino">Femenino</option>
+              <option value="Prefiero no decir">Prefiero no decir</option>
+            </select>
+          </div>
+        </div>
+<div class="form-group"><label for="p-currency">Moneda habitual</label><select id="p-currency" required><option value="">Seleccioná tu moneda</option></select></div><section class="profile-sports" aria-labelledby="sports-heading"><h3 id="sports-heading">Mis deportes</h3><div id="sports-rows"></div><button type="button" class="btn btn-outline btn-full" id="add-sport">+ Agregar deporte</button></section><button type="submit" class="btn btn-primary btn-full">Guardar Perfil</button>
+      </form>
+    </div>
+  </main>
+
+  <script type="module" src="js/profile.js"></script>
+<div id="loading" class="loading" role="status" aria-live="polite"><div><span class="loading-brand">Team<em>Mates</em></span><i class="spinner"></i><p id="loading-text">Cargando TeamMates…</p><button id="loading-retry" class="btn btn-outline hidden">Reintentar</button></div></div><script src="js/startup.js"></script></body>
+</html>

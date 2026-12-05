@@ -139,6 +139,12 @@
     trovare:["trovi", "trovi", "trovi", "troviamo", "troviate", "trovino"],
     cambiare:["cambi", "cambi", "cambi", "cambiamo", "cambiate", "cambino"],
     cantare:['canti','canti','canti','cantiamo','cantiate','cantino'],
+    allungare:['allunghi','allunghi','allunghi','allunghiamo','allunghiate','allunghino'],
+    correggere:['corregga','corregga','corregga','correggiamo','correggiate','correggano'],
+    costruire:['costruisca','costruisca','costruisca','costruiamo','costruiate','costruiscano'],
+    riordinare:['riordini','riordini','riordini','riordiniamo','riordiniate','riordinino'],
+    ripetere:['ripeta','ripeta','ripeta','ripetiamo','ripetiate','ripetano'],
+    succedere:['succeda','succeda','succeda','succediamo','succediate','succedano'],
     stare:['stia','stia','stia','stiamo','stiate','stiano'],
     restare:['resti','resti','resti','restiamo','restiate','restino'],
     scendere:['scenda','scenda','scenda','scendiamo','scendiate','scendano'],
@@ -290,6 +296,8 @@
     if (v.id==='avere') return REM_AVERE;
     if (v.id==='dare') return ['diedi','desti','diede','demmo','deste','diedero'];
     if (v.id==='fare') return ['feci','facesti','fece','facemmo','faceste','fecero'];
+    if (v.id==='scrivere') return ['scrissi','scrivesti','scrisse','scrivemmo','scriveste','scrissero'];
+    if (v.id==='correggere') return ['corressi','correggesti','corresse','correggemmo','correggeste','corressero'];
     // Solo i verbi regolari in -are/-ire: le forme irregolari non si inventano.
     const inf=baseInf(v);
     let forms;
@@ -373,7 +381,7 @@
     const rows=f.map((form,i)=>`<tr><td>${t.labels ? t.labels[i] : (isSubj ? 'che ' : '')+PERSONE[i]}</td><td>${form}</td></tr>`).join('');
     return `<section class="tense-box" data-tense="${t.id}"><header class="tense-head"><div><strong>${t.titolo}</strong></div><span class="level-tag level-${t.livello}">${t.livello}</span></header><table class="tense-table"><tbody>${rows}</tbody></table></section>`;
   }
-  const VERBI_AGGIUNTI_V13 = new Set(["accendere","aiutare","arrestare","asciugare","asciugarsi","attraversare","cenare","compiere","comprare","coniugare","correre","corrispondere","diventare","durare","incontrare","insegnare","iscrivere","laurearsi","ottenere","proteggere","pulire","radersi","recitare","ricevere","ricominciare","salvare","scegliere","scivolare","sedere","seguire","sorridere","sostenere","sottolineare","spendere","superare","svegliare","trasformare","vedersi",'addormentare','addormentarsi','andarsene','salire','svegliarsi','alzarsi','pettinarsi','vestirsi','conoscersi','incontrarsi','spostarsi','trovarsi','riposarsi','ferirsi','vomitare','rimettere','perdere','ridere','guardare','trasferirsi','sposarsi','pagare','organizzare','difendere','lavare','vestire','alzare','sedersi','pettinare','iscriversi','convincersi','truccarsi','informarsi','sbagliarsi','riunirsi','organizzarsi','curare','curarsi','guardarsi','fermare','fermarsi','colpire','colpirsi','tagliare','tagliarsi','perdersi','dimenticare','dimenticarsi','preparare','prepararsi','mettersi','ammalarsi','licenziarsi','aspettare','entrare','piangere','farsi','diplomarsi','arrabbiarsi','accorgersi','licenziare']);
+  const VERBI_AGGIUNTI_V13 = new Set(["acquistare","aggiungere","assistere","avvenire","garantire","mancare","prescrivere","rilasciare","riscrivere","segnalare","telefonare","tutelare","accendere","aiutare","arrestare","asciugare","asciugarsi","attraversare","cenare","compiere","comprare","coniugare","correre","corrispondere","diventare","durare","incontrare","insegnare","iscrivere","laurearsi","ottenere","proteggere","pulire","radersi","recitare","ricevere","ricominciare","salvare","scegliere","scivolare","sedere","seguire","sorridere","sostenere","sottolineare","spendere","superare","svegliare","trasformare","vedersi",'addormentare','addormentarsi','andarsene','salire','svegliarsi','alzarsi','pettinarsi','vestirsi','conoscersi','incontrarsi','spostarsi','trovarsi','riposarsi','ferirsi','vomitare','rimettere','perdere','ridere','guardare','trasferirsi','sposarsi','pagare','organizzare','difendere','lavare','vestire','alzare','sedersi','pettinare','iscriversi','convincersi','truccarsi','informarsi','sbagliarsi','riunirsi','organizzarsi','curare','curarsi','guardarsi','fermare','fermarsi','colpire','colpirsi','tagliare','tagliarsi','perdersi','dimenticare','dimenticarsi','preparare','prepararsi','mettersi','ammalarsi','licenziarsi','aspettare','entrare','piangere','farsi','diplomarsi','arrabbiarsi','accorgersi','licenziare']);
   function renderVerb(v) {
     if (v.id === 'andarsene') {
       byId('verb-details').innerHTML = `<div class="card"><h2>Andarsene</h2><p class="verb-meaning"><strong>Significato:</strong> Andare via; allontanarsi da un luogo. È un verbo pronominale, non un riflessivo in senso stretto.</p><div class="scrollbox"><table class="table"><thead><tr><th>Persona</th><th>Presente</th><th>Passato prossimo</th></tr></thead><tbody>${['me ne vado','te ne vai','se ne va','ce ne andiamo','ve ne andate','se ne vanno'].map((s,i)=>`<tr><td>${PERSONE[i]}</td><td>${s}</td><td>${['me ne sono andato/a','te ne sei andato/a','se ne è andato/a','ce ne siamo andati/e','ve ne siete andati/e','se ne sono andati/e'][i]}</td></tr>`).join('')}</tbody></table></div><p class="small muted">Le forme qui riportate sono limitate ai tempi necessari al ripasso della Lezione 07.</p></div>`;

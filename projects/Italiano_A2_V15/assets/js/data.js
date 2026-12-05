@@ -5669,3 +5669,461 @@ window.VERBS.push({"id": "trasformare", "p": ["trasformo", "trasformi", "trasfor
 window.VERB_MEANINGS["trasformare"] = "Cambiare qualcosa in un’altra forma.";
 window.VERBS.push({"id": "vedersi", "p": ["vedo", "vedi", "vede", "vediamo", "vedete", "vedono"], "aux": "refl", "part": "visto"});
 window.VERB_MEANINGS["vedersi"] = "Vedersi: incontrarsi o osservare sé stessi.";
+
+
+// LEZIONE 17 — 1 dicembre 2026. Solo fonti originali per verbi; stelle = tre coniugazioni complete.
+window.LESSONS.push({
+  "id": "17",
+  "titolo": "Lezione 17",
+  "data": "1 dicembre 2026",
+  "descrizione": "La sanità in Italia; passato prossimo, ausiliari, accordo e frasi corrette.",
+  "abilitata": true,
+  "infografiche": [
+    {
+      "src": "assets/infografiche/lezione-17/infografica-01.svg",
+      "miniatura": "assets/infografiche/lezione-17/infografica-01.svg"
+    },
+    {
+      "src": "assets/infografiche/lezione-17/infografica-02.svg",
+      "miniatura": "assets/infografiche/lezione-17/infografica-02.svg"
+    },
+    {
+      "src": "assets/infografiche/lezione-17/infografica-03.svg",
+      "miniatura": "assets/infografiche/lezione-17/infografica-03.svg"
+    }
+  ],
+  "documenti": [
+    {
+      "src": "assets/documenti/lezione-17/01-libro-pagina-34.jpg",
+      "miniatura": "assets/miniature/lezione-17/01-libro-pagina-34.jpg",
+      "formato": "verticale"
+    },
+    {
+      "src": "assets/documenti/lezione-17/02-lavagna-frasi-corrette.jpg",
+      "miniatura": "assets/miniature/lezione-17/02-lavagna-frasi-corrette.jpg",
+      "formato": "orizzontale"
+    },
+    {
+      "src": "assets/documenti/lezione-17/03-lavagna-tabella-verbi.jpg",
+      "miniatura": "assets/miniature/lezione-17/03-lavagna-tabella-verbi.jpg",
+      "formato": "orizzontale"
+    },
+    {
+      "src": "assets/documenti/lezione-17/04-lavagna-una-domenica-speciale.jpg",
+      "miniatura": "assets/miniature/lezione-17/04-lavagna-una-domenica-speciale.jpg",
+      "formato": "orizzontale"
+    },
+    {
+      "src": "assets/documenti/lezione-17/05-scheda-1-compilata.jpg",
+      "miniatura": "assets/miniature/lezione-17/05-scheda-1-compilata.jpg",
+      "formato": "verticale"
+    },
+    {
+      "src": "assets/documenti/lezione-17/06-scheda-2-compilata.jpg",
+      "miniatura": "assets/miniature/lezione-17/06-scheda-2-compilata.jpg",
+      "formato": "verticale"
+    }
+  ],
+  "grammatica": [
+    {
+      "id": "passato-prossimo",
+      "esempio": "«Io <strong>sono andato</strong>» · «Noi <strong>abbiamo mangiato</strong>».",
+      "nota": "Costruire il passato prossimo e riscrivere frasi incomplete."
+    },
+    {
+      "id": "ausiliari-essere-avere",
+      "esempio": "«Le mie amiche <strong>sono arrivate</strong>» · «Maria <strong>ha visitato</strong>».",
+      "nota": "Scegliere essere o avere in base al verbo e alla costruzione."
+    },
+    {
+      "id": "concordanza-participio",
+      "esempio": "«Sono <strong>andata</strong>» · «Siamo <strong>tornati</strong>».",
+      "nota": "Accordo con essere: -o/-a/-i/-e secondo genere e numero."
+    },
+    {
+      "id": "participio-passato",
+      "esempio": "«<strong>visto</strong>» (vedere) · «<strong>fatto</strong>» (fare) · «<strong>bevuto</strong>» (bere).",
+      "nota": "Riconoscere i participi regolari e irregolari negli esercizi."
+    },
+    {
+      "id": "lessico-salute",
+      "esempio": "<strong>SSN</strong>, <strong>ASL</strong>, <strong>tessera sanitaria</strong>, <strong>pronto soccorso</strong>.",
+      "nota": "Lessico civico e sanitario contenuto nel diagramma della pagina 34."
+    },
+    {
+      "id": "proposizioni-causali",
+      "esempio": "«Sono stata molto felice <strong>perché</strong> abbiamo passato una bella giornata insieme».",
+      "nota": "Indicare il motivo di un’esperienza con perché."
+    }
+  ],
+  "verbi_studiati": [
+    "andare",
+    "mangiare",
+    "vedere"
+  ],
+  "verbi": [
+    "acquistare",
+    "aggiungere",
+    "andare",
+    "arrivare",
+    "assistere",
+    "avere",
+    "avvenire",
+    "bere",
+    "cambiare",
+    "chiamare",
+    "completare",
+    "comprare",
+    "conoscere",
+    "curare",
+    "dovere",
+    "durare",
+    "essere",
+    "fare",
+    "garantire",
+    "giocare",
+    "guardare",
+    "iscriversi",
+    "mancare",
+    "mangiare",
+    "pagare",
+    "parlare",
+    "passare",
+    "portare",
+    "potere",
+    "prendere",
+    "preparare",
+    "prescrivere",
+    "presentare",
+    "raccontare",
+    "ricevere",
+    "ricordare",
+    "rilasciare",
+    "riscrivere",
+    "scegliere",
+    "segnalare",
+    "stare",
+    "telefonare",
+    "tornare",
+    "tutelare",
+    "vedere",
+    "visitare"
+  ]
+});
+window.TOPICS.find(t => t.id === "passato-prossimo").sezioni.push({"titolo": "Costruire frasi complete — Lezione 17", "html": "<p>La prima lavagna e le schede esercitano <strong>ausiliare al presente + participio passato</strong>: <em>sono andato/a</em>, <em>abbiamo mangiato</em>, <em>ha visto</em>. Nella scheda 1 gli errori restano trascritti separatamente dalle correzioni.</p>"});
+window.TOPICS.find(t => t.id === "ausiliari-essere-avere").sezioni.push({"titolo": "Confronto fra tre verbi — Lezione 17", "html": "<p>Nelle coniugazioni complete: <strong>andare → essere</strong> (<em>sono, sei, è, siamo, siete, sono</em>); <strong>mangiare e vedere → avere</strong> (<em>ho, hai, ha, abbiamo, avete, hanno</em>). Non basta la parola «movimento» a classificare automaticamente ogni verbo.</p>"});
+window.TOPICS.find(t => t.id === "concordanza-participio").sezioni.push({"titolo": "Una persona, tante persone — Lezione 17", "html": "<p>Con <em>essere</em> il participio cambia: <em>andato/a</em>, <em>andati/e</em>, <em>arrivate</em>. Con <em>avere</em>, negli esercizi, resta invariato: <em>abbiamo mangiato</em>, <em>hanno visto</em>. La scheda chiede di cambiare il soggetto e riscrivere tutta la frase.</p>"});
+window.TOPICS.find(t => t.id === "participio-passato").sezioni.push({"titolo": "Participi in uso — Lezione 17", "html": "<p>Nel materiale: <em>andato, mangiato, visto, fatto, bevuto, arrivato, visitato, comprato, giocato, tornato, passato</em>. In particolare <em>visto</em> (vedere) e <em>fatto</em> (fare) non si formano con il suffisso regolare -ato.</p>"});
+window.TOPICS.find(t => t.id === "lessico-salute").sezioni.push({"titolo": "La sanità in Italia — Lezione 17", "html": "<p>Pagina 34 del libro: <strong>Servizio Sanitario Nazionale (SSN)</strong>, <strong>ASL</strong>, <strong>tessera sanitaria</strong>, <strong>medico di famiglia</strong>, <strong>pediatra</strong>, <strong>guardia medica</strong>, <strong>pronto soccorso</strong>, <strong>medicinali</strong>, <strong>visite specialistiche</strong> e <strong>ticket</strong>. Il testo viene mantenuto come fonte didattica, non come guida amministrativa aggiornata.</p>"});
+window.TOPICS.find(t => t.id === "proposizioni-causali").sezioni.push({"titolo": "Spiegare il motivo — Lezione 17", "html": "<p>Nella lavagna «Una domenica speciale» si conclude: <em>«Sono stata molto felice <strong>perché</strong> abbiamo passato una bella giornata insieme»</em>. La parola <em>perché</em> introduce il motivo della felicità.</p>"});
+window.VERBS.push({"id": "acquistare", "p": ["acquisto", "acquisti", "acquista", "acquistiamo", "acquistate", "acquistano"], "aux": "a", "part": "acquistato"});
+window.VERB_MEANINGS["acquistare"] = "Comprare un bene; nel libro, acquistare medicinali.";
+window.VERBS.push({"id": "aggiungere", "p": ["aggiungo", "aggiungi", "aggiunge", "aggiungiamo", "aggiungete", "aggiungono"], "aux": "a", "part": "aggiunto"});
+window.VERB_MEANINGS["aggiungere"] = "Mettere qualcosa in più; nella consegna, aggiungere ciò che manca.";
+window.VERBS.push({"id": "assistere", "p": ["assisto", "assisti", "assiste", "assistiamo", "assistete", "assistono"], "aux": "a", "part": "assistito"});
+window.VERB_MEANINGS["assistere"] = "Dare aiuto o assistenza; nel libro, assistere la maternità.";
+window.VERBS.push({"id": "avvenire", "p": ["avvengo", "avvieni", "avviene", "avveniamo", "avvenite", "avvengono"], "aux": "e", "part": "avvenuto"});
+window.VERB_MEANINGS["avvenire"] = "Accadere, verificarsi; nel libro, il ricovero avviene su richiesta.";
+window.VERBS.push({"id": "garantire", "p": ["garantisco", "garantisci", "garantisce", "garantiamo", "garantite", "garantiscono"], "aux": "a", "part": "garantito"});
+window.VERB_MEANINGS["garantire"] = "Assicurare qualcosa; nell’articolo citato, garantire cure.";
+window.VERBS.push({"id": "mancare", "p": ["manco", "manchi", "manca", "manchiamo", "mancate", "mancano"], "aux": "e", "part": "mancato"});
+window.VERB_MEANINGS["mancare"] = "Essere assente o non esserci; nella scheda, ciò che manca.";
+window.VERBS.push({"id": "prescrivere", "p": ["prescrivo", "prescrivi", "prescrive", "prescriviamo", "prescrivete", "prescrivono"], "aux": "a", "part": "prescritto"});
+window.VERB_MEANINGS["prescrivere"] = "Indicare una medicina o una cura da seguire.";
+window.VERBS.push({"id": "rilasciare", "p": ["rilascio", "rilasci", "rilascia", "rilasciamo", "rilasciate", "rilasciano"], "aux": "a", "part": "rilasciato"});
+window.VERB_MEANINGS["rilasciare"] = "Emettere un documento; nel libro, rilasciare certificati.";
+window.VERBS.push({"id": "riscrivere", "p": ["riscrivo", "riscrivi", "riscrive", "riscriviamo", "riscrivete", "riscrivono"], "aux": "a", "part": "riscritto"});
+window.VERB_MEANINGS["riscrivere"] = "Scrivere di nuovo, per esempio una frase dopo averla corretta.";
+window.VERBS.push({"id": "segnalare", "p": ["segnalo", "segnali", "segnala", "segnaliamo", "segnalate", "segnalano"], "aux": "a", "part": "segnalato"});
+window.VERB_MEANINGS["segnalare"] = "Comunicare un fatto a qualcuno; nel libro, «senza essere segnalato».";
+window.VERBS.push({"id": "telefonare", "p": ["telefono", "telefoni", "telefona", "telefoniamo", "telefonate", "telefonano"], "aux": "a", "part": "telefonato"});
+window.VERB_MEANINGS["telefonare"] = "Chiamare per telefono; nel libro, telefonare al CUP.";
+window.VERBS.push({"id": "tutelare", "p": ["tutelo", "tuteli", "tutela", "tuteliamo", "tutelate", "tutelano"], "aux": "a", "part": "tutelato"});
+window.VERB_MEANINGS["tutelare"] = "Proteggere o salvaguardare un diritto o una persona.";
+
+
+// LEZIONE 18 — 3 dicembre 2026. Solo verbis delle fonti originali.
+window.LESSONS.push({
+  "id": "18",
+  "titolo": "Lezione 18",
+  "data": "3 dicembre 2026",
+  "descrizione": "Articoli e accordi; costruzione della frase; schede di coniugazione.",
+  "abilitata": true,
+  "infografiche": [
+    {
+      "src": "assets/infografiche/lezione-18/infografica-01.svg",
+      "miniatura": "assets/infografiche/lezione-18/infografica-01.svg"
+    },
+    {
+      "src": "assets/infografiche/lezione-18/infografica-02.svg",
+      "miniatura": "assets/infografiche/lezione-18/infografica-02.svg"
+    },
+    {
+      "src": "assets/infografiche/lezione-18/infografica-03.svg",
+      "miniatura": "assets/infografiche/lezione-18/infografica-03.svg"
+    }
+  ],
+  "documenti": [
+    {
+      "src": "assets/documenti/lezione-18/01-scheda-4-articoli-accordi.webp",
+      "miniatura": "assets/miniature/lezione-18/01-scheda-4-articoli-accordi.jpg",
+      "formato": "verticale"
+    },
+    {
+      "src": "assets/documenti/lezione-18/02-scheda-5-costruisci-la-frase.webp",
+      "miniatura": "assets/miniature/lezione-18/02-scheda-5-costruisci-la-frase.jpg",
+      "formato": "verticale"
+    },
+    {
+      "src": "assets/documenti/lezione-18/03-lavagna-articoli-accordi.webp",
+      "miniatura": "assets/miniature/lezione-18/03-lavagna-articoli-accordi.jpg",
+      "formato": "orizzontale"
+    },
+    {
+      "src": "assets/documenti/lezione-18/04-lavagna-ordine-della-frase.webp",
+      "miniatura": "assets/miniature/lezione-18/04-lavagna-ordine-della-frase.jpg",
+      "formato": "orizzontale"
+    },
+    {
+      "src": "assets/documenti/lezione-18/05-proiezione-scheda-5.webp",
+      "miniatura": "assets/miniature/lezione-18/05-proiezione-scheda-5.jpg",
+      "formato": "orizzontale"
+    },
+    {
+      "src": "assets/documenti/lezione-18/06-armadio-essere-pagina-79.webp",
+      "miniatura": "assets/miniature/lezione-18/06-armadio-essere-pagina-79.jpg",
+      "formato": "verticale"
+    },
+    {
+      "src": "assets/documenti/lezione-18/07-armadio-avere-pagina-81.webp",
+      "miniatura": "assets/miniature/lezione-18/07-armadio-avere-pagina-81.jpg",
+      "formato": "verticale"
+    },
+    {
+      "src": "assets/documenti/lezione-18/08-armadio-avere-lato-b-pagina-82.webp",
+      "miniatura": "assets/miniature/lezione-18/08-armadio-avere-lato-b-pagina-82.jpg",
+      "formato": "verticale"
+    },
+    {
+      "src": "assets/documenti/lezione-18/09-armadio-cantare-pagina-83.webp",
+      "miniatura": "assets/miniature/lezione-18/09-armadio-cantare-pagina-83.jpg",
+      "formato": "verticale"
+    },
+    {
+      "src": "assets/documenti/lezione-18/10-armadio-scrivere-pagina-85.webp",
+      "miniatura": "assets/miniature/lezione-18/10-armadio-scrivere-pagina-85.jpg",
+      "formato": "verticale"
+    },
+    {
+      "src": "assets/documenti/lezione-18/11-armadio-dormire-pagina-87.webp",
+      "miniatura": "assets/miniature/lezione-18/11-armadio-dormire-pagina-87.jpg",
+      "formato": "verticale"
+    }
+  ],
+  "grammatica": [
+    {
+      "id": "articoli-determinativi",
+      "esempio": "«<strong>Le</strong> belle fotografie» · «<strong>Gli</strong> alberghi economici».",
+      "nota": "Scegliere l’articolo determinativo in base al nome."
+    },
+    {
+      "id": "articoli-indeterminativi",
+      "esempio": "«<strong>Un</strong> film» · «<strong>Un’</strong>esperienza».",
+      "nota": "Riconoscere un/uno/una/un’ e l’apostrofo."
+    },
+    {
+      "id": "aggettivi-qualificativi",
+      "esempio": "«Una vacanza <strong>indimenticabile</strong>» · «Le fotografie <strong>bellissime</strong>».",
+      "nota": "Scegliere gli aggettivi corretti negli esercizi."
+    },
+    {
+      "id": "concordanza",
+      "esempio": "«Le ragazze <strong>simpatiche</strong>» · «I monumenti <strong>belli</strong>».",
+      "nota": "Accordo di genere e numero tra nome e aggettivo."
+    },
+    {
+      "id": "aggettivi-possessivi",
+      "esempio": "«<strong>Il mio amico</strong>» · «<strong>I miei amici</strong>».",
+      "nota": "Riconoscere gli accordi nelle correzioni della Scheda 4."
+    },
+    {
+      "id": "passato-prossimo",
+      "esempio": "«Sono <strong>andato</strong>» · «Abbiamo <strong>mangiato</strong>».",
+      "nota": "Riconoscere il passato prossimo nelle frasi da riordinare."
+    },
+    {
+      "id": "ordine-della-frase",
+      "esempio": "«<strong>Ieri</strong> · <strong>io</strong> · <strong>sono andato</strong> · <strong>al cinema</strong>».",
+      "nota": "Ordinare le informazioni come nella lavagna: quando, chi, che cosa è successo."
+    },
+    {
+      "id": "coniugazioni-verbali",
+      "esempio": "Schede: <strong>cantare</strong> (-are), <strong>scrivere</strong> (-ere), <strong>dormire</strong> (-ire).",
+      "nota": "Le pagine dell’Armadio mostrano le tre coniugazioni."
+    },
+    {
+      "id": "ausiliari-essere-avere",
+      "esempio": "Pagine 79 e 81: <strong>essere</strong> e <strong>avere</strong>.",
+      "nota": "Schede di coniugazione degli ausiliari."
+    },
+    {
+      "id": "imperfetto",
+      "esempio": "«<strong>Ero</strong> felice perché <strong>ero</strong> con i miei amici».",
+      "nota": "«Imperfetto» è annotato accanto alla frase n. 8 della Scheda 5."
+    }
+  ],
+  "verbi_studiati": [
+    "essere",
+    "avere",
+    "cantare",
+    "scrivere",
+    "dormire"
+  ],
+  "verbi": [
+    "aggiungere",
+    "allungare",
+    "andare",
+    "avere",
+    "cantare",
+    "completare",
+    "comprare",
+    "correggere",
+    "costruire",
+    "dormire",
+    "essere",
+    "fare",
+    "giocare",
+    "incontrare",
+    "mangiare",
+    "riordinare",
+    "ripetere",
+    "scegliere",
+    "scrivere",
+    "studiare",
+    "succedere",
+    "trovare",
+    "uscire",
+    "visitare"
+  ]
+});
+window.TOPICS.push({
+  "id": "ordine-della-frase",
+  "titolo": "Ordine della frase",
+  "sottotitolo": "Identificare le informazioni e costruire frasi comprensibili.",
+  "sezioni": [
+    {
+      "titolo": "Le informazioni in una frase",
+      "html": "<p>La lavagna della Lezione 18 propone alcune domande utili: <strong>Quando?</strong>, <strong>Chi?</strong>, <strong>Che cosa succede / è successo?</strong>. Una frase può poi indicare <em>dove, con chi, con che cosa, a chi, come</em>.</p>"
+    },
+    {
+      "titolo": "Un esempio dalla scheda",
+      "html": "<p>Nell’esercizio «ieri / sono / al cinema / andato / io», la frase ricostruita è: <strong>Ieri io sono andato al cinema.</strong> «Ieri» indica il tempo, «io» il soggetto, «sono andato» l’azione al passato, «al cinema» il luogo.</p>"
+    },
+    {
+      "titolo": "Non esiste un solo ordine per ogni frase",
+      "html": "<p>Si può dire anche <em>«Io sono andato al cinema ieri»</em>. L’obiettivo della scheda non è imporre una posizione fissa a ogni complemento, ma costruire una frase grammaticalmente corretta e chiara, mantenendo uniti ausiliare e participio nel passato prossimo.</p>"
+    },
+    {
+      "titolo": "Allungare una frase",
+      "html": "<p>La parte B chiede di aggiungere almeno due informazioni. Per esempio, da <em>«Ho visitato una città»</em> si può costruire <em>«Sabato ho visitato una città con due amici»</em>. Questo è un esempio didattico aggiunto, non una risposta manoscritta presente sul foglio.</p>"
+    }
+  ]
+});
+window.TOPICS.push({
+  "id": "imperfetto",
+  "titolo": "Imperfetto",
+  "sottotitolo": "Riconoscere un tempo del passato: descrizioni e situazioni.",
+  "sezioni": [
+    {
+      "titolo": "Per riconoscerlo nella lezione",
+      "html": "<p>Accanto alla frase 8 della Scheda 5 compare la parola manoscritta <em>«Imperfetto»</em>. La risposta contiene <strong>«ero felice perché ero con i miei amici»</strong>: <em>ero</em> è la prima persona singolare dell’imperfetto di <em>essere</em>.</p>"
+    },
+    {
+      "titolo": "Uso di base",
+      "html": "<p>L’imperfetto può descrivere una situazione o uno stato nel passato. Nell’esempio della scheda descrive <strong>come si sentiva</strong> chi parla. È diverso dal passato prossimo usato per raccontare un evento compiuto, come <em>«sono uscito»</em>.</p>"
+    },
+    {
+      "titolo": "Forma di essere",
+      "html": "<p><em>io ero, tu eri, lui/lei era, noi eravamo, voi eravate, loro erano</em>. Per le altre forme e i tempi si rimanda all’<a href=\"#/armadio\">Armadio dei verbi</a>.</p>"
+    }
+  ]
+});
+window.TOPICS.find(t => t.id === "articoli-indeterminativi").sezioni.push({"titolo": "Un’esperienza e un film — Lezione 18", "html": "<p>Nella Scheda 4 si corregge «Una esperienza» in <strong>«Un’esperienza»</strong>. Con nome femminile che inizia per vocale si usa <em>un’</em>, mentre prima di «film» si usa <em>un</em>, senza apostrofo.</p>"});
+window.TOPICS.find(t => t.id === "concordanza").sezioni.push({"titolo": "Articoli e accordi — Lezione 18", "html": "<p>Nella Scheda 4 si confrontano <em>«le ragazze simpatiche»</em> e <em>«i monumenti belli»</em>. Articolo, sostantivo e aggettivo devono avere un accordo coerente di genere e numero. In «I miei amici sono gentili» anche l’aggettivo predicativo concorda con il soggetto plurale.</p>"});
+window.TOPICS.find(t => t.id === "aggettivi-possessivi").sezioni.push({"titolo": "I miei amici e mio fratello — Lezione 18", "html": "<p>La parte C della Scheda 4 contiene «La mio amico» e «Le mie fratello». Per il nome maschile singolare: <em>«il mio amico»</em>. Per il maschile plurale: <em>«i miei amici»</em>. Con i nomi di parentela al singolare ci sono regole specifiche: <em>«mio fratello»</em> (senza articolo, nel caso semplice).</p>"});
+window.TOPICS.find(t => t.id === "passato-prossimo").sezioni.push({"titolo": "Costruire la frase — Lezione 18", "html": "<p>Nella Scheda 5 si riordinano le parole senza separare ausiliare e participio: <em>«Ieri io sono andato al cinema»</em>, <em>«Noi abbiamo mangiato una pizza»</em>. Questi esempi aiutano a riconoscere il passato prossimo già affrontato nelle lezioni precedenti.</p>"});
+window.VERBS.push({"id": "allungare", "p": ["allungo", "allunghi", "allunga", "allunghiamo", "allungate", "allungano"], "aux": "a", "part": "allungato"});
+window.VERB_MEANINGS["allungare"] = "Rendere più lungo; nella scheda, aggiungere informazioni alla frase.";
+window.VERBS.push({"id": "correggere", "p": ["correggo", "correggi", "corregge", "correggiamo", "correggete", "correggono"], "aux": "a", "part": "corretto"});
+window.VERB_MEANINGS["correggere"] = "Eliminare un errore, rendendo corretta una frase.";
+window.VERBS.push({"id": "costruire", "p": ["costruisco", "costruisci", "costruisce", "costruiamo", "costruite", "costruiscono"], "aux": "a", "part": "costruito"});
+window.VERB_MEANINGS["costruire"] = "Formare o realizzare qualcosa; nella scheda, costruire una frase.";
+window.VERBS.push({"id": "riordinare", "p": ["riordino", "riordini", "riordina", "riordiniamo", "riordinate", "riordinano"], "aux": "a", "part": "riordinato"});
+window.VERB_MEANINGS["riordinare"] = "Mettere in un ordine corretto; nella scheda, riordinare le parole.";
+window.VERBS.push({"id": "ripetere", "p": ["ripeto", "ripeti", "ripete", "ripetiamo", "ripetete", "ripetono"], "aux": "a", "part": "ripetuto"});
+window.VERB_MEANINGS["ripetere"] = "Dire o fare di nuovo qualcosa; nelle pagine dell’Armadio, studiare ripetendo.";
+window.VERBS.push({"id": "succedere", "p": ["succedo", "succedi", "succede", "succediamo", "succedete", "succedono"], "aux": "e", "part": "successo"});
+window.VERB_MEANINGS["succedere"] = "Accadere, verificarsi; nella lavagna, «Che cosa è successo?».";
+
+// Revisione grammaticale (tanda 1): lezioni 18, 17 e 16.
+// Le spiegazioni sono concentrate nelle schede grammaticali già esistenti.
+window.TOPICS.find(t => t.id === "pronomi-personali-atoni").sezioni.find(s => s.titolo === "Mi: riflessivo o complemento? — Lezione 16").html += "<p>Nel confronto della lavagna, <em>«mi sono steso»</em> usa <strong>essere</strong> con <em>stendersi</em>; <em>«la dottoressa mi ha consigliato»</em> usa invece <strong>avere</strong> con <em>consigliare</em>. <strong>«Chi ha consigliato?»</strong> domanda chi compie l’azione (la dottoressa); <strong>«A chi ha consigliato?»</strong> domanda a chi è rivolto il consiglio (a me). Sono domande esplicative: la trascrizione della lavagna resta distinta e non viene riscritta.</p>";
+window.TOPICS.find(t => t.id === "passato-prossimo").sezioni.find(s => s.titolo === "Costruire frasi complete — Lezione 17").html += "<p><strong>Correzioni della Scheda 1:</strong> «habbiamo» si scrive <strong>abbiamo</strong>; «Io sono visitato Roma» si corregge in <strong>«Io ho visitato Roma»</strong>; «Le mie amiche ha arrivato alle 10» si corregge in <strong>«Le mie amiche sono arrivate alle 10»</strong>. La trascrizione delle risposte a matita resta invariata nel materiale della lezione.</p>";
+window.TOPICS.find(t => t.id === "concordanza-participio").sezioni.find(s => s.titolo === "Una persona, tante persone — Lezione 17").html += "<p>La risposta <em>«Lui è arrivato/a»</em> della Scheda 2 presenta entrambe le terminazioni. Per il soggetto maschile <strong>lui</strong>, la frase corretta è <strong>«Lui è arrivato»</strong>; con <strong>lei</strong> sarebbe «Lei è arrivata».</p>";
+window.TOPICS.find(t => t.id === "ordine-della-frase").sezioni.find(s => s.titolo === "Le informazioni in una frase").html += "<p><strong>Raccontare una giornata — Lezione 17.</strong> Il testo «Una domenica speciale» organizza le informazioni in sequenza: <em>«Domenica scorsa»</em> indica quando, le attività raccontano che cosa è successo, <em>«Dopo»</em> segnala ciò che segue e <em>«perché»</em> introduce il motivo della felicità. Le forme <em>«sono andata»</em>, <em>«sono stata»</em> e <em>«siamo tornati»</em> rispettano la concordanza con i rispettivi soggetti.</p>";
+window.LESSONS.find(l => l.id === "17").grammatica.push({"id":"ordine-della-frase","esempio":"«<strong>Domenica scorsa</strong> sono andata al parco…» · «<strong>Dopo</strong> abbiamo mangiato un gelato…»","nota":"Organizzare cronologicamente un racconto, indicando quando e che cosa è successo."});
+
+// Revisione grammaticale (tanda 2): lezioni 15, 14 e 13.
+// Nessun nuovo argomento o sezione del sito; informazioni contestuali nelle schede già esistenti.
+window.TOPICS.find(t => t.id === "preposizioni-semplici").sezioni.find(s => s.titolo === "DA: provenienza e tempo").html += "<p><strong>Da quando? e da quanto tempo?</strong> «Da quando?» chiede il momento iniziale; «da quanto tempo?» chiede la durata fino al presente. <strong>Da… a…</strong> può delimitare un intervallo: <em>da lunedì a venerdì</em>. Con gli articoli: <em>dalle 8.30 alle 21</em> (<em>da + le</em>, <em>a + le</em>). Questi esempi sono trattati nella Lezione 13.</p>";
+window.TOPICS.find(t => t.id === "preposizioni-semplici").sezioni.find(s => s.titolo === "DA: funzione e persone").html += "<p>Un altro esempio di funzione nel materiale è <em>«spazzolino da denti»</em>. La differenza fra <em>«vado da Mario»</em> (persona) e <em>«vado in pizzeria»</em> (luogo) serve a capire queste espressioni, non è una regola universale per tutti i luoghi.</p>";
+window.TOPICS.find(t => t.id === "preposizioni-articolate").sezioni.find(s => s.titolo === "La preposizione DA nella Lezione 13").html += "<p>Altri esempi del ripasso sono <em>dall’Albania</em>, <em>dagli Stati Uniti</em> e <em>dal Belgio</em>. <strong>Dallo Zambia</strong> usa <em>da + lo</em>, perché il nome <em>Zambia</em> comincia per <em>z</em>. Le soluzioni aggiunte per l’esercizio 19 (come <em>dall’India</em>, <em>dagli Emirati Arabi</em> o <em>dalle Maldive</em>) sono suggerimenti grammaticali del sito: non vanno confuse con una lettura certa delle risposte a matita.</p>";
+window.TOPICS.find(t => t.id === "annunci-lavoro").sezioni.find(s => s.titolo === "Scrivere un annuncio").html += "<p>Un esempio <strong>complementare, non trascritto dalla fotografia</strong>, è: «Cerco lavoro in un ristorante. Ho esperienza come cameriere e posso iniziare subito». Conviene scrivere frasi complete che rispondano alle domande richieste dalla lavagna.</p>";
+window.TOPICS.find(t => t.id === "lessico-lavoro").sezioni.find(s => s.titolo === "Diritti e doveri").html += "<p><strong>Nota sul materiale civico della Lezione 13:</strong> i riferimenti a pensione, maternità e condizioni di lavoro presenti negli esercizi servono allo studio del testo. Le cifre e le condizioni del libro non vanno considerate requisiti legali necessariamente aggiornati.</p>";
+window.TOPICS.find(t => t.id === "presente-indicativo").sezioni.find(s => s.titolo === "Le sei persone dei verbi di movimento").html += "<p>Per svolgere il compito della lavagna della Lezione 14, si può scrivere una frase per ogni persona e verbo. Esempi <strong>complementari</strong>: <em>«io vado a scuola»</em>, <em>«tu vieni a casa»</em>, <em>«lei torna alle sei»</em>, <em>«lui parte domani»</em>. Le coniugazioni complete dei singoli verbi sono nell’Armadio dei verbi.</p>";
+window.TOPICS.find(t => t.id === "lessico-lavoro").sezioni.find(s => s.titolo === "Requisiti del colloquio alla Lezione 14").html += "<p>Nel lessico degli annunci, un <strong>requisito</strong> è una condizione richiesta; <strong>«esperienza non obbligatoria»</strong> significa che chi non ha esperienza può comunque candidarsi; <strong>«capacità di lavorare in gruppo»</strong> significa saper collaborare con altre persone. Sono espressioni dell’attività didattica, non condizioni valide per ogni lavoro.</p>";
+window.TOPICS.find(t => t.id === "passato-prossimo").sezioni.find(s => s.titolo === "Raccontare un problema di salute — Lezione 15").html += "<p>Nel racconto di Zakir si confrontano <em>«ho sentito»</em>, <em>«ho chiamato»</em> e <em>«ho parlato»</em> (con <strong>avere</strong>) con <em>«mi sono alzato»</em>, <em>«mi sono preoccupato»</em> e <em>«mi sono spaventato»</em> (con <strong>essere</strong> e pronome pronominale/riflessivo). Nei casi semplici con <em>avere</em> il participio non cambia con il genere del soggetto.</p>";
+window.TOPICS.find(t => t.id === "concordanza-participio").sezioni.find(s => s.titolo === "Concordanza con essere — Lezione 15").html += "<p>Al plurale: <em>«siamo usciti»</em> quando parla un gruppo maschile o misto; <em>«siamo uscite»</em> quando parla un gruppo femminile. Invece <em>«ho sentito / abbiamo sentito»</em> mantiene la stessa forma del participio.</p>";
+window.TOPICS.find(t => t.id === "frasi-interrogative").sezioni.find(s => s.titolo === "Domande dalla lavagna — Lezione 15").html += "<p><strong>«In che Paese sei stato?»</strong> chiede il luogo. Una risposta deve conservare la persona cui si riferisce la domanda: se si racconta di Zakir, <em>«Con chi ha parlato?»</em> richiede <em>«Ha parlato con una dottoressa»</em> (terza persona), non <em>«Ho parlato»</em> (prima persona). La risposta manoscritta rimane visibile come fonte nella lezione.</p>";
+window.TOPICS.find(t => t.id === "verbi-riflessivi").sezioni.find(s => s.titolo === "Verbi riflessivi nel racconto di Zakir — Lezione 15").html += "<p><em>«Ho alzato»</em> e <em>«mi sono alzato»</em> non sono intercambiabili: <em>alzare</em> può indicare che si solleva qualcosa, mentre <em>alzarsi</em> descrive il proprio alzarsi. Nelle forme <em>«mi sono steso»</em>, <em>«mi sono alzato»</em> ecc., <strong>mi</strong> non si omette.</p>";
+window.TOPICS.find(t => t.id === "lessico-salute").sezioni.find(s => s.titolo === "Visita medica e pronto soccorso — Lezione 15").html += "<p><strong>Fitta</strong> indica un dolore improvviso, spesso intenso; <strong>braccio sinistro</strong> indica il braccio sul lato sinistro del corpo. La denominazione <em>«codice bianco»</em> è presente nel testo del libro: i criteri e i codici di triage possono variare, perciò questa scheda non fornisce indicazioni operative o aggiornate sul triage.</p>";
+
+// Revisione grammaticale (tanda 3): Lezioni 12, 11 e 10.
+// Le spiegazioni complementari sono nelle schede grammaticali già esistenti.
+window.TOPICS.find(t => t.id === "verbi-riflessivi").sezioni.find(s => s.titolo === "Con il passato prossimo").html += "<p><strong>Raccontare una mattina — Lezione 11.</strong></p><p><strong>Azioni personali:</strong> «Mi sono svegliata», «mi sono pettinata», «mi sono vestita». La costruzione è <em>pronome + essere + participio passato</em>. Con il soggetto femminile singolare di Rachida il participio termina in <strong>-a</strong>; con un uomo: «Mi sono svegliato».</p>";
+window.TOPICS.find(t => t.id === "ausiliari-essere-avere").sezioni.find(s => s.titolo === "Con avere").html += "<p><strong>Raccontare una mattina — Lezione 11.</strong></p><p><strong>Altre azioni:</strong> «Ho bevuto», «ho messo», «ho preso». Qui il passato prossimo usa <em>avere</em>. La differenza non dipende dal fatto che l’azione sia avvenuta al mattino: dipende dalla costruzione del verbo.</p>";
+window.TOPICS.find(t => t.id === "ausiliari-essere-avere").sezioni.find(s => s.titolo === "Con essere").html += "<p><strong>Raccontare una mattina — Lezione 11.</strong></p><p><strong>Movimento:</strong> «Sono andata», «sono arrivata», «sono entrata». Questi esempi usano <em>essere</em>, con accordo del participio: <em>andato/andata/andati/andate</em>. Non tutti i verbi di movimento usano <em>essere</em>: nel testo compare anche «ho attraversato».</p><p><strong>Attenzione:</strong> nell’esercizio 6 è scritta a mano la frase «E ho arrivato alla scuola». Per il verbo <em>arrivare</em>, la forma corretta è <strong>«Sono arrivato a scuola»</strong>. La trascrizione della risposta originale è stata mantenuta senza modificarla.</p>";
+window.TOPICS.find(t => t.id === "ordine-della-frase").sezioni.find(s => s.titolo === "Le informazioni in una frase").html += "<p><strong>Una sequenza di azioni — Lezione 11.</strong></p><p><strong>Ordine e orario:</strong> «Questa mattina», «poi», «prima di uscire», «alle 7», «alle 9», «a mezzogiorno» servono per organizzare il racconto.</p>";
+window.TOPICS.find(t => t.id === "passato-prossimo").sezioni.find(s => s.titolo === "Lezione 12: verbi riflessivi").html += "<p><strong>Riconoscere il verbo nel dialogo — Lezione 12.</strong></p><p>Rachida dice <em>«mi sono iscritta all’università»</em>, <em>«mi sono trasferita in Italia»</em> e <em>«mi sono sposata»</em>. Al contrario, <em>«ho fatto alcuni corsi»</em> usa <strong>avere</strong>. La differenza dipende dal verbo e dalla costruzione, non dal fatto che le azioni siano tutte nel passato.</p><p><strong>Trasformazione al passato prossimo, esercizio 18 della pagina 24.</strong> Le soluzioni seguenti sono aggiunte dal sito e non sono manoscritte nel libro.</p><p><strong>Esercizio 18:</strong> a) <strong>Ho preso un giorno di ferie.</strong> b) <strong>Olga si è informata sui suoi diritti.</strong> c) <strong>Ragazzi, quando vi siete sposati?</strong> (oppure <em>sposate</em>, se tutte femmine). d) <strong>Noi non ci siamo mai ammalati.</strong> (oppure <em>ammalate</em>, se tutte femmine). e) <strong>Loro si sono licenziati a dicembre.</strong> (oppure <em>licenziate</em>, se tutte femmine). f) <strong>Claudio, ti sei iscritto al corso?</strong></p>";
+window.TOPICS.find(t => t.id === "verbi-riflessivi").sezioni.find(s => s.titolo === "Lezione 12: attiva e riflessiva; passato prossimo").html += "<p><strong>Forma attiva, riflessiva e concordanza — Lezione 12.</strong></p><p>Confronta <em>«Ho lavato i piatti»</em> (azione su un oggetto) con <em>«Mi sono lavato/a»</em> (azione riferita a chi parla). Il pronome cambia secondo la persona: <strong>mi, ti, si, ci, vi, si</strong>. Per parlare del passato, i verbi riflessivi usano <strong>essere</strong>: <em>mi sono lavato</em>, <em>ti sei vestita</em>, <em>si è alzato</em>.</p><p>Il participio concorda con il soggetto: <em>mi sono alzato</em> (uomo), <em>mi sono alzata</em> (donna), <em>ci siamo alzati</em> (gruppo maschile o misto), <em>ci siamo alzate</em> (gruppo femminile). Non si dice <strong>«mi ho alzato»</strong> per il passato prossimo di <em>alzarsi</em>.</p><p><strong>Ripasso dei pronomi — Lezione 12.</strong></p><p><strong>Io mi</strong> informo; <strong>tu ti</strong> iscrivi; <strong>lei si</strong> veste; <strong>noi ci</strong> incontriamo; <strong>voi vi</strong> sbagliate; <strong>loro si</strong> riuniscono. Nel passato: <em>mi sono informato/a</em>, <em>ti sei iscritto/a</em>, <em>si è vestita</em>, <em>ci siamo incontrati/e</em>, <em>vi siete sbagliati/e</em>, <em>si sono riuniti/e</em>.</p><p><strong>Soluzioni aggiunte dal sito (Lezione 12):</strong> non sono risposte manoscritte visibili nelle fotografie. Sono esercizi di ripasso, non trascrizioni delle soluzioni della docente.</p><p><strong>Esercizio 14:</strong> a) <strong>ti, ti</strong>; b) <strong>si, si</strong>; c) <strong>ci, ci</strong>; d) <strong>vi</strong>; e) <strong>si, si</strong>; f) <strong>mi, mi</strong>.</p><p><strong>Esercizio 15:</strong> prima riga <strong>N, R, N</strong>; seconda riga <strong>N, R, N</strong>; terza riga <strong>R, R, N</strong>. <strong>N</strong> = forma normale (attiva), <strong>R</strong> = forma riflessiva.</p><p><strong>Esercizio 16:</strong> ho alzato → <strong>mi sono alzato/a</strong> (esempio); ho guardato → <strong>mi sono guardato/a</strong>; ho fermato → <strong>mi sono fermato/a</strong>; ho colpito → <strong>mi sono colpito/a</strong>; ho tagliato → <strong>mi sono tagliato/a</strong>; ho curato → <strong>mi sono curato/a</strong>; ho vestito → <strong>mi sono vestito/a</strong>; ho perso → <strong>mi sono perso/a</strong>; ho sbagliato → <strong>mi sono sbagliato/a</strong>; ho dimenticato → <strong>mi sono dimenticato/a</strong>. Il significato del verbo può cambiare nella forma pronominale.</p><p><strong>Esercizio 17a (io, femminile):</strong> <strong>mi sono alzata</strong> (esempio), <strong>mi sono lavata</strong>, <strong>mi sono vestita</strong>, <strong>mi sono preparata</strong>, <strong>mi sono fermata</strong>, <strong>mi sono seduta</strong>.</p><p><strong>Esercizio 17b (Diego):</strong> <strong>si è svegliato</strong>, <strong>si è alzato</strong>, <strong>si è fatto</strong>, <strong>si è vestito</strong>, <strong>si è preparato</strong>, <strong>si è fermato</strong>, <strong>si è messo</strong>.</p>";
+window.TOPICS.find(t => t.id === "lessico-lavoro").sezioni.find(s => s.titolo === "Busta paga e contributi").html += "<p><strong>Verifica del lessico — Lezione 12.</strong></p><p><strong>Busta paga</strong>: documento con le voci della retribuzione; <strong>contributi</strong>: somme destinate ai sistemi previsti; <strong>INPS</strong>: istituto della previdenza sociale; <strong>INAIL</strong>: assicurazione contro gli infortuni sul lavoro. Sono parole della pagina 21. Nella pagina 22 si confrontano <strong>lavoro subordinato</strong> e <strong>lavoro autonomo</strong> e si nominano diverse tipologie di contratto.</p><p><strong>Attenzione alle fonti:</strong> il libro contiene spiegazioni introduttive su contratti e diritti. Per informazioni giuridiche aggiornate bisogna consultare le fonti ufficiali: qui il loro contenuto è riprodotto come materiale della lezione.</p><p><strong>Soluzioni aggiunte dal sito (Lezione 12):</strong> non sono risposte manoscritte visibili nelle fotografie. Sono esercizi di ripasso, non trascrizioni delle soluzioni della docente.</p><p><strong>Esercizio 11:</strong> documento dello stipendio = <strong>busta paga</strong>; soldi versati dal datore = <strong>contributi</strong>; assicurazione degli infortuni = <strong>INAIL</strong>; previdenza sociale = <strong>INPS</strong>; cose che spettano ai cittadini = <strong>diritti</strong>; cose che i cittadini devono fare = <strong>doveri</strong>.</p>";
+window.LESSONS.find(l => l.id === "11").grammatica.push({"id": "ordine-della-frase", "esempio": "«<strong>Questa mattina</strong> mi sono svegliata presto…» · «<strong>Poi</strong> mi sono vestita…»", "nota": "Organizzare un racconto con espressioni di tempo, ordine e orario."});
+window.LESSONS.find(l => l.id === "11").grammatica.push({"id": "concordanza-participio", "esempio": "«Mi sono <strong>svegliata</strong>» · «Sono <strong>andata</strong>»", "nota": "Accordo del participio con il soggetto femminile usando essere."});
+
+// Revisione grammaticale (tanda 4, Lezioni 09, 08, 07).
+// Integrazioni basate sui materiali originali, nelle schede grammaticali ESISTENTI.
+window.TOPICS.find(t => t.id === "verbi-pronominali").sezioni.find(s => s.titolo === "Pronominale non sempre significa riflessivo in senso proprio").html += "<p><strong>Lezione 07 — andare / andarsene.</strong> «Vado a scuola» esprime uno spostamento verso una destinazione; «me ne vado» significa invece «vado via da qui». <em>Andarsene</em> è pronominale: <em>me ne vado, te ne vai, se ne va</em>. Non è un riflessivo nel senso stretto di <em>lavarsi</em>. Per le forme complete, consulta l’<a href=\"#/verbo/andarsene\">Armadio dei verbi</a>.</p>";
+window.TOPICS.find(t => t.id === "verbi-irregolari").sezioni.find(s => s.titolo === "Come studiare un verbo irregolare").html += "<p><strong>Lezione 07 — salire e uscire.</strong> Alla lavagna compaiono <em>io salgo / loro salgono</em> e <em>io esco / tu esci / lui esce / loro escono</em>. Queste forme mostrano perché non basta applicare automaticamente il modello regolare in <em>-ire</em>. Per tutte le persone, usa l’<a href=\"#/verbo/salire\">Armadio: salire</a> e l’<a href=\"#/verbo/uscire\">Armadio: uscire</a>.</p>";
+window.TOPICS.find(t => t.id === "articoli-determinativi").sezioni.find(s => s.titolo === "Nella Lezione 08: la salute").html += "<p><strong>Regole viste alla lavagna (Lezione 08).</strong> <em>Il</em> precede molti nomi maschili singolari; <em>lo</em> si usa, fra gli altri casi, davanti a <em>s</em> + consonante, <em>z</em>, <em>ps</em> e <em>gn</em>; il plurale corrispondente è <em>gli</em>. Davanti a vocale: <em>l’uovo</em> e <em>l’amica</em> (non «lo uovo» o «la amica»).</p>";
+window.TOPICS.find(t => t.id === "concordanza").sezioni.find(s => s.titolo === "Genere e numero").html += "<p><strong>Correzione della Lezione 08.</strong> «Lei mio amico» non è la frase corretta della lavagna: si scrive «Lei è una mia amica». Sono presenti <em>è</em>, l’articolo femminile <em>una</em>, il possessivo <em>mia</em> e il nome femminile <em>amica</em>.</p>";
+window.TOPICS.find(t => t.id === "preposizioni-semplici").sezioni.find(s => s.titolo === "Quali sono").html += "<p><strong>Riepilogo degli esempi delle lavagne della Lezione 09.</strong></p><div class=\"scrollbox\" style=\"max-width:100%;overflow-x:auto\"><table class=\"table\" style=\"min-width:560px\"><thead><tr><th>Prep.</th><th>Uso visto a lezione</th><th>Esempio</th></tr></thead><tbody><tr><td>di</td><td>possesso, origine</td><td>«Di chi è?»; «Sono di Milano»</td></tr><tr><td>a</td><td>città e direzione</td><td>«Vado a Milano»</td></tr><tr><td>da</td><td>provenienza e durata</td><td>«Vengo da Milano»; «Lavoro da tanti anni»</td></tr><tr><td>in</td><td>Paesi e luoghi</td><td>«Sono nato in Brasile»</td></tr><tr><td>con</td><td>compagnia</td><td>«Vado al mare con una mia amica»</td></tr><tr><td>su</td><td>posizione</td><td>«Le chiavi sono su quel mobile»</td></tr><tr><td>per</td><td>scopo</td><td>«Sono qui per imparare l’italiano»</td></tr><tr><td>tra</td><td>tempo</td><td>«Vengo tra un minuto»</td></tr><tr><td>fra</td><td>relazione fra persone</td><td>«Ci capiamo fra di noi»</td></tr></tbody></table></div><p><em>Sul</em> nella frase «Il libro è sul tavolo» è invece una preposizione articolata (<em>su + il</em>).</p>";
+window.TOPICS.find(t => t.id === "infinito").sezioni.find(s => s.titolo === "Dopo una preposizione").html += "<p><strong>Lezione 09.</strong> «Ho iniziato <strong>a fare</strong> il corso»: dopo <em>iniziare</em>, in questa costruzione, si usa <em>a + infinito</em>. «Sono qui <strong>per imparare</strong> l’italiano»: <em>per + infinito</em> esprime lo scopo.</p>";
+window.TOPICS.find(t => t.id === "frasi-interrogative").sezioni.find(s => s.titolo === "Parole interrogative").html += "<p><strong>Lezione 09.</strong> «Di chi è?» chiede a chi appartiene qualcosa. «Da dove vieni?» chiede la provenienza. Il significato della domanda cambia anche in base alla preposizione usata.</p>";
+
+// Revisione grammaticale (tanda 5): Lezioni 06, 05 e 04.
+// Esempi verificati nei documenti originali, aggiunti alle schede esistenti.
+window.TOPICS.find(t => t.id === "articoli-determinativi").sezioni.find(s => s.titolo === "Forme principali").html += "<p><strong>Lezione 04, diapositiva 5.</strong> Gli esempi mostrano il singolare e il plurale: <em>il libro → i libri</em>, <em>lo studente → gli studenti</em>, <em>l’amica → le amiche</em>, <em>lo zaino → gli zaini</em>. La scelta tra <em>il</em>, <em>lo</em> e <em>l’</em> dipende anche dal suono iniziale del nome.</p>";
+window.TOPICS.find(t => t.id === "aggettivi-possessivi").sezioni.find(s => s.titolo === "Articolo e nomi di parentela").html += "<p><strong>Lezione 04, diapositiva 10.</strong> La scheda distingue <em>mio padre</em> (nome di parentela singolare senza articolo), <em>i miei fratelli</em> (plurale con articolo), <em>la mia mamma</em> e <em>il tuo fratellino</em> (forme modificate) e <em>il loro padre</em> (possessivo <em>loro</em>).</p>";
+window.TOPICS.find(t => t.id === "pronomi-possessivi").sezioni.find(s => s.titolo === "Nelle domande della lezione").html += "<p><strong>Lezione 04, diapositiva 7.</strong> «Questa penna è di Shohid. È la sua» e «Queste cuffie sono di Maya. Sono le sue»: <em>la sua</em> e <em>le sue</em> sostituiscono il nome dell’oggetto. L’articolo e il possessivo concordano con <em>penna</em> e <em>cuffie</em>, non con la persona proprietaria.</p>";
+window.TOPICS.find(t => t.id === "passato-prossimo").sezioni.find(s => s.titolo === "Con avere").html += "<p><strong>Lezione 05, pagina 9 del libro.</strong> Nel confronto «Abubakar ha studiato / Laura ha studiato / I fratelli hanno studiato / Le sorelle hanno studiato», il participio <em>studiato</em> mantiene la stessa forma. Nel confronto con <em>essere</em>, invece, si legge <em>nato, nata, nati, nate</em> secondo il soggetto.</p>";
+window.TOPICS.find(t => t.id === "ausiliari-essere-avere").sezioni.find(s => s.titolo === "Esercizi").html += "<p><strong>Lezione 06, esercizi 11 e 12.</strong> Il primo chiede le forme di <em>avere</em> in frasi come «Nina ha fatto anche l’università»; il secondo le forme di <em>essere</em> in «Nina è arrivata in Italia». Con <em>essere</em>, <em>arrivata</em> concorda con il soggetto femminile.</p>";
+window.TOPICS.find(t => t.id === "participio-passato").sezioni.find(s => s.titolo === "Participi irregolari presenti nei materiali").html += "<p><strong>Lezione 06, esercizio 15.</strong> Il libro chiede anche <em>mettere → messo</em>, <em>chiudere → chiuso</em>, <em>perdere → perso</em>, <em>rompere → rotto</em> e <em>vincere → vinto</em>. Questi participi vanno riconosciuti singolarmente: non basta aggiungere <em>-uto</em> a ogni verbo in <em>-ere</em>.</p>";
+window.TOPICS.find(t => t.id === "concordanza-participio").sezioni.find(s => s.titolo === "Applicazione").html += "<p><strong>Lezione 06, esercizio 13.</strong> La scheda contiene «Abubakar è rimasto a casa» e «Laura è tornata a casa»: con <em>essere</em> il participio concorda con il soggetto. Negli esempi «hanno mangiato» e «hanno parlato», con <em>avere</em>, il participio resta invariato.</p>";
+
+// Revisione grammaticale (tanda 6): Lezioni 03, 02 e 01.
+// Solo integrazioni nelle schede grammaticali esistenti, da fonti originali.
+window.TOPICS.find(t => t.id === "proposizioni-causali").sezioni.find(s => s.titolo === "Perché + verbo coniugato").html += "<p><strong>Lezione 01 — perché e per questo.</strong> Nel testo Li dice: «Voglio imparare l’italiano <strong>perché</strong> è importante per il mio lavoro. <strong>Per questo</strong> frequento un corso di lingua italiana». <em>Perché</em> introduce il motivo; <em>per questo</em> collega quel motivo alla decisione di frequentare il corso. Non sono due modi identici di costruire la frase.</p>";
+window.TOPICS.find(t => t.id === "preposizioni-semplici").sezioni.find(s => s.titolo === "Luogo e provenienza").html += "<p><strong>Lezione 02 — città e Paesi.</strong> La lavagna corregge «in Mendoza» con «<strong>a Mendoza</strong>» e riepiloga «<strong>a</strong> + nome di città» (a Milano, a Mendoza) e «<strong>in</strong> + nome di Stato» (in Italia, in Ecuador). Sono le costruzioni di luogo impiegate in questi esempi della classe.</p>";
+window.TOPICS.find(t => t.id === "verbo-esserci").sezioni.find(s => s.titolo === "Descrivere la propria città").html += "<p><strong>Esempi originali della Lezione 02:</strong> «A Mendoza <strong>ci sono</strong> molti alberi» (plurale) e «A Teheran <strong>c’è</strong> una torre che si chiama Milad» (singolare). Le due costruzioni servono a dire che cosa è presente nel luogo descritto.</p>";
+window.TOPICS.find(t => t.id === "preposizioni-semplici").sezioni.find(s => s.titolo === "Luogo e provenienza").html += "<p><strong>Lezione 03 — verbi e preposizioni di luogo.</strong> Nella tabella del libro: «Vado <strong>in</strong> Francia», «Vado <strong>a</strong> Parigi», «Vado <strong>in</strong> Europa»; invece «Parto <strong>per</strong> la Francia», «Parto <strong>per</strong> Parigi», «Parto <strong>per</strong> l’Europa». La preposizione si sceglie in base alla costruzione e al nome che segue; <em>per la</em> e <em>per l’</em> sono preposizione semplice seguita da articolo, non una parola articolata.</p>";
+window.TOPICS.find(t => t.id === "preposizioni-articolate").sezioni.find(s => s.titolo === "Esempi della lezione").html += "<p><strong>Lezione 03 — provenienza con da.</strong> Il libro propone «Vengo <strong>dalla</strong> Francia» e «Vengo <strong>dall’</strong>Europa», ma «Vengo <strong>da</strong> Parigi» (città senza articolo). La lavagna aggiunge «Vengo <strong>dal</strong> Bangladesh» e «Vengo <strong>dall’</strong>Iran». <em>Dalla, dall’, dal</em> uniscono <em>da</em> a un articolo; <em>da Parigi</em> resta una preposizione semplice.</p>";

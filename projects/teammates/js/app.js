@@ -1,6 +1,6 @@
 import {stateBadge} from './presentation.js';
 import {mountFaq} from './faq-content.js';
-import { eventSport,individualSport,sportLabel,positionFor,positionLabel,practicedSports,SPORTS,fillOptions } from './sports.js';
+import { eventSport,sportLabel,positionFor,positionLabel,practicedSports,SPORTS,fillOptions } from './sports.js';
 import { costLabel, validCurrency } from './currency.js';
 import { radius, distanceForSearch } from './geo.js';
 import { guardedOperation, coordinated } from './operations.js';
@@ -18,8 +18,6 @@ const modal=byId('create-modal'),form=byId('create-match-form'),fields=eventForm
 const publicView=byId('public-view'),faq=byId('faqs');
 byId('nav-profile').addEventListener('click',e=>{e.preventDefault();if(!currentUser)loginWithGoogle();});
 mountFaq(faq);
-const disciplines=publicView.querySelector('.disciplines');
-if(disciplines){const icons=Object.values(SPORTS).map(s=>{const span=document.createElement('span');span.textContent=s.icon;span.title=s.label;span.setAttribute('aria-label',s.label);return span;});const caption=disciplines.querySelector('p');disciplines.replaceChildren(...icons,...(caption?[caption]:[]));}
 function showFaq(){const open=location.hash==='#faqs';faq.classList.toggle('hidden',!currentUser||!open);if(open&&!currentUser){location.replace('faq.html');return;}if(open)requestAnimationFrame(()=>faq.scrollIntoView());}
 addEventListener('hashchange',showFaq);
 function stop(){feedRevision++;stopMatches=null;summaries=[];searchResults=[];}
@@ -58,7 +56,7 @@ function renderDashboard(){
  const list=summaries.filter(m=>!m.ownEvent&&m.isAccepted&&active(m));byId('accepted-matches').innerHTML=list.length?list.map(m=>`<div class="card"><div class="sport-label">${h(sportLabel(m),60)}</div><h3>${h(m.title,40)}</h3><p class="muted">${h(m.date,10)} · ${h(m.time,5)} · ${h(m.location?.name,50)}</p><a class="btn btn-primary" href="match.html?id=${encodeURIComponent(m.id)}&amp;mode=refuerzo">Ingresar al evento</a></div>`).join(''):'<div class="card muted">No tenés refuerzos aceptados.</div>';
 }
 function renderSearch(){
- byId('matches-list').innerHTML=searchResults.length?searchResults.map(m=>`<div class="card"><div class="flex-between" style="margin-bottom:8px"><div>${stateBadge(m.state)} <span class="badge badge-urgent">${individualSport(m.sport)?'⚡ Busca participantes':`⚡ Falta ${h(positionLabel(m.neededPosition),30,'Jugador')}`}</span></div><span class="badge badge-neutral">📍 A ${m.distanceKm.toFixed(1)} km aprox.</span></div><div class="sport-label">${h(sportLabel(m),60)}</div><h3>${h(m.title,40)}</h3><p class="muted">📅 ${h(m.date,10)} · ⏰ ${h(m.time,5)} hs<br>🏟️ ${h(m.location?.name,50)} (${h(m.surface,30)}) · ${h(m.intensity,30)}</p><div class="flex-between"><span class="muted">${m.count}/${m.cap} confirmados · ${h(m.cost,50)}</span><a class="btn btn-primary" href="match.html?id=${encodeURIComponent(m.id)}&amp;mode=refuerzo">${individualSport(m.sport)?'Ver evento':'Ver partido'}</a></div></div>`).join(''):'';
+ byId('matches-list').innerHTML=searchResults.length?searchResults.map(m=>`<div class="card"><div class="flex-between" style="margin-bottom:8px"><div>${stateBadge(m.state)} <span class="badge badge-urgent">⚡ Falta ${h(positionLabel(m.neededPosition),30,'Jugador')}</span></div><span class="badge badge-neutral">📍 A ${m.distanceKm.toFixed(1)} km aprox.</span></div><div class="sport-label">${h(sportLabel(m),60)}</div><h3>${h(m.title,40)}</h3><p class="muted">📅 ${h(m.date,10)} · ⏰ ${h(m.time,5)} hs<br>🏟️ ${h(m.location?.name,50)} (${h(m.surface,30)}) · ${h(m.intensity,30)}</p><div class="flex-between"><span class="muted">${m.count}/${m.cap} confirmados · ${h(m.cost,50)}</span><a class="btn btn-primary" href="match.html?id=${encodeURIComponent(m.id)}&amp;mode=refuerzo">Ver partido</a></div></div>`).join(''):'';
 }
 function clearSearch(){searchResults=[];byId('matches-list').replaceChildren();byId('search-status').textContent='';}
 byId('filter-sport').addEventListener('change',()=>{byId('filter-sport').setCustomValidity('');clearSearch();});byId('search-radius').addEventListener('change',clearSearch);

@@ -1,4 +1,4 @@
-import { SPORTS,validSport,eventSport,neededPositions,positionFor,sportDetails } from './sports.js';
+import { SPORTS,validSport,individualSport,eventSport,neededPositions,positionFor,sportDetails } from './sports.js';
 import { radius, resolveLocation, LOCATION_ERROR } from './geo.js';
 import { coordinates, mapsURL } from './validation.js';
 import { isRecord, own, validUid, eventTime, OPTIONS, validateProfile, photoURL, fail, choice, validateEvent } from './validation.js';
@@ -9,7 +9,7 @@ export const applicants = m => isRecord(m?.applicants) ? m.applicants : {};
 export const playerCount = m => Object.keys(players(m)).length;
 export function capacity(m) {
   if (Number.isInteger(m?.maxPlayers) && m.maxPlayers>=1 && m.maxPlayers<=40) return m.maxPlayers;
-  return m?.maxPlayers==null && validSport(eventSport(m)) && SPORTS[eventSport(m)].formats.includes(Number(m?.format)) ? Number(m.format)*2 : 0;
+  return m?.maxPlayers==null && validSport(eventSport(m)) && !individualSport(eventSport(m)) && SPORTS[eventSport(m)].formats.includes(Number(m?.format)) ? Number(m.format)*2 : 0;
 }
 export const hasPlayer = (m,uid) => own(players(m),uid)!=null;
 export const hasApplicant = (m,uid) => own(applicants(m),uid)!=null;
@@ -47,7 +47,7 @@ export function assertApply(m,uid,now=Date.now()) {
 }
 export function playerRecord(profile,user,sport='futbol') {
   const p=validateProfile(profile);
-  const position=positionFor(p,sport);if(!validSport(sport)||!SPORTS[sport].positions.includes(position))fail('Completá tu posición en esta disciplina desde tu perfil.');
+  const position=positionFor(p,sport);if(!validSport(sport)||!SPORTS[sport].positions.includes(position))fail(individualSport(sport)?'Agregá esta disciplina a tu perfil.':'Completá tu posición en esta disciplina desde tu perfil.');
   return {name:p.displayName,photoURL:photoURL(user.photoURL),position,role:'titular'};
 }
 export function applicantRecord(profile,user,now=Date.now(),sport='futbol') {

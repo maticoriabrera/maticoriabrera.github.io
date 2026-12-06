@@ -1,4 +1,4 @@
-import { SPORTS, validSport, formatLabel, fillOptions, eventSport } from './sports.js';
+import { SPORTS, validSport, individualSport, formatLabel, fillOptions, eventSport } from './sports.js';
 import { currencySymbol } from './currency.js';
 import { validateEvent, validateProfile, validateSportProfile, choice, OPTIONS, localDate, fail, validateCurrency } from './validation.js';
 import { resolveLocation, LOCATION_ERROR } from './geo.js';
@@ -47,9 +47,13 @@ export function eventForm(form,{isEdit=false}={}){
   function setCurrency(code){currency=code||null;form.querySelector('label[for="m-cost"]').textContent=`Costo por jugador${currencySymbol(currency)?' ('+currencySymbol(currency)+')':''}`;}
   const refreshDate=()=>{const now=new Date(),date=localDate(now);field('m-date').min=date;const next=new Date(now.getTime()+60000);field('m-time').min=field('m-date').value===date&&localDate(next)===date?`${String(next.getHours()).padStart(2,'0')}:${String(next.getMinutes()).padStart(2,'0')}`:'';};
   refreshDate();field('m-date').addEventListener('focus',refreshDate);field('m-date').addEventListener('change',refreshDate);field('m-time').addEventListener('focus',refreshDate);
-  function updateSport(){const key=field('m-sport').value,info=validSport(key)?SPORTS[key]:null;fillOptions(field('m-format'),(info?.formats||[]).map(n=>[n,formatLabel(key,n)]),'Seleccioná un formato');fillOptions(field('m-surface'),info?.surfaces||[],'Seleccioná una superficie');field('m-capacity').value='';for(const id of ['m-format','m-surface','m-capacity']){field(id).setCustomValidity('');showFieldError(field(id),'');}}
+  fillOptions(field('m-sport'),Object.keys(SPORTS).map(key=>[key,SPORTS[key].label]),'Seleccioná un deporte');
+  const placeField=field('m-place'),placeLabel=placeField.closest('.form-group')?.querySelector('label'),placePlaceholder=placeField.placeholder;
+  const surfaceGroup=field('m-surface').closest('.form-group'),surfaceLabel=surfaceGroup?.querySelector('label');
+  const formatGroup=field('m-format').closest('.form-group');
+  function updateSport(){const key=field('m-sport').value,info=validSport(key)?SPORTS[key]:null;fillOptions(field('m-format'),(info?.formats||[]).map(n=>[n,formatLabel(key,n)]),'Seleccioná un formato');fillOptions(field('m-surface'),info?.surfaces||[],'Seleccioná una superficie');const individual=individualSport(key);formatGroup?.classList.toggle('hidden',individual);formatGroup?.parentElement?.classList.toggle('grid-2',!individual);field('m-format').required=!individual;field('m-format').disabled=individual;if(individual)field('m-format').value='1';if(placeLabel)placeLabel.textContent=individual?'Punto de encuentro':'Nombre del establecimiento';placeField.placeholder=individual?'Ej.: Entrada principal del parque':placePlaceholder;if(surfaceLabel)surfaceLabel.textContent=key==='natacion'?'Entorno':'Superficie';field('m-capacity').value='';for(const id of ['m-format','m-surface','m-capacity']){field(id).setCustomValidity('');showFieldError(field(id),'');}}
   field('m-sport').addEventListener('change',updateSport);
-  field('m-format').addEventListener('change',()=>{field('m-capacity').value=field('m-format').value?String(Number(field('m-format').value)*2):'';});
+  field('m-format').addEventListener('change',()=>{if(individualSport(field('m-sport').value))return;field('m-capacity').value=field('m-format').value?String(Number(field('m-format').value)*2):'';});
   const mapField=field('m-maps'), defaultMapPlaceholder=mapField.placeholder;
   let locationRejected=false;
   function mapValue(raw=mapField.value){return resolveLocation({name:value(form,'m-place').trim(),mapsUrl:raw.trim()},original);}

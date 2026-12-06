@@ -32,7 +32,7 @@
  // A themed, accessible confirmation: irreversible actions never happen on dismissal.
  let pendingConfirm=null;
  window.dismissConfirmation=()=>pendingConfirm?.(false);
- window.askConfirmation=({title,message,accept='Confirmar',cancel='Volver al evento'})=>{
+ window.askConfirmation=({title,message,accept='Confirmar',cancel='Volver al evento',positive=false})=>{
    if(running||pendingConfirm)return Promise.resolve(false);
    const dialog=document.createElement('dialog');
    if(typeof dialog.showModal!=='function')return Promise.resolve(window.confirm(`${title}\n\n${message}`));
@@ -41,7 +41,7 @@
    const body=document.createElement('p');body.id='tm-confirm-message';body.textContent=message;
    const actions=document.createElement('div');actions.className='event-actions';
    const back=document.createElement('button');back.type='button';back.className='btn btn-outline';back.textContent=cancel;
-   const proceed=document.createElement('button');proceed.type='button';proceed.className='btn btn-danger';proceed.textContent=accept;
+   const proceed=document.createElement('button');proceed.type='button';proceed.className=positive?'btn btn-primary':'btn btn-danger';proceed.textContent=accept;
    actions.append(back,proceed);dialog.append(heading,body,actions);document.body.append(dialog);
    return new Promise(resolve=>{
      let finished=false;

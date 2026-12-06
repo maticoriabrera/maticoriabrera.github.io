@@ -1,5 +1,5 @@
 import { SPORTS,validSport,eventSport,neededPositions,positionFor,sportDetails } from './sports.js';
-import { radius } from './geo.js';
+import { radius, resolveLocation, LOCATION_ERROR } from './geo.js';
 import { coordinates, mapsURL } from './validation.js';
 import { isRecord, own, validUid, eventTime, OPTIONS, validateProfile, photoURL, fail, choice, validateEvent } from './validation.js';
 const ACTIVE=['abierto','completo'];
@@ -84,20 +84,25 @@ export function decideApplicant(m,uid,target,accept,now=Date.now()) {
 }
 export function editEvent(m,uid,data,now=Date.now()) {
   assertOwner(m,uid);assertActive(m,now);
-  const clean=validateEvent(data,now);
+  const clean=validateEvent({...data,location:resolveLocation(data.location,m.location)},now);
   if(status(m,now)==='completo')m.lookingForSub=false;
   if(clean.maxPlayers<playerCount(m)) fail('La cantidad de plazas no puede ser menor que las asistencias confirmadas.','m-capacity');
   if(eventSport(clean)!==eventSport(m))fail('No se puede cambiar la disciplina de un evento creado.','m-sport');
   const changed=clean.location.name!==m.location?.name || clean.location.mapsUrl!==m.location?.mapsUrl;
-  if(changed){m.lookingForSub=false;delete m.searchRadius;delete m.applicants;delete m.acceptedReferees;clean.location.verified=false;clean.location.lat=null;clean.location.lng=null;}
-  else clean.location=m.location;
+  if(changed){m.lookingForSub=false;delete m.searchRadius;delete m.applicants;delete m.acceptedReferees;}
+  
   if(m.currency==null)delete clean.currency;else clean.currency=m.currency;
   Object.assign(m,clean); return normalizeCapacityStatus(m);
 }
 export function changeSub(m,uid,enabled,position,now=Date.now(),settings=null) {
   assertOwner(m,uid);assertActive(m,now);
   if(typeof enabled!=='boolean') fail('La opción de refuerzos no es válida.');
-  if(enabled){assertAvailable(m,now);if(settings){const c=coordinates(settings.point);if(c.lat===null||settings.verified!==true||settings.mapsUrl!==m.location?.mapsUrl||settings.name!==m.location?.name||!mapsURL(m.location?.mapsUrl))fail('Verificá la ubicación del evento.');m.location={...m.location,...c,verified:true};m.searchRadius=radius(settings.radius);}else if(m.location?.verified!==true||coordinates(m.location).lat===null)fail('Verificá la ubicación del evento.');else radius(m.searchRadius);}
+  if(enabled){
+    assertAvailable(m,now);
+    if(settings&&(settings.mapsUrl!==m.location?.mapsUrl||settings.name!==m.location?.name))fail(LOCATION_ERROR);
+    const location=resolveLocation(m.location,m.location), range=radius(settings?.radius??m.searchRadius);
+    m.location=location; m.searchRadius=range;
+  }
   m.lookingForSub=enabled; m.neededPosition=choice(position,neededPositions(eventSport(m)),'Puesto buscado');return m;
 }
 export function cancelEvent(m,uid,now=Date.now()) {assertOwner(m,uid);assertActive(m,now);m.status='cancelado';m.lookingForSub=false;return m;}

@@ -43,5 +43,5 @@ form.addEventListener('submit',async e=>{
   try{readProfileForm(form);}catch(err){formError(form,err);return;}
   const uid=currentUser?.uid;
   const result=await guardedOperation(uid,'profile','Guardando tus cambios…',async()=>{const user=await assertSession(uid);const profile=readProfileForm(form);await set(ref(db,`users/${uid}`),{...profile,photoURL:photoURL(user.photoURL)});});
-  if(result?.ok&&currentUser?.uid===uid){const target=sessionStorage.getItem('tm-return');sessionStorage.removeItem('tm-return');const m=target?.match(/^match\.html\?id=([A-Za-z0-9_-]{20})(?:&mode=refuerzo)?$/);location.href=m&&validMatchId(m[1])?target:'index.html';}
+  if(result?.ok&&currentUser?.uid===uid){const target=sessionStorage.getItem('tm-return');sessionStorage.removeItem('tm-return');const m=target?.match(/^match\.html\?id=([A-Za-z0-9_-]{20})(?:&(?:mode=refuerzo|view=participants|view=applicants))?$/);location.href=m&&validMatchId(m[1])?target:'index.html';}
 });

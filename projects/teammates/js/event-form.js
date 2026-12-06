@@ -1,7 +1,7 @@
 import { SPORTS, validSport, formatLabel, fillOptions, eventSport } from './sports.js';
 import { currencySymbol } from './currency.js';
-import { validateEvent, validateProfile, validateSportProfile, choice, OPTIONS, localDate, fail, coordinates, mapsURL, validateCurrency } from './validation.js';
-import { extractCoordsFromUrl } from './geo.js';
+import { validateEvent, validateProfile, validateSportProfile, choice, OPTIONS, localDate, fail, validateCurrency } from './validation.js';
+import { resolveLocation, LOCATION_ERROR } from './geo.js';
 export function formError(form,e){
   const field=e?.field && form.querySelector(`#${e.field}`);
   if(field && e.publicMessage){field.setCustomValidity(e.publicMessage);showFieldError(field,e.publicMessage);field.focus();return;}
@@ -50,19 +50,27 @@ export function eventForm(form,{isEdit=false}={}){
   function updateSport(){const key=field('m-sport').value,info=validSport(key)?SPORTS[key]:null;fillOptions(field('m-format'),(info?.formats||[]).map(n=>[n,formatLabel(key,n)]),'Seleccioná un formato');fillOptions(field('m-surface'),info?.surfaces||[],'Seleccioná una superficie');field('m-capacity').value='';for(const id of ['m-format','m-surface','m-capacity']){field(id).setCustomValidity('');showFieldError(field(id),'');}}
   field('m-sport').addEventListener('change',updateSport);
   field('m-format').addEventListener('change',()=>{field('m-capacity').value=field('m-format').value?String(Number(field('m-format').value)*2):'';});
-  field('m-maps').addEventListener('input',()=>{const f=field('m-maps');if(f.value&&!mapsURL(f.value.trim()))f.setCustomValidity('Pegá un enlace HTTPS válido de Google Maps.');});
+  const mapField=field('m-maps'), defaultMapPlaceholder=mapField.placeholder;
+  let locationRejected=false;
+  function mapValue(raw=mapField.value){return resolveLocation({name:value(form,'m-place').trim(),mapsUrl:raw.trim()},original);}
+  function mapFailure(){locationRejected=true;mapField.value='';mapField.placeholder=LOCATION_ERROR;mapField.setCustomValidity(LOCATION_ERROR);showFieldError(mapField,LOCATION_ERROR);}
+  function checkMap(raw=mapField.value){try{const loc=mapValue(raw);locationRejected=false;mapField.value=loc.mapsUrl;mapField.placeholder=defaultMapPlaceholder;mapField.setCustomValidity('');showFieldError(mapField,'');return loc;}catch{mapFailure();return null;}}
+  mapField.addEventListener('paste',e=>{const raw=e.clipboardData?.getData('text');if(typeof raw==='string'&&raw){e.preventDefault();checkMap(raw);}});
+  mapField.addEventListener('input',()=>{locationRejected=false;mapField.placeholder=defaultMapPlaceholder;});
+  mapField.addEventListener('change',()=>{if(mapField.value)checkMap();else if(locationRejected)mapFailure();});
+  mapField.addEventListener('blur',()=>{if(mapField.value)checkMap();else if(locationRejected)mapFailure();});
+  field('m-place').addEventListener('change',()=>{if(mapField.value)checkMap();});
   function read(){
-    const mapsUrl=value(form,'m-maps').trim();
-    const same=original&&mapsURL(mapsUrl)===mapsURL(original.mapsUrl)&&value(form,'m-place').trim()===original.name;
-    const c=same?{...coordinates(original),...(original.verified===true?{verified:true}:{})}:{...(extractCoordsFromUrl(mapsUrl)||{lat:null,lng:null})};
-    return validateEvent({sport:value(form,'m-sport'),title:value(form,'m-title'),date:value(form,'m-date'),time:value(form,'m-time'),location:{name:value(form,'m-place'),mapsUrl,...c},format:value(form,'m-format'),maxPlayers:value(form,'m-capacity'),surface:value(form,'m-surface'),intensity:value(form,'m-intensity'),matchCategory:value(form,'m-category'),costPerPlayer:value(form,'m-cost'),notes:value(form,'m-notes'),...(currency?{currency:validateCurrency(currency)}:{})});
+    const c=checkMap();if(!c)fail(LOCATION_ERROR,'m-maps');
+    return validateEvent({sport:value(form,'m-sport'),title:value(form,'m-title'),date:value(form,'m-date'),time:value(form,'m-time'),location:c,format:value(form,'m-format'),maxPlayers:value(form,'m-capacity'),surface:value(form,'m-surface'),intensity:value(form,'m-intensity'),matchCategory:value(form,'m-category'),costPerPlayer:value(form,'m-cost'),notes:value(form,'m-notes'),...(currency?{currency:validateCurrency(currency)}:{})});
   }
-  function reset(){original=null;setCurrency(null);form.reset();updateSport();refreshDate();resetValidation();}
+  function reset(){original=null;locationRejected=false;setCurrency(null);form.reset();mapField.placeholder=defaultMapPlaceholder;updateSport();refreshDate();resetValidation();}
   function fill(m,cap){
     reset();field('m-sport').value=eventSport(m);updateSport();if(isEdit)field('m-sport').disabled=true;const values={'m-title':m.title,'m-date':m.date,'m-time':m.time,'m-place':m.location?.name,'m-maps':m.location?.mapsUrl,'m-format':m.format,'m-capacity':cap,'m-surface':m.surface,'m-intensity':m.intensity,'m-category':m.matchCategory,'m-cost':m.costPerPlayer,'m-notes':m.notes};
     for(const [id,v] of Object.entries(values))field(id).value=typeof v==='string'||typeof v==='number'?v:'';
     original=m.location;setCurrency(m.currency);
     resetValidation();refreshDate();
+    if(mapField.value)checkMap();
   }
   return {read,reset,fill,refreshDate,setCurrency,attends:()=>field('m-attend')?.checked===true};
 }

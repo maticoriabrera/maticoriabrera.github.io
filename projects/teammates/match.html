@@ -2,6 +2,16 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TeamMates">
+  <meta property="og:title" content="TeamMates — Invitación a un evento deportivo">
+  <meta property="og:description" content="Consultá el evento en TeamMates y confirmá tu asistencia si hay plazas disponibles.">
+  <meta property="og:image" content="https://maticoriabrera.github.io/projects/teammates/img/share-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com https://*.firebaseio.com; style-src 'self' 'unsafe-inline'; img-src 'self' https://googleusercontent.com https://*.googleusercontent.com data:; connect-src 'self' https://*.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com https://*.firebaseapp.com https://www.gstatic.com https://accounts.google.com https://apis.google.com; frame-src https://*.firebaseapp.com https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,7 +21,7 @@
 <body class="auth-pending private-page">
 <header><div class="header-inner"><a href="index.html" class="logo"><img class="icon" src="img/brand.svg" alt=""><span>Team<em>Mates</em><small>Tu punto de encuentro deportivo</small></span></a><nav aria-label="Navegación"><a class="nav-link" href="index.html"><img class="icon" src="img/home.svg" alt=""> Inicio</a><a class="nav-link" href="index.html#faqs"><img class="icon" src="img/faq.svg" alt=""> FAQ</a><a class="nav-link" id="nav-profile" href="index.html"><img class="icon" src="img/profile.svg" alt=""> <span>Iniciar sesión</span></a><div id="user-nav" class="hidden"><a href="profile.html" class="user-chip"><img id="nav-avatar" class="avatar" alt=""><span id="nav-name"></span></a></div></nav></div></header>
 
-  <div class="container match-toolbar flex-between"><a href="index.html" class="btn btn-outline">← Volver</a><button id="btn-copy-link" class="btn btn-outline hidden">Copiar enlace del evento</button></div><main class="container" id="match-container">
+  <div class="container match-toolbar flex-between"><a id="btn-back" href="index.html" class="btn btn-outline">← Volver</a><button id="btn-copy-link" class="btn btn-outline hidden">Copiar enlace del evento</button></div><main class="container" id="match-container">
     <p class="muted" style="text-align: center; margin-top: 40px;">Cargando partido...</p>
   </main>
 
@@ -43,7 +53,7 @@
         </div>
         <div class="form-group">
           <label>Link de Google Maps</label>
-          <input type="url" id="m-maps" maxlength="2048" pattern="https:.*" placeholder="Google Maps → Compartir → Copiar enlace" required>
+          <input type="url" id="m-maps" maxlength="2048" pattern="https:.*" placeholder="Google Maps → Copiar URL completa" required>
           <a class="btn btn-outline" style="margin-top:6px" href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer">Abrir Google Maps</a>
         </div>
         <div class="form-group"><label for="m-sport">Disciplina deportiva *</label><select id="m-sport" required><option value="">Seleccioná un deporte</option><option value="futbol">Fútbol</option><option value="basketball">Basketball</option><option value="voley">Vóleibol</option></select></div>

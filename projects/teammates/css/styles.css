@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
 
 :root {
   --bg: #F8FAFC;
@@ -17,7 +17,7 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
 body {
-  font-family: 'Inter', sans-serif;
+  font-family: Inter, Arial, sans-serif;
   background-color: var(--bg);
   color: var(--text);
   line-height: 1.5;
@@ -180,3 +180,27 @@ html{background:#031020 url('../img/background.webp') center/cover fixed no-repe
 .profile-sports{margin:24px 0}.profile-sports h3{margin-bottom:14px}.sport-profile-row{border:1px solid #31546c;border-radius:12px;padding:16px;margin-bottom:12px}.sport-row-top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center}.sport-remove{min-height:44px}.sport-profile-row .form-group:last-child{margin-bottom:12px}.search-selectors,.match-toolbar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.search-selectors{margin-bottom:16px}.search-selectors select{width:100%;min-width:0}.match-toolbar .btn{width:100%;min-height:52px;height:100%;display:flex;align-items:center;justify-content:center;text-align:center;margin:0}.match-toolbar .btn.hidden{display:none!important}.match-toolbar:has(#btn-copy-link.hidden){grid-template-columns:1fr}.faq-link{color:inherit;text-decoration:none}.faq-link:hover{border-color:#8deaff}.faq-page .faq-section{margin-top:0}#public-view .share-note{min-height:105px;margin:16px 0;padding:16px;box-shadow:none;background:#0a2c46;border:1px solid #277e79;border-radius:16px}#public-view .share-note .icon{flex-shrink:0}#public-view .share-note span,#public-view .share-note p{flex:1;min-width:0}@media(max-width:600px){#public-view .share-note{min-height:130px;padding:12px}.match-toolbar .btn{min-height:52px}.sport-profile-row{padding:12px}}@media(max-width:350px){.search-selectors,.match-toolbar{grid-template-columns:1fr}}
 
 .public-info-notes{display:grid;grid-auto-rows:1fr;gap:16px;margin:20px 0}#public-view .public-info-notes .share-note{margin:0;height:100%}.public-enter .faq-link{transition-delay:2.15s}
+
+/* V8: same header and page proportions; new event sections only */
+.event-state{display:inline-block;color:#fff!important;padding:5px 13px;border-radius:999px;font-weight:700;white-space:nowrap;font-size:.84rem}
+.state-open{background:#08743a}.state-full,.state-cancelled,.state-closed{background:#a52e40}
+.event-overview{display:grid;grid-template-columns:128px minmax(0,1fr);gap:18px;align-items:start}.event-photo{width:100%;aspect-ratio:1;object-fit:cover;border-radius:13px}.event-overview h1{font-size:1.35rem;margin:10px 0}.event-overview .event-actions{grid-column:1/-1}.event-details{min-width:0;overflow-wrap:anywhere}.event-meta{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;margin:12px 0}.event-share{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.event-share .icon{width:34px;height:34px}.event-share .share-copy{flex:1 1 200px}.event-share #btn-copy-link{flex:0 1 auto}.event-share .share-slot{flex:0 1 auto}.event-share .share-slot input{min-width:0;max-width:100%}.event-card-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}.event-card-heading h3{margin:0}.reinforcement-panel{border:1px solid #46bbd3;box-shadow:0 0 15px #1bc1cf19;display:grid;grid-template-columns:110px minmax(0,1fr);gap:18px;align-items:center}.radar-icon{width:100%;max-width:110px;aspect-ratio:1;object-fit:contain;opacity:.65}.reinforcement-panel.is-searching .radar-icon{opacity:1}.reinforcement-panel h3{font-size:1.25rem}.radar-content{min-width:0}.radar-content .form-group{margin-bottom:8px}.radar-actions{margin-top:10px}.radar-status{color:#c4d6e5;font-size:.9rem}.is-searching .radar-status{color:#91efc5}.application-summary{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:12px;border:1px solid #397987;border-radius:12px;background:#0b344755;margin-top:16px}.application-summary.has-applicants strong{color:#ffbc61}.event-management .player-row{flex-wrap:wrap;gap:10px}.event-management .player-info{flex:1 1 200px}.event-management .event-actions{margin:0}.match-toolbar .btn{flex:1 1 auto}.match-toolbar .btn:only-child{flex:1}.match-toolbar .hidden{display:none!important}.match-toolbar .btn{max-width:none}#search-status{min-height:3em;line-height:1.45;margin:8px 0;overflow-wrap:anywhere}#m-maps[aria-invalid="true"]::placeholder{color:#ffb5b5}.location-inline-error{color:#ffb5b5;margin-top:10px}.radar-content .btn{min-height:42px}.state-full,.state-closed{color:#fff!important}
+@media(max-width:600px){.event-overview{grid-template-columns:76px minmax(0,1fr);gap:12px}.event-overview h1{font-size:1.15rem}.event-meta{grid-template-columns:1fr}.event-overview .event-actions{gap:8px}.event-share .share-slot,.event-share #btn-copy-link{width:100%}.reinforcement-panel{grid-template-columns:62px minmax(0,1fr);gap:12px;align-items:start}.radar-content .grid-2{grid-template-columns:1fr}.application-summary .btn{width:100%}.event-card-heading .btn{width:100%}.radar-icon{margin-top:4px}}
+@media(max-width:370px){.reinforcement-panel{grid-template-columns:1fr}.radar-icon{width:60px}.event-overview{grid-template-columns:1fr}.event-photo{width:90px}}
+
+#btn-gps::before{content:"";background:url('../img/radar-active.svg') center/contain no-repeat;display:inline-block;width:28px;height:28px;flex:0 0 28px;margin-right:8px}#btn-apply::before{content:"";display:inline-block;width:25px;height:25px;vertical-align:middle;margin-right:8px;background:url('../img/radar-active.svg') center/contain no-repeat}.event-details .sport-label{margin-top:8px}.event-share .share-slot{max-width:100%}.event-share .share-slot .btn{white-space:normal}.event-overview .event-actions .btn{min-width:0}.location-inline-error[hidden]{display:none}@media(max-width:600px){#search-status{min-height:4.5em}.event-overview .event-actions .btn{flex-basis:100%}}
+
+/* Event detail: desktop arrangement follows the approved reference; mobile stacks actions. */
+.event-overview{grid-template-columns:120px minmax(0,1fr) 180px;align-items:start}.overview-actions{display:grid;gap:8px;align-self:center;min-width:0}.overview-actions .btn{width:100%;margin:0;white-space:normal;line-height:1.25;min-height:42px;padding:8px}.radar-switch{display:inline-flex;align-items:center;width:58px;height:32px;min-width:58px;border:1px solid #6b95a9;border-radius:999px;background:#1a3b50;padding:3px;cursor:pointer;transition:background .15s}.radar-switch span{width:24px;height:24px;border-radius:50%;background:#edfaff;box-shadow:0 1px 5px #0005;transition:transform .15s}.radar-switch[aria-checked="true"]{background:#087f81;border-color:#5ce8e7}.radar-switch[aria-checked="true"] span{transform:translateX(26px)}.radar-switch:disabled{opacity:.5;cursor:not-allowed}.radar-switch:focus-visible{outline:2px solid #83e8ff;outline-offset:3px}.radar-content .event-card-heading{flex-wrap:nowrap}.event-overview .event-meta>div{min-width:0}.event-overview .event-photo{margin-top:4px}
+@media(max-width:780px){.event-overview{grid-template-columns:100px minmax(0,1fr)}.overview-actions{grid-column:1/-1;grid-template-columns:repeat(2,minmax(0,1fr))}.overview-actions .btn:only-child{grid-column:1/-1}}
+@media(max-width:600px){.event-overview{grid-template-columns:76px minmax(0,1fr)}.event-overview .event-meta{grid-template-columns:1fr}.overview-actions .btn{font-size:.85rem}.radar-switch{width:52px;min-width:52px;height:30px}.radar-switch span{width:22px;height:22px}.radar-switch[aria-checked="true"] span{transform:translateX(22px)}}
+@media(max-width:370px){.event-overview{grid-template-columns:1fr}.overview-actions{grid-template-columns:1fr}.radar-content .event-card-heading{flex-wrap:wrap}}
+
+.match-toolbar #btn-back{flex:0 1 190px;max-width:100%}.event-share .share-slot{flex:0 1 auto}
+@media(min-width:760px){#m-maps-error:not([hidden]){position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
+@media(max-width:759px){#m-maps[aria-invalid="true"]::placeholder{color:transparent}}
+
+/* V9: destructive action centered below the two ordinary actions in the two-column layout. */
+@media (min-width:371px) and (max-width:780px){
+  .overview-actions > #btn-edit + #btn-delete-event{grid-column:1/-1;width:calc((100% - 8px)/2);justify-self:center}
+}

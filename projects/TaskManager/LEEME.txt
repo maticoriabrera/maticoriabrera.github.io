@@ -1,0 +1,99 @@
+MIS PROYECTOS — VERSIÓN 1.0
+===========================
+Gestor personal de proyectos y tareas. HTML5, CSS3 y JavaScript puro.
+No se necesita instalar dependencias, crear una cuenta ni conectarse a Internet.
+
+1. INICIAR CON VISUAL STUDIO CODE
+--------------------------------
+1) Extraer el ZIP completo en una carpeta.
+2) Abrir esa carpeta en Visual Studio Code.
+3) Abrir index.html y seleccionar Open with Live Server (extensión Live Server).
+4) Utilizar siempre el mismo navegador, perfil, dirección y puerto. Ejemplo:
+   http://127.0.0.1:5500/index.html
+   Si Live Server abre otra dirección o puerto, puede parecer que los datos
+   desaparecieron: el almacenamiento de cada origen es independiente.
+
+También se puede abrir index.html directamente, pero la persistencia de
+localStorage con file:// depende del navegador. Se recomienda Live Server.
+Live Server solo entrega archivos estáticos (y puede gestionar su recarga
+local de desarrollo); la aplicación no tiene backend ni realiza peticiones
+externas. No tiene sincronización ni comprobaciones de versiones remotas.
+
+2. UTILIZACIÓN
+--------------
+PROYECTOS
+- + en la barra lateral: escribir un nombre y pulsar Enter (o el botón aceptar).
+- Escape cancela la edición o creación.
+- Clic en el proyecto: muestra sus tareas.
+- Menú de tres puntos o clic derecho: cambiar nombre, subir, bajar o eliminar.
+- Arrastrar una fila de proyecto para reordenar.
+- El contador indica las tareas que todavía no están finalizadas.
+- Eliminar un proyecto también elimina todas sus tareas y descripciones, tras
+  una confirmación que indica la cantidad de tareas afectadas.
+- No se admiten nombres de proyecto duplicados (ignorando mayúsculas/minúsculas).
+
+TAREAS
+- Nueva tarea: escribir el nombre y pulsar Enter. Se añade al final del proyecto.
+- El estado inicial es En curso. Clic en el icono circular para cambiar a En pausa
+  o Finalizado. El estado no altera el orden manual de las tareas.
+- Clic en el nombre para editarlo. La flecha abre o cierra la descripción.
+- La descripción es texto libre multilínea, sin adjuntos; se guarda al escribir.
+- Menú de tres puntos o clic derecho: editar nombre o descripción, mover a otro
+  proyecto, subir, bajar o eliminar. También se puede arrastrar desde el asa.
+- Se permiten nombres de tarea repetidos.
+- Filtros: Todas, En curso, En pausa, Finalizadas.
+
+INTERFAZ
+- Buscar en nombres de proyectos, tareas y descripciones (Ctrl+K).
+- Tema oscuro inicial y tema claro opcional.
+- Botón de panel superior izquierdo: mostrar u ocultar proyectos.
+- Arrastrar el separador para ajustar el ancho (o usar las flechas del teclado
+  cuando el separador tiene el foco). En pantallas pequeñas, abrir/cerrar panel.
+- La aplicación recuerda el último proyecto seleccionado y el tema.
+
+3. DATOS Y RESPALDOS
+--------------------
+El JSON de proyectos y tareas se guarda automáticamente dentro del localStorage
+del navegador. NO se actualiza un archivo JSON del disco en tiempo real.
+La clave de datos es mis-proyectos.v1.data. Las preferencias se guardan aparte.
+La aplicación comienza vacía; no hay proyectos de ejemplo precargados.
+
+Exportar JSON: solicita la descarga de un archivo independiente con todos los
+proyectos, tareas, estados, descripciones y su orden. Comprueba que la descarga
+se haya completado y conserva el archivo en una carpeta segura.
+
+Importar JSON: valida la estructura antes de modificar los datos. Tras la
+confirmación, reemplaza todos los proyectos locales. Si había datos guardados,
+solicita primero una descarga de respaldo. El navegador puede impedir o cancelar
+una descarga; por ello se recomienda exportar y verificar el respaldo antes de
+importar. Una importación no combina los proyectos de dos archivos.
+
+El almacenamiento se puede perder si se borran los datos del sitio o el perfil
+del navegador. No es compartido con otros equipos ni navegadores. Se recomienda
+exportar respaldos regularmente. No uses modo privado para datos permanentes.
+Utiliza una sola pestaña para editar. Si se detectan cambios en otra pestaña,
+la aplicación advierte y bloquea escrituras hasta recargar. Este mecanismo no
+es un sistema transaccional de edición simultánea entre pestañas.
+
+No se incluyen archivos adjuntos, calendarios, prioridades, subtareas, cuentas,
+servidores remotos ni integración con inteligencia artificial.
+
+4. ARCHIVOS
+-----------
+index.html       Interfaz y estructura.
+css/styles.css   Diseño, temas y adaptación a pantallas pequeñas.
+js/storage.js   Validación JSON y almacenamiento local.
+js/app.js       Lógica de interfaz y operaciones.
+LEEME.txt        Este documento.
+
+5. VERIFICACIÓN DE ESTA ENTREGA
+-------------------------------
+Se comprobó la sintaxis de JavaScript y se ejercitó la interfaz en Chromium
+mediante pruebas automatizadas (alta, edición, borrado, estados, descripción,
+filtros, búsqueda, traslado, reordenamiento, importación y exportación JSON,
+recuperación desde datos guardados, temas y pantalla móvil).
+La política del navegador del entorno de pruebas bloqueó la navegación al
+servidor HTTP local; por ello se montó la interfaz en Chromium con almacenamiento
+y descargas simulados. No se pudo comprobar en ese entorno la persistencia real
+entre sesiones ni la descarga física ni el arranque específico con Live Server.
+Estas comprobaciones quedan pendientes en el equipo de destino.

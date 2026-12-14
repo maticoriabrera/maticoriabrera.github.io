@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Multiview · Monitor audiovisual</title>
+  <meta name="description" content="Múltiples transmisiones en una sola pantalla.">
+  <!-- OPEN GRAPH: antes de compartir, sustituir ./ y og-preview.jpg por las
+       URLs HTTPS absolutas de la página y de su imagen. Ver README.txt. -->
+  <meta property="og:title" content="Multiview">
+  <meta property="og:description" content="Múltiples transmisiones en una sola pantalla.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Multiview">
+  <meta property="og:url" content="./">
+  <meta property="og:image" content="og-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1143">
+  <meta property="og:image:height" content="1376">
+  <meta property="og:image:alt" content="Logotipo de Multiview con cuatro pantallas azules y el texto Múltiples transmisiones en una sola pantalla.">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="3" width="12" height="12" rx="2"/><rect x="17" y="3" width="12" height="12" rx="2"/><rect x="3" y="17" width="12" height="12" rx="2"/><rect class="accent" x="17" y="17" width="12" height="12" rx="2"/></svg><div><h1>Multi<span>view</span></h1><p>MONITOR DE VIDEO <span class="version">V3.0</span></p></div></div>
+    <div class="summary"><span id="layout-tag" class="layout-tag">2 × 2</span><span id="playing-count">0 / 4 reproduciendo</span><span id="audio-summary" class="audio-summary">Audio: silenciado</span></div>
+    <div class="toolbar">
+      <div class="layout-switch" role="group" aria-label="Modo de visualización">
+        <button id="layout-grid" type="button" aria-pressed="true" title="Cuatro canales del mismo tamaño">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="7" height="7"/>
+            <rect x="14" y="3" width="7" height="7"/>
+            <rect x="3" y="14" width="7" height="7"/>
+            <rect x="14" y="14" width="7" height="7"/>
+          </svg>
+          Grilla
+        </button>
+        <button id="layout-focus" type="button" aria-pressed="false" title="Un canal principal y tres secundarios">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="11"/>
+            <rect x="3" y="17" width="4" height="4"/>
+            <rect x="10" y="17" width="4" height="4"/>
+            <rect x="17" y="17" width="4" height="4"/>
+          </svg>
+          Enfoque
+        </button>
+      </div>
+      <button id="mute-all" type="button">Silenciar todo</button>
+      <button id="fullscreen" type="button">Pantalla completa</button>
+    </div>
+  </header>
+  <main>
+    <div id="notice" class="notice" role="status" hidden></div>
+    <section id="grid" class="grid" aria-label="Cuatro reproductores de video"></section>
+  </main>
+  <footer><span>Iniciá cada video con Play. Elegí el audio o, en modo Enfoque, el canal principal desde su encabezado.</span><span id="save-status">Configuración local</span></footer>
+  <dialog id="editor" aria-labelledby="editor-title">
+    <form id="edit-form">
+      <h2 id="editor-title">Editar canal</h2>
+      <p class="hint">Pegá el enlace a un video o directo específico de YouTube.</p>
+      <label for="channel-name">Nombre</label><input id="channel-name" maxlength="60" required autocomplete="off">
+      <label for="channel-url">Enlace de YouTube</label><input id="channel-url" maxlength="2048" required autocomplete="off" spellcheck="false" placeholder="https://www.youtube.com/watch?v=…">
+      <p class="hint">Admite enlaces watch, live, embed, youtu.be e ID de video. No admite enlaces al perfil de un canal.</p>
+      <p id="form-error" class="error" role="alert" hidden></p>
+      <div class="dialog-actions"><button type="button" id="reset-channel">Restaurar predefinido</button><div class="spacer"></div><button type="button" id="cancel-edit">Cancelar</button><button class="primary" type="submit">Guardar canal</button></div>
+    </form>
+  </dialog>
+  <template id="tile-template">
+    <article class="tile">
+      <header class="tilebar"><div class="identity"><span class="number"></span><div class="title-wrap"><h2 class="channel-name"></h2><span class="state" aria-live="polite">Cargando…</span></div></div><div class="actions"><button class="promote icon-button" type="button" title="Ver como canal principal" aria-label="Ver como canal principal" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3h8v8M21 3l-9 9M9 5H3v16h16v-6"/></svg></button><button class="audio" type="button" aria-pressed="false" disabled><span class="audio-icon" aria-hidden="true"></span><span class="audio-label">Audio</span></button><button class="reload icon-button" type="button" title="Recargar reproductor" aria-label="Recargar reproductor">↻</button><button class="edit icon-button" type="button" title="Editar canal" aria-label="Editar canal">⚙</button><a class="external icon-button" target="_blank" rel="noopener noreferrer" title="Abrir en YouTube" aria-label="Abrir en YouTube">↗</a></div></header>
+      <div class="video"></div>
+      <div class="tile-message" role="status" hidden></div>
+    </article>
+  </template>
+  <noscript>Esta aplicación necesita JavaScript para funcionar.</noscript>
+</body>
+</html>

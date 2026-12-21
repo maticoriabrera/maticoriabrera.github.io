@@ -1,0 +1,9 @@
+WebBrowser-Joystick
+
+Copyright 2026 Juan Matías Coria
+
+Author and original project creator / Autor y creador original:
+Juan Matías Coria
+
+This project is distributed under the Apache License, Version 2.0.
+See LICENSE for the complete terms.

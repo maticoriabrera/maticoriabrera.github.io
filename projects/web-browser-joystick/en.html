@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Navigate websites with one finger. A free, open-source extension for Chrome."><title>WebBrowser-Joystick — Navigate with one finger</title><meta property="og:type" content="website"><meta property="og:title" content="WebBrowser-Joystick"><meta property="og:description" content="Navigate websites with one finger. A free, open-source extension for Chrome."><meta name="theme-color" content="#0b242e"><link rel="icon" href="assets/img/favicon.png" type="image/png"><link rel="stylesheet" href="assets/style.css"></head><body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="wrap header-inner"><a class="brand" href="en.html" aria-label="WebBrowser-Joystick"><img src="assets/img/icon.png" width="39" height="39" alt=""><span>WebBrowser-Joystick</span></a><nav class="site-nav" aria-label="Main navigation"><a href="#funciona">How it works</a><a href="#instalacion">Installation</a><a href="#codigo">Open source</a><a class="lang" href="index.html" hreflang="es" lang="es" aria-label="Español">ES</a></nav></div></header>
+    <main id="main">
+     <section class="hero"><div class="wrap hero-inner"><div class="hero-copy"><div class="version-line">Version 2.0.0 · Beta release</div><h1>Navigate the web<br>with <em>one finger.</em></h1><p class="lead">A floating joystick to scroll pages, explore menus and activate web elements without moving your hand across the entire screen.</p><div class="hero-actions"><a class="button primary" href="assets/downloads/WebBrowser-Joystick.zip" download="WebBrowser-Joystick.zip">Download extension</a><a class="button secondary" href="#instalacion">View installation</a></div><p class="hero-meta">ZIP · 61 KiB · Desktop Chrome · Free</p></div>
+    <div class="demo-wrap" data-demo role="group" aria-label="Interactive controller demonstration">
+      <div class="demo-frame">
+        <div class="demo-browserbar" aria-hidden="true"><div class="window-dots"><span></span><span></span><span></span></div><div class="mock-address">Example page</div></div>
+        <div class="demo-window">
+          <div class="demo-scroll" data-demo-scroll>
+            <div class="demo-page-head"><button class="demo-menu-btn" data-demo-select data-toggle-menu aria-label="Example menu" aria-expanded="false" aria-controls="demo-menu"><span></span><span></span><span></span></button><span class="demo-site-name">Explore</span><span class="demo-breadcrumb" data-demo-breadcrumb>Home</span></div>
+            <div class="demo-content">
+              <div class="demo-cover"><div class="small">Your next read</div><h3 data-demo-title>A new way to explore the web</h3></div>
+              <p>Choose a section to explore the content of this example page.</p>
+              <div class="demo-cards">
+                <button class="demo-card" data-demo-select data-screen="news"><span class="demo-card-visual" aria-hidden="true"></span><strong>News and updates</strong></button>
+                <button class="demo-card" data-demo-select data-screen="technology"><span class="demo-card-visual" aria-hidden="true"></span><strong>Everyday technology</strong></button>
+                <button class="demo-card" data-demo-select data-screen="culture"><span class="demo-card-visual" aria-hidden="true"></span><strong>Culture and reading</strong></button>
+                <button class="demo-card" data-demo-select data-screen="home"><span class="demo-card-visual" aria-hidden="true"></span><strong>Discover more</strong></button>
+              </div>
+              <div class="demo-spacer" aria-hidden="true"></div>
+            </div>
+          </div>
+          <div id="demo-menu" class="demo-drawer" data-demo-drawer hidden>
+            <div class="drawer-head">Sections<button class="drawer-close" aria-label="Close menu" data-demo-select data-close-menu>×</button></div>
+            <button type="button" class="drawer-option" data-demo-select data-screen="home">Home</button>
+            <button type="button" class="drawer-option" data-demo-select data-screen="news">News</button>
+            <button type="button" class="drawer-option" data-demo-select data-screen="technology">Technology</button>
+            <button type="button" class="drawer-option" data-demo-select data-screen="culture">Culture</button>
+          </div>
+          <div class="demo-joystick" data-joystick data-mode="page" role="group" aria-label="Demo controller">
+            <div class="joy-toolbar"><button class="joy-mode" data-mode-switch type="button">Page</button><button class="joy-close" data-collapse aria-label="Minimize controller" type="button">−</button></div>
+            <div class="joy-pad">
+              <button type="button" class="joy-dir" data-dir="up" aria-label="Up">▲</button>
+              <button type="button" class="joy-dir" data-dir="left" aria-label="Left">◀</button>
+              <button type="button" class="joy-dir" data-dir="right" aria-label="Right">▶</button>
+              <button type="button" class="joy-dir" data-dir="down" aria-label="Down">▼</button>
+              <button type="button" class="joy-center" data-center aria-label="Center: change mode or activate element">●</button>
+            </div>
+          </div>
+          <button type="button" class="demo-mini" data-expand aria-label="Expand joystick" hidden>✥</button>
+        </div>
+      </div>
+      <div class="demo-caption"><div><strong>Try the controller.</strong> Simplified demo within this page.</div><button type="button" class="demo-reset" data-reset>Reset</button></div>
+      <div class="demo-feedback" data-feedback aria-live="polite"></div>
+    </div></div></section>
+     <section class="section white" id="funciona"><div class="wrap"><h2>Two modes. One control.</h2><p class="section-lead">Switch between scrolling and element navigation by tapping the center.</p>
+       <div class="mode-grid">
+         <article class="mode-card"><div class="mode-title"><span class="mode-dot" aria-hidden="true"></span><h3>Page mode</h3></div><p>Scroll through content and move through the tab’s browsing history.</p><ul class="direction-list">
+          <li><span class="keycap" aria-hidden="true">▲</span>Scroll up</li><li><span class="keycap" aria-hidden="true">▼</span>Scroll down</li><li><span class="keycap" aria-hidden="true">◀</span>Go back in history</li><li><span class="keycap" aria-hidden="true">▶</span>Go forward in history</li><li><span class="keycap center-key" aria-hidden="true">●</span>Enter Elements mode</li></ul></article>
+         <article class="mode-card element-mode"><div class="mode-title"><span class="mode-dot amber" aria-hidden="true"></span><h3>Elements mode</h3></div><p>Select links, buttons and supported menu items. An outline indicates the current selection.</p><ul class="direction-list"><li><span class="keycap" aria-hidden="true">↕</span>Select up or down</li><li><span class="keycap" aria-hidden="true">↔</span>Select left or right</li><li><span class="keycap center-key" aria-hidden="true">✓</span>Activate the selected element</li></ul><p class="long-press">Hold the center to return to Page mode. In supported menus, pressing left at the edge can close the menu.</p></article>
+       </div><div class="gesture-strip"><div class="gesture-icon" aria-hidden="true">✥</div><p><strong>Tap, hold or slide.</strong> The joystick supports a mouse and touchscreens. Minimize and drag it to change its position.</p></div>
+     </div></section>
+     <section class="section soft" id="instalacion"><div class="wrap install-layout"><div><h2>Install in minutes.</h2><p class="section-lead">You do not need an account, a server or the Chrome Web Store to try this beta. The extension interface is currently in Spanish.</p><p class="install-note">If you already installed a WebJoystick version, disable it before loading this one. Do not keep both versions enabled.</p><div class="install-actions"><a class="button primary" href="assets/downloads/WebBrowser-Joystick.zip" download="WebBrowser-Joystick.zip">Download extension</a></div></div>
+       <div class="install-card"><ol class="steps">
+         <li><div><h3>Download and extract the ZIP</h3><p><a href="assets/downloads/WebBrowser-Joystick.zip" download="WebBrowser-Joystick.zip">Download WebBrowser-Joystick.zip.</a> Save the file, select “Extract all” or use your archive tool. Keep the extracted folder in a fixed location.</p></div></li>
+         <li><div><h3>Open Chrome extensions</h3><p>Enter this address in the browser address bar:</p><div class="code-row"><code id="chrome-url">chrome://extensions/</code><button class="copy-code" data-copy="chrome-url" type="button">Copy</button><span data-copy-feedback aria-live="polite" class="sr-only"></span></div></div></li>
+         <li><div><h3>Enable Developer mode</h3><p>On the extensions page, enable <strong>Developer mode</strong>.</p></div></li>
+         <li><div><h3>Load the extension</h3><p>Click <strong>Load unpacked</strong>. Select the <strong>WebBrowser-Joystick</strong> folder containing <code>manifest.json</code> directly inside it.</p></div></li>
+         <li><div><h3>Open a website</h3><p>Reload an open HTTP/HTTPS page. A small control appears in the lower-right corner; tap it to expand.</p></div></li>
+       </ol></div>
+     </div></section>
+     <section class="section white" id="codigo"><div class="wrap open-layout"><div><h2>An open-source project.</h2><p>WebBrowser-Joystick is distributed under the Apache 2.0 license. The ZIP includes the source code so you can study, use, modify and redistribute it in accordance with the license while retaining applicable attribution notices.</p><div class="author">Original author and creator<strong>Juan Matías Coria</strong></div><div class="legal-links"><a href="assets/legal/LICENSE.txt">Apache 2.0 license</a><a href="assets/legal/NOTICE.txt">Attribution notice (NOTICE)</a></div></div>
+       <aside class="privacy-card"><h3>Your browsing stays on your device.</h3><p>The extension identifies page elements locally. It does not send data to its own servers and uses Chrome storage to save your preferences.</p><a href="privacy.html">Privacy information</a></aside>
+     </div></section>
+     <section class="section soft"><div class="wrap"><h2>Frequently asked questions</h2><div class="faq"><details><summary>Does it work on mobile?</summary><p>The beta targets desktop Chrome, with a mouse or touchscreen. Standard Chrome for Android or iOS does not support this extension installation method.</p></details><details><summary>Why does Chrome ask for website access?</summary><p>To display the controller and locate interactive elements. You may see a website-access warning. You can restrict access or disable the extension in Chrome, but the joystick will no longer appear on some pages.</p></details><details><summary>Does it work on every website?</summary><p>Universal compatibility is not guaranteed. It targets HTTP/HTTPS pages and the main document. Complex interfaces, unusual menus, iframes and protected browser pages may require conventional interaction.</p></details><details><summary>How do I update or uninstall it?</summary><p>To update, replace the files in the loaded folder with those from the new version, click Reload on the extension card and refresh your tabs. To uninstall, open chrome://extensions/ and click Remove.</p></details></div></div></section>
+    </main><footer class="footer"><div class="wrap footer-inner"><a href="en.html" class="brand"><img src="assets/img/icon.png" width="28" height="28" alt=""><span>WebBrowser-Joystick</span></a><span class="footer-meta">© 2026 Juan Matías Coria · Extension V2.0.0 beta</span><div class="footer-links"><a href="privacy.html">Privacy</a><a href="assets/legal/LICENSE.txt">License</a></div></div></footer><script src="assets/demo.js" defer></script></body></html>

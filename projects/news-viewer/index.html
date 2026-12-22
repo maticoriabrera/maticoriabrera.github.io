@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111820">
+  <meta name="description" content="Tus diarios en una sola pantalla.">
+  <meta property="og:title" content="NewsView">
+  <meta property="og:description" content="Tus diarios en una sola pantalla.">
+  <meta property="og:type" content="website">
+  <title>NewsView · Tus diarios</title>
+  <link rel="icon" type="image/webp" href="images/favicon.webp">
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/diarios.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <div id="app" class="app live">
+    <header class="topbar">
+      <div class="brand" aria-label="NewsView">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>News<span class="brand-accent">View</span></span>
+      </div>
+    </header>
+    <main id="workspace" class="workspace single" aria-label="Diarios"></main>
+    <footer id="footer" class="footer" hidden></footer>
+    <div id="notice" class="sr-only" role="status" aria-live="polite"></div>
+  </div>
+  <noscript>Activa JavaScript para utilizar NewsView.</noscript>
+</body>
+</html>

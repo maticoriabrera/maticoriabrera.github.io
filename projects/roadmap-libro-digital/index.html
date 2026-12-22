@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roadmap para crear un libro digital</title>
+  <meta name="description" content="Roadmap interactivo para acompañar a una persona desde la idea inicial hasta la publicación de su primer libro digital." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar" aria-label="Navegación principal">
+      <a class="brand" href="#top" aria-label="Inicio">
+        <span class="brand-mark">LB</span>
+        <span>Libro Digital</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#roadmap">Roadmap</a>
+        <a href="#entregables">Entregables</a>
+        <a href="#plataformas">Plataformas</a>
+        <a href="#checklist">Checklist</a>
+      </div>
+    </nav>
+
+    <section class="hero-content" id="top">
+      <div class="hero-copy">
+        <span class="eyebrow">Proceso completo · Idea → Publicación</span>
+        <h1>Roadmap interactivo para ayudar a alguien a escribir su primer libro digital</h1>
+        <p>
+          Una guía organizada para colaborar con una persona desde la definición de su idea,
+          estructura de capítulos, escritura, edición, portada, ISBN, datos bancarios y publicación
+          en plataformas como Amazon KDP u otras alternativas.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#roadmap">Ver roadmap</a>
+          <a class="btn btn-secondary" href="#checklist">Ir al checklist</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="Resumen del proceso">
+        <div class="progress-ring" aria-hidden="true">
+          <span>23</span>
+        </div>
+        <h2>Etapas del proceso</h2>
+        <p>Desde el descubrimiento inicial hasta el mantenimiento posterior a la publicación.</p>
+        <div class="mini-stats">
+          <div><strong>4</strong><span>bloques</span></div>
+          <div><strong>PDF</strong><span>EPUB</span></div>
+          <div><strong>KDP</strong><span>y más</span></div>
+        </div>
+      </aside>
+    </section>
+  </header>
+
+  <main>
+    <section class="section intro-section">
+      <div class="section-heading">
+        <span class="eyebrow">Visión general</span>
+        <h2>El objetivo no es solo escribir: es terminar, publicar y poder cobrar</h2>
+      </div>
+      <div class="intro-grid">
+        <article class="info-card">
+          <span class="icon">01</span>
+          <h3>Ordenar la idea</h3>
+          <p>Convertir una intención difusa en una propuesta clara de libro, lector ideal y promesa de valor.</p>
+        </article>
+        <article class="info-card">
+          <span class="icon">02</span>
+          <h3>Construir el manuscrito</h3>
+          <p>Definir capítulos, escribir el primer borrador, revisar, corregir y preparar la versión final.</p>
+        </article>
+        <article class="info-card">
+          <span class="icon">03</span>
+          <h3>Preparar el producto</h3>
+          <p>Diseñar portada, maquetar, convertir a EPUB/PDF y revisar que el archivo funcione correctamente.</p>
+        </article>
+        <article class="info-card">
+          <span class="icon">04</span>
+          <h3>Publicar y medir</h3>
+          <p>Configurar plataforma, datos fiscales, cuenta bancaria, precio, categorías, lanzamiento y seguimiento.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section roadmap-section" id="roadmap">
+      <div class="section-heading centered">
+        <span class="eyebrow">Roadmap interactivo</span>
+        <h2>Selecciona una etapa para ver tareas, decisiones y entregables</h2>
+      </div>
+
+      <div class="filters" aria-label="Filtros de etapas">
+        <button class="filter-btn active" data-filter="all">Todo</button>
+        <button class="filter-btn" data-filter="estrategia">Estrategia</button>
+        <button class="filter-btn" data-filter="escritura">Escritura</button>
+        <button class="filter-btn" data-filter="produccion">Producción</button>
+        <button class="filter-btn" data-filter="publicacion">Publicación</button>
+      </div>
+
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <section class="section deliverables-section" id="entregables">
+      <div class="section-heading">
+        <span class="eyebrow">Servicio profesional</span>
+        <h2>Entregables concretos por fase</h2>
+      </div>
+      <div class="deliverables-table" role="table" aria-label="Entregables por fase">
+        <div class="table-row table-head" role="row">
+          <div role="columnheader">Fase</div>
+          <div role="columnheader">Entregable</div>
+          <div role="columnheader">Resultado esperado</div>
+        </div>
+        <div class="table-row" role="row">
+          <div>Descubrimiento</div>
+          <div>Documento de visión</div>
+          <div>Objetivo, lector ideal, promesa y alcance del libro.</div>
+        </div>
+        <div class="table-row" role="row">
+          <div>Investigación</div>
+          <div>Análisis de mercado</div>
+          <div>Diferencial, libros similares y oportunidades temáticas.</div>
+        </div>
+        <div class="table-row" role="row">
+          <div>Planificación</div>
+          <div>Índice expandido</div>
+          <div>Capítulos, subtemas, ejemplos y flujo argumental.</div>
+        </div>
+        <div class="table-row" role="row">
+          <div>Redacción</div>
+          <div>Primer manuscrito</div>
+          <div>Borrador completo sin buscar perfección prematura.</div>
+        </div>
+        <div class="table-row" role="row">
+          <div>Edición</div>
+          <div>Manuscrito corregido</div>
+          <div>Texto claro, consistente, revisado y listo para maquetar.</div>
+        </div>
+        <div class="table-row" role="row">
+          <div>Diseño</div>
+          <div>Portada y maquetación</div>
+          <div>Archivos visualmente profesionales para venta o distribución.</div>
+        </div>
+        <div class="table-row" role="row">
+          <div>Publicación</div>
+          <div>Alta en plataforma</div>
+          <div>Libro publicado con metadatos, precio, categorías y cobros configurados.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section platforms-section" id="plataformas">
+      <div class="section-heading centered">
+        <span class="eyebrow">Distribución</span>
+        <h2>Plataformas posibles para publicar</h2>
+        <p class="section-subtitle">La elección depende del objetivo: vender, captar clientes, distribuir gratis o publicar en varias tiendas.</p>
+      </div>
+      <div class="platform-grid">
+        <article class="platform-card featured">
+          <h3>Amazon Kindle Direct Publishing</h3>
+          <p>Opción más conocida para publicar eBooks y libros impresos bajo demanda. Requiere cuenta, datos fiscales y método de cobro.</p>
+          <span>Ideal para vender en Amazon</span>
+        </article>
+        <article class="platform-card">
+          <h3>Draft2Digital</h3>
+          <p>Distribuidor que puede enviar el libro a múltiples tiendas digitales desde un único panel.</p>
+          <span>Ideal para distribución amplia</span>
+        </article>
+        <article class="platform-card">
+          <h3>Kobo Writing Life</h3>
+          <p>Plataforma directa para publicar en Kobo, útil si se busca presencia fuera del ecosistema Amazon.</p>
+          <span>Alternativa directa</span>
+        </article>
+        <article class="platform-card">
+          <h3>Google Play Books</h3>
+          <p>Permite vender libros digitales en el ecosistema de Google, sujeto a disponibilidad de cuenta y país.</p>
+          <span>Canal adicional</span>
+        </article>
+      </div>
+      <div class="notice">
+        <strong>Nota:</strong> el IBAN no pertenece al libro. Es el identificador de la cuenta bancaria donde la plataforma puede depositar regalías. El ISBN, en cambio, identifica una edición de un libro.
+      </div>
+    </section>
+
+    <section class="section checklist-section" id="checklist">
+      <div class="section-heading">
+        <span class="eyebrow">Control de avance</span>
+        <h2>Checklist operativo</h2>
+        <p class="section-subtitle left">Marca lo completado. El progreso se guarda en el navegador.</p>
+      </div>
+      <div class="checklist-wrapper">
+        <div class="checklist-progress">
+          <div class="bar"><span id="progressBar"></span></div>
+          <p id="progressText">0% completado</p>
+          <button class="btn btn-secondary small" id="resetChecklist">Reiniciar checklist</button>
+        </div>
+        <div class="checklist" id="checklistItems"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <h2>Roadmap Libro Digital</h2>
+      <p>Una estructura base para transformar la idea de un autor en un libro digital publicable.</p>
+    </div>
+    <a class="btn btn-primary" href="#top">Volver arriba</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

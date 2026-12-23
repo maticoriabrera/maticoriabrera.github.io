@@ -81,7 +81,10 @@ window.SITE_CONTENT = {
     "projects.multiview": "Visualizar múltiples transmisiones simultáneamente.",
     "projects.joystick": "Facilitar la navegación web mediante un joystick virtual.",
     "link.unavailable": "Enlace pendiente de configurar",
-    "features.label": "Portfolio profesional, consultoría IT y soluciones digitales"
+    "features.label": "Portfolio profesional, consultoría IT y soluciones digitales",
+    "contact.modalTitle": "Contacto",
+    "contact.modalClose": "Cerrar ventana de contacto",
+    "contact.email": "Correo electrónico"
   },
   "en": {
     "degree": "Bachelor’s Degree in Information Systems",
@@ -164,7 +167,10 @@ window.SITE_CONTENT = {
     "projects.multiview": "Watch multiple video streams simultaneously.",
     "projects.joystick": "Make web navigation easier with a virtual joystick.",
     "link.unavailable": "Link not configured yet",
-    "features.label": "Professional portfolio, IT consulting and digital solutions"
+    "features.label": "Professional portfolio, IT consulting and digital solutions",
+    "contact.modalTitle": "Contact",
+    "contact.modalClose": "Close contact dialog",
+    "contact.email": "Email"
   },
   "it": {
     "degree": "Laurea in Sistemi Informativi",
@@ -247,6 +253,9 @@ window.SITE_CONTENT = {
     "projects.multiview": "Visualizzare più trasmissioni simultaneamente.",
     "projects.joystick": "Facilitare la navigazione web mediante un joystick virtuale.",
     "link.unavailable": "Link non ancora configurato",
-    "features.label": "Portfolio professionale, consulenza IT e soluzioni digitali"
+    "features.label": "Portfolio professionale, consulenza IT e soluzioni digitali",
+    "contact.modalTitle": "Contatti",
+    "contact.modalClose": "Chiudi la finestra dei contatti",
+    "contact.email": "Posta elettronica"
   }
 };

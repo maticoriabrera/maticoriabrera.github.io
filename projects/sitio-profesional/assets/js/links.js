@@ -2,6 +2,8 @@
 window.SITE_LINKS = {
   "portfolio": "https://maticoriabrera.github.io/",
   "contact": "mailto:mati.coria.brera@gmail.com",
+  "whatsapp": "https://wa.me/5492614680828",
+  "linkedin": "https://www.linkedin.com/in/mati-coria-brera-39614260/",
   "alojamiento": "https://maticoriabrera.github.io/projects/il-mio-alloggio/",
   "italiano": "https://maticoriabrera.github.io/projects/Italiano_A2_V15/",
   "libro": "https://maticoriabrera.github.io/projects/roadmap-libro-digital/",

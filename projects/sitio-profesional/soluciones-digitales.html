@@ -6,10 +6,26 @@
   <meta name="theme-color" content="#0c1928">
   <title>Soluciones digitales | Juan Matías Coria Brera</title>
   <meta name="description" content="Digitalización de ideas, servicios y productos mediante soluciones accesibles y proporcionadas.">
+  <!-- Metadatos de búsqueda y vistas previas de enlaces. -->
+  <link rel="canonical" href="https://maticoriabrera.github.io/projects/sitio-profesional/soluciones-digitales.html">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Juan Matías Coria Brera">
+  <meta property="og:title" content="Soluciones digitales | Juan Matías Coria Brera">
+  <meta property="og:description" content="Ideas, servicios y productos convertidos en soluciones digitales accesibles.">
+  <meta property="og:url" content="https://maticoriabrera.github.io/projects/sitio-profesional/soluciones-digitales.html">
+  <meta property="og:image" content="https://maticoriabrera.github.io/projects/sitio-profesional/assets/img/og-profesional.png">
+  <meta property="og:image:secure_url" content="https://maticoriabrera.github.io/projects/sitio-profesional/assets/img/og-profesional.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="400">
+  <meta property="og:image:height" content="400">
+  <meta property="og:image:alt" content="Juan Matías Coria Brera. La tecnología al servicio de tus objetivos.">
+  <meta property="og:locale" content="es_AR">
+  <!-- Fin de los metadatos de vistas previas. -->
   <link rel="icon" href="assets/img/favicon.ico">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <link rel="preload" href="assets/fonts/Montserrat_700Bold.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="preload" href="assets/fonts/Inter_400Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/Montserrat_700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/fonts/Inter_400Regular.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="assets/css/styles.css">
   <script defer src="assets/js/content.js"></script>
   <script defer src="assets/js/links.js"></script>
@@ -33,7 +49,11 @@
 </div></header>
 <main id="main">
 <section class="hero hero-digital" aria-labelledby="hero-title">
-  <div class="hero-photo" aria-hidden="true"></div>
+  <picture class="hero-photo" aria-hidden="true">
+    <source media="(max-width: 480px)" srcset="assets/img/hero-digital-mobile-320w.webp 320w, assets/img/hero-digital-mobile-480w.webp 480w" sizes="100vw">
+    <source media="(max-width: 760px)" srcset="assets/img/hero-digital-mobile-480w.webp 480w, assets/img/hero-digital-mobile-720w.webp 720w" sizes="100vw">
+    <img src="assets/img/hero-digital-768w.webp" srcset="assets/img/hero-digital-768w.webp 768w, assets/img/hero-digital-1120w.webp 1120w, assets/img/hero-digital.webp 1672w" sizes="(min-width: 1480px) 1007px, 68vw" width="1672" height="941" alt="" loading="eager" fetchpriority="high" decoding="async">
+  </picture>
   <div class="shell hero-layout">
     <div class="hero-copy"><h2 class="hero-title" id="hero-title"><span data-i18n="digital.hero1">Soluciones</span> <span class="accent" data-i18n="digital.hero2">digitales</span></h2><p class="hero-intro" data-i18n="digital.intro">La tecnología actual permite transformar necesidades concretas en soluciones digitales funcionales y accesibles para profesionales y negocios, sin introducir complejidad innecesaria.</p></div>
   </div>
@@ -45,43 +65,83 @@
 <section class="projects-section section-pad" aria-labelledby="projects-title"><div class="shell">
 <h2 class="section-title" id="projects-title" data-i18n="projects.title">De las ideas a las soluciones</h2>
 <div class="projects-grid"><article class="project-card">
-  <!-- Imagen ilustrativa provisional. Para usar una captura real, cambia el archivo src. -->
-  <img class="project-visual" src="assets/img/project-il-mio-alloggio.webp" width="836" height="470" alt="" loading="lazy" decoding="async">
+  <!-- Imagen ilustrativa provisional. Para sustituir la imagen, prepara variantes y actualiza src y srcset. -->
+  <picture class="project-picture">
+    <source media="(max-width: 420px)" srcset="assets/img/project-il-mio-alloggio-320w.webp 320w, assets/img/project-il-mio-alloggio-480w.webp 480w" sizes="calc(100vw - 40px)">
+    <source media="(max-width: 520px)" srcset="assets/img/project-il-mio-alloggio-320w.webp 320w, assets/img/project-il-mio-alloggio-480w.webp 480w, assets/img/project-il-mio-alloggio-640w.webp 640w" sizes="calc(100vw - 40px)">
+    <source media="(max-width: 760px)" srcset="assets/img/project-il-mio-alloggio-320w.webp 320w, assets/img/project-il-mio-alloggio-480w.webp 480w, assets/img/project-il-mio-alloggio-640w.webp 640w" sizes="calc((90.9vw - 13px) / 2)">
+    <img class="project-visual" src="assets/img/project-il-mio-alloggio-480w.webp" srcset="assets/img/project-il-mio-alloggio-320w.webp 320w, assets/img/project-il-mio-alloggio-480w.webp 480w, assets/img/project-il-mio-alloggio-640w.webp 640w, assets/img/project-il-mio-alloggio.webp 836w" sizes="(min-width: 1480px) 314px, (min-width: 1101px) calc((90.9vw - 66px) / 4), calc((90.9vw - 22px) / 2)" width="836" height="470" alt="" loading="lazy" decoding="async">
+  </picture>
   <div class="project-content"><h3>Il mio alloggio</h3><p data-i18n="projects.alojamiento">Facilitar la comunicación entre anfitriones y huéspedes.</p><a class="text-link" href="https://maticoriabrera.github.io/projects/il-mio-alloggio/" data-link="alojamiento" data-project-name="Il mio alloggio"><span data-i18n="projects.link">Explorar proyecto</span> <span class="arrow" aria-hidden="true">→</span></a></div>
 </article>
 <article class="project-card">
-  <!-- Imagen ilustrativa provisional. Para usar una captura real, cambia el archivo src. -->
-  <img class="project-visual" src="assets/img/project-italiano-a2.webp" width="836" height="470" alt="" loading="lazy" decoding="async">
+  <!-- Imagen ilustrativa provisional. Para sustituir la imagen, prepara variantes y actualiza src y srcset. -->
+  <picture class="project-picture">
+    <source media="(max-width: 420px)" srcset="assets/img/project-italiano-a2-320w.webp 320w, assets/img/project-italiano-a2-480w.webp 480w" sizes="calc(100vw - 40px)">
+    <source media="(max-width: 520px)" srcset="assets/img/project-italiano-a2-320w.webp 320w, assets/img/project-italiano-a2-480w.webp 480w, assets/img/project-italiano-a2-640w.webp 640w" sizes="calc(100vw - 40px)">
+    <source media="(max-width: 760px)" srcset="assets/img/project-italiano-a2-320w.webp 320w, assets/img/project-italiano-a2-480w.webp 480w, assets/img/project-italiano-a2-640w.webp 640w" sizes="calc((90.9vw - 13px) / 2)">
+    <img class="project-visual" src="assets/img/project-italiano-a2-480w.webp" srcset="assets/img/project-italiano-a2-320w.webp 320w, assets/img/project-italiano-a2-480w.webp 480w, assets/img/project-italiano-a2-640w.webp 640w, assets/img/project-italiano-a2.webp 836w" sizes="(min-width: 1480px) 314px, (min-width: 1101px) calc((90.9vw - 66px) / 4), calc((90.9vw - 22px) / 2)" width="836" height="470" alt="" loading="lazy" decoding="async">
+  </picture>
   <div class="project-content"><h3>Italiano A2</h3><p data-i18n="projects.italiano">Organizar materiales y recursos educativos.</p><a class="text-link" href="https://maticoriabrera.github.io/projects/Italiano_A2_V15/" data-link="italiano" data-project-name="Italiano A2"><span data-i18n="projects.link">Explorar proyecto</span> <span class="arrow" aria-hidden="true">→</span></a></div>
 </article>
 <article class="project-card">
-  <!-- Imagen ilustrativa provisional. Para usar una captura real, cambia el archivo src. -->
-  <img class="project-visual" src="assets/img/project-roadmap-libro.webp" width="836" height="470" alt="" loading="lazy" decoding="async">
+  <!-- Imagen ilustrativa provisional. Para sustituir la imagen, prepara variantes y actualiza src y srcset. -->
+  <picture class="project-picture">
+    <source media="(max-width: 420px)" srcset="assets/img/project-roadmap-libro-320w.webp 320w, assets/img/project-roadmap-libro-480w.webp 480w" sizes="calc(100vw - 40px)">
+    <source media="(max-width: 520px)" srcset="assets/img/project-roadmap-libro-320w.webp 320w, assets/img/project-roadmap-libro-480w.webp 480w, assets/img/project-roadmap-libro-640w.webp 640w" sizes="calc(100vw - 40px)">
+    <source media="(max-width: 760px)" srcset="assets/img/project-roadmap-libro-320w.webp 320w, assets/img/project-roadmap-libro-480w.webp 480w, assets/img/project-roadmap-libro-640w.webp 640w" sizes="calc((90.9vw - 13px) / 2)">
+    <img class="project-visual" src="assets/img/project-roadmap-libro-480w.webp" srcset="assets/img/project-roadmap-libro-320w.webp 320w, assets/img/project-roadmap-libro-480w.webp 480w, assets/img/project-roadmap-libro-640w.webp 640w, assets/img/project-roadmap-libro.webp 836w" sizes="(min-width: 1480px) 314px, (min-width: 1101px) calc((90.9vw - 66px) / 4), calc((90.9vw - 22px) / 2)" width="836" height="470" alt="" loading="lazy" decoding="async">
+  </picture>
   <div class="project-content"><h3>Roadmap Libro Digital</h3><p data-i18n="projects.libro">Acompañar la creación y publicación de un libro digital.</p><a class="text-link" href="https://maticoriabrera.github.io/projects/roadmap-libro-digital/" data-link="libro" data-project-name="Roadmap Libro Digital"><span data-i18n="projects.link">Explorar proyecto</span> <span class="arrow" aria-hidden="true">→</span></a></div>
 </article>
 <article class="project-card">
-  <!-- Imagen ilustrativa provisional. Para usar una captura real, cambia el archivo src. -->
-  <img class="project-visual" src="assets/img/project-taskmanager.webp" width="836" height="470" alt="" loading="lazy" decoding="async">
+  <!-- Imagen ilustrativa provisional. Para sustituir la imagen, prepara variantes y actualiza src y srcset. -->
+  <picture class="project-picture">
+    <source media="(max-width: 420px)" srcset="assets/img/project-taskmanager-320w.webp 320w, assets/img/project-taskmanager-480w.webp 480w" sizes="calc(100vw - 40px)">
+    <source media="(max-width: 520px)" srcset="assets/img/project-taskmanager-320w.webp 320w, assets/img/project-taskmanager-480w.webp 480w, assets/img/project-taskmanager-640w.webp 640w" sizes="calc(100vw - 40px)">
+    <source media="(max-width: 760px)" srcset="assets/img/project-taskmanager-320w.webp 320w, assets/img/project-taskmanager-480w.webp 480w, assets/img/project-taskmanager-640w.webp 640w" sizes="calc((90.9vw - 13px) / 2)">
+    <img class="project-visual" src="assets/img/project-taskmanager-480w.webp" srcset="assets/img/project-taskmanager-320w.webp 320w, assets/img/project-taskmanager-480w.webp 480w, assets/img/project-taskmanager-640w.webp 640w, assets/img/project-taskmanager.webp 836w" sizes="(min-width: 1480px) 314px, (min-width: 1101px) calc((90.9vw - 66px) / 4), calc((90.9vw - 22px) / 2)" width="836" height="470" alt="" loading="lazy" decoding="async">
+  </picture>
   <div class="project-content"><h3>TaskManager</h3><p data-i18n="projects.taskmanager">Organizar proyectos y tareas personales.</p><a class="text-link" href="https://maticoriabrera.github.io/projects/taskmanager/" data-link="taskmanager" data-project-name="TaskManager"><span data-i18n="projects.link">Explorar proyecto</span> <span class="arrow" aria-hidden="true">→</span></a></div>
 </article>
 <article class="project-card">
-  <!-- Imagen ilustrativa provisional. Para usar una captura real, cambia el archivo src. -->
-  <img class="project-visual" src="assets/img/project-teammates.webp" width="836" height="470" alt="" loading="lazy" decoding="async">
+  <!-- Imagen ilustrativa provisional. Para sustituir la imagen, prepara variantes y actualiza src y srcset. -->
+  <picture class="project-picture">
+    <source media="(max-width: 420px)" srcset="assets/img/project-teammates-320w.webp 320w, assets/img/project-teammates-480w.webp 480w" sizes="calc(100vw - 40px)">
+    <source media="(max-width: 520px)" srcset="assets/img/project-teammates-320w.webp 320w, assets/img/project-teammates-480w.webp 480w, assets/img/project-teammates-640w.webp 640w" sizes="calc(100vw - 40px)">
+    <source media="(max-width: 760px)" srcset="assets/img/project-teammates-320w.webp 320w, assets/img/project-teammates-480w.webp 480w, assets/img/project-teammates-640w.webp 640w" sizes="calc((90.9vw - 13px) / 2)">
+    <img class="project-visual" src="assets/img/project-teammates-480w.webp" srcset="assets/img/project-teammates-320w.webp 320w, assets/img/project-teammates-480w.webp 480w, assets/img/project-teammates-640w.webp 640w, assets/img/project-teammates.webp 836w" sizes="(min-width: 1480px) 314px, (min-width: 1101px) calc((90.9vw - 66px) / 4), calc((90.9vw - 22px) / 2)" width="836" height="470" alt="" loading="lazy" decoding="async">
+  </picture>
   <div class="project-content"><h3>TeamMates</h3><p data-i18n="projects.teammates">Facilitar la organización de encuentros deportivos.</p><a class="text-link" href="https://maticoriabrera.github.io/projects/teammates/" data-link="teammates" data-project-name="TeamMates"><span data-i18n="projects.link">Explorar proyecto</span> <span class="arrow" aria-hidden="true">→</span></a></div>
 </article>
 <article class="project-card">
-  <!-- Imagen ilustrativa provisional. Para usar una captura real, cambia el archivo src. -->
-  <img class="project-visual" src="assets/img/project-newsview.webp" width="836" height="470" alt="" loading="lazy" decoding="async">
+  <!-- Imagen ilustrativa provisional. Para sustituir la imagen, prepara variantes y actualiza src y srcset. -->
+  <picture class="project-picture">
+    <source media="(max-width: 420px)" srcset="assets/img/project-newsview-320w.webp 320w, assets/img/project-newsview-480w.webp 480w" sizes="calc(100vw - 40px)">
+    <source media="(max-width: 520px)" srcset="assets/img/project-newsview-320w.webp 320w, assets/img/project-newsview-480w.webp 480w, assets/img/project-newsview-640w.webp 640w" sizes="calc(100vw - 40px)">
+    <source media="(max-width: 760px)" srcset="assets/img/project-newsview-320w.webp 320w, assets/img/project-newsview-480w.webp 480w, assets/img/project-newsview-640w.webp 640w" sizes="calc((90.9vw - 13px) / 2)">
+    <img class="project-visual" src="assets/img/project-newsview-480w.webp" srcset="assets/img/project-newsview-320w.webp 320w, assets/img/project-newsview-480w.webp 480w, assets/img/project-newsview-640w.webp 640w, assets/img/project-newsview.webp 836w" sizes="(min-width: 1480px) 314px, (min-width: 1101px) calc((90.9vw - 66px) / 4), calc((90.9vw - 22px) / 2)" width="836" height="470" alt="" loading="lazy" decoding="async">
+  </picture>
   <div class="project-content"><h3>NewsView</h3><p data-i18n="projects.newsview">Centralizar la consulta de medios periodísticos.</p><a class="text-link" href="https://maticoriabrera.github.io/projects/news-viewer/" data-link="newsview" data-project-name="NewsView"><span data-i18n="projects.link">Explorar proyecto</span> <span class="arrow" aria-hidden="true">→</span></a></div>
 </article>
 <article class="project-card">
-  <!-- Imagen ilustrativa provisional. Para usar una captura real, cambia el archivo src. -->
-  <img class="project-visual" src="assets/img/project-multiview.webp" width="836" height="470" alt="" loading="lazy" decoding="async">
+  <!-- Imagen ilustrativa provisional. Para sustituir la imagen, prepara variantes y actualiza src y srcset. -->
+  <picture class="project-picture">
+    <source media="(max-width: 420px)" srcset="assets/img/project-multiview-320w.webp 320w, assets/img/project-multiview-480w.webp 480w" sizes="calc(100vw - 40px)">
+    <source media="(max-width: 520px)" srcset="assets/img/project-multiview-320w.webp 320w, assets/img/project-multiview-480w.webp 480w, assets/img/project-multiview-640w.webp 640w" sizes="calc(100vw - 40px)">
+    <source media="(max-width: 760px)" srcset="assets/img/project-multiview-320w.webp 320w, assets/img/project-multiview-480w.webp 480w, assets/img/project-multiview-640w.webp 640w" sizes="calc((90.9vw - 13px) / 2)">
+    <img class="project-visual" src="assets/img/project-multiview-480w.webp" srcset="assets/img/project-multiview-320w.webp 320w, assets/img/project-multiview-480w.webp 480w, assets/img/project-multiview-640w.webp 640w, assets/img/project-multiview.webp 836w" sizes="(min-width: 1480px) 314px, (min-width: 1101px) calc((90.9vw - 66px) / 4), calc((90.9vw - 22px) / 2)" width="836" height="470" alt="" loading="lazy" decoding="async">
+  </picture>
   <div class="project-content"><h3>MultiView</h3><p data-i18n="projects.multiview">Visualizar múltiples transmisiones simultáneamente.</p><a class="text-link" href="https://maticoriabrera.github.io/projects/multiview/" data-link="multiview" data-project-name="MultiView"><span data-i18n="projects.link">Explorar proyecto</span> <span class="arrow" aria-hidden="true">→</span></a></div>
 </article>
 <article class="project-card">
-  <!-- Imagen ilustrativa provisional. Para usar una captura real, cambia el archivo src. -->
-  <img class="project-visual" src="assets/img/project-webbrowser-joystick.webp" width="836" height="470" alt="" loading="lazy" decoding="async">
+  <!-- Imagen ilustrativa provisional. Para sustituir la imagen, prepara variantes y actualiza src y srcset. -->
+  <picture class="project-picture">
+    <source media="(max-width: 420px)" srcset="assets/img/project-webbrowser-joystick-320w.webp 320w, assets/img/project-webbrowser-joystick-480w.webp 480w" sizes="calc(100vw - 40px)">
+    <source media="(max-width: 520px)" srcset="assets/img/project-webbrowser-joystick-320w.webp 320w, assets/img/project-webbrowser-joystick-480w.webp 480w, assets/img/project-webbrowser-joystick-640w.webp 640w" sizes="calc(100vw - 40px)">
+    <source media="(max-width: 760px)" srcset="assets/img/project-webbrowser-joystick-320w.webp 320w, assets/img/project-webbrowser-joystick-480w.webp 480w, assets/img/project-webbrowser-joystick-640w.webp 640w" sizes="calc((90.9vw - 13px) / 2)">
+    <img class="project-visual" src="assets/img/project-webbrowser-joystick-480w.webp" srcset="assets/img/project-webbrowser-joystick-320w.webp 320w, assets/img/project-webbrowser-joystick-480w.webp 480w, assets/img/project-webbrowser-joystick-640w.webp 640w, assets/img/project-webbrowser-joystick.webp 836w" sizes="(min-width: 1480px) 314px, (min-width: 1101px) calc((90.9vw - 66px) / 4), calc((90.9vw - 22px) / 2)" width="836" height="470" alt="" loading="lazy" decoding="async">
+  </picture>
   <div class="project-content"><h3>WebBrowser-Joystick</h3><p data-i18n="projects.joystick">Facilitar la navegación web mediante un joystick virtual.</p><a class="text-link" href="https://maticoriabrera.github.io/projects/web-browser-joystick/" data-link="joystick" data-project-name="WebBrowser-Joystick"><span data-i18n="projects.link">Explorar proyecto</span> <span class="arrow" aria-hidden="true">→</span></a></div>
 </article></div>
 </div></section>

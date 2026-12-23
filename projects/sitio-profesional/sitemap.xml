@@ -1,12 +1,87 @@
 <?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://maticoriabrera.github.io/projects/sitio-profesional/es/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://maticoriabrera.github.io/projects/sitio-profesional/es/index.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://maticoriabrera.github.io/projects/sitio-profesional/it/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://maticoriabrera.github.io/projects/sitio-profesional/en/index.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maticoriabrera.github.io/projects/sitio-profesional/index.html" />
+  </url>
+  <url>
+    <loc>https://maticoriabrera.github.io/projects/sitio-profesional/it/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://maticoriabrera.github.io/projects/sitio-profesional/es/index.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://maticoriabrera.github.io/projects/sitio-profesional/it/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://maticoriabrera.github.io/projects/sitio-profesional/en/index.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maticoriabrera.github.io/projects/sitio-profesional/index.html" />
+  </url>
+  <url>
+    <loc>https://maticoriabrera.github.io/projects/sitio-profesional/en/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://maticoriabrera.github.io/projects/sitio-profesional/es/index.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://maticoriabrera.github.io/projects/sitio-profesional/it/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://maticoriabrera.github.io/projects/sitio-profesional/en/index.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maticoriabrera.github.io/projects/sitio-profesional/index.html" />
+  </url>
   <url>
     <loc>https://maticoriabrera.github.io/projects/sitio-profesional/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://maticoriabrera.github.io/projects/sitio-profesional/es/index.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://maticoriabrera.github.io/projects/sitio-profesional/it/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://maticoriabrera.github.io/projects/sitio-profesional/en/index.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maticoriabrera.github.io/projects/sitio-profesional/index.html" />
+  </url>
+  <url>
+    <loc>https://maticoriabrera.github.io/projects/sitio-profesional/es/consultoria.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://maticoriabrera.github.io/projects/sitio-profesional/es/consultoria.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://maticoriabrera.github.io/projects/sitio-profesional/it/consultoria.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://maticoriabrera.github.io/projects/sitio-profesional/en/consultoria.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maticoriabrera.github.io/projects/sitio-profesional/consultoria.html" />
+  </url>
+  <url>
+    <loc>https://maticoriabrera.github.io/projects/sitio-profesional/it/consultoria.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://maticoriabrera.github.io/projects/sitio-profesional/es/consultoria.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://maticoriabrera.github.io/projects/sitio-profesional/it/consultoria.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://maticoriabrera.github.io/projects/sitio-profesional/en/consultoria.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maticoriabrera.github.io/projects/sitio-profesional/consultoria.html" />
+  </url>
+  <url>
+    <loc>https://maticoriabrera.github.io/projects/sitio-profesional/en/consultoria.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://maticoriabrera.github.io/projects/sitio-profesional/es/consultoria.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://maticoriabrera.github.io/projects/sitio-profesional/it/consultoria.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://maticoriabrera.github.io/projects/sitio-profesional/en/consultoria.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maticoriabrera.github.io/projects/sitio-profesional/consultoria.html" />
   </url>
   <url>
     <loc>https://maticoriabrera.github.io/projects/sitio-profesional/consultoria.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://maticoriabrera.github.io/projects/sitio-profesional/es/consultoria.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://maticoriabrera.github.io/projects/sitio-profesional/it/consultoria.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://maticoriabrera.github.io/projects/sitio-profesional/en/consultoria.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maticoriabrera.github.io/projects/sitio-profesional/consultoria.html" />
+  </url>
+  <url>
+    <loc>https://maticoriabrera.github.io/projects/sitio-profesional/es/soluciones-digitales.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://maticoriabrera.github.io/projects/sitio-profesional/es/soluciones-digitales.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://maticoriabrera.github.io/projects/sitio-profesional/it/soluciones-digitales.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://maticoriabrera.github.io/projects/sitio-profesional/en/soluciones-digitales.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maticoriabrera.github.io/projects/sitio-profesional/soluciones-digitales.html" />
+  </url>
+  <url>
+    <loc>https://maticoriabrera.github.io/projects/sitio-profesional/it/soluciones-digitales.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://maticoriabrera.github.io/projects/sitio-profesional/es/soluciones-digitales.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://maticoriabrera.github.io/projects/sitio-profesional/it/soluciones-digitales.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://maticoriabrera.github.io/projects/sitio-profesional/en/soluciones-digitales.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maticoriabrera.github.io/projects/sitio-profesional/soluciones-digitales.html" />
+  </url>
+  <url>
+    <loc>https://maticoriabrera.github.io/projects/sitio-profesional/en/soluciones-digitales.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://maticoriabrera.github.io/projects/sitio-profesional/es/soluciones-digitales.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://maticoriabrera.github.io/projects/sitio-profesional/it/soluciones-digitales.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://maticoriabrera.github.io/projects/sitio-profesional/en/soluciones-digitales.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maticoriabrera.github.io/projects/sitio-profesional/soluciones-digitales.html" />
   </url>
   <url>
     <loc>https://maticoriabrera.github.io/projects/sitio-profesional/soluciones-digitales.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://maticoriabrera.github.io/projects/sitio-profesional/es/soluciones-digitales.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://maticoriabrera.github.io/projects/sitio-profesional/it/soluciones-digitales.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://maticoriabrera.github.io/projects/sitio-profesional/en/soluciones-digitales.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maticoriabrera.github.io/projects/sitio-profesional/soluciones-digitales.html" />
   </url>
 </urlset>

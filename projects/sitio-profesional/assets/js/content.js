@@ -1,4 +1,4 @@
-/* Textos del sitio, por idioma. Edita aquí el contenido traducido. */
+/* Textos del sitio, por idioma. Edita aquí el contenido traducido y ejecuta tools/build_locales.py. */
 window.SITE_CONTENT = {
   "es": {
     "degree": "Licenciado en Sistemas de Información",
@@ -86,7 +86,16 @@ window.SITE_CONTENT = {
     "contact.modalClose": "Cerrar ventana de contacto",
     "contact.email": "Correo electrónico",
     "projects.nutrition": "Consultar un plan alimentario semanal, sus preparaciones y alternativas.",
-    "projects.skills": "Organizar el aprendizaje de soporte IT con temas técnicos y prácticas."
+    "projects.skills": "Organizar el aprendizaje de soporte IT con temas técnicos y prácticas.",
+    "social.title": "Mis Redes",
+    "social.discordCopy": "Discord: copiar nombre de usuario",
+    "social.discordCopied": "Nombre de usuario de Discord copiado:",
+    "social.discordManual": "Nombre de usuario de Discord (cópialo):",
+    "social.discordOpen": "Abrir Discord",
+    "og.alt": "Juan Matías Coria Brera. La tecnología al servicio de tus objetivos.",
+    "index.ogDescription": "Consultoría IT, soporte remoto y soluciones digitales a tu medida.",
+    "consult.ogDescription": "Asistencia técnica remota y asesoramiento tecnológico para empresas y personas.",
+    "digital.ogDescription": "Ideas, servicios y productos convertidos en soluciones digitales accesibles."
   },
   "en": {
     "degree": "Bachelor’s Degree in Information Systems",
@@ -174,7 +183,16 @@ window.SITE_CONTENT = {
     "contact.modalClose": "Close contact dialog",
     "contact.email": "Email",
     "projects.nutrition": "Consult a weekly meal plan, its recipes and alternatives.",
-    "projects.skills": "Organize IT support learning through technical topics and practical exercises."
+    "projects.skills": "Organize IT support learning through technical topics and practical exercises.",
+    "social.title": "My Social Media",
+    "social.discordCopy": "Discord: copy username",
+    "social.discordCopied": "Discord username copied:",
+    "social.discordManual": "Discord username (copy it):",
+    "social.discordOpen": "Open Discord",
+    "og.alt": "Juan Matías Coria Brera. Technology at the service of your goals.",
+    "index.ogDescription": "IT consulting, remote support and digital solutions tailored to your needs.",
+    "consult.ogDescription": "Remote technical assistance and technology advice for businesses and individuals.",
+    "digital.ogDescription": "Ideas, services and products transformed into accessible digital solutions."
   },
   "it": {
     "degree": "Laurea in Sistemi Informativi",
@@ -262,6 +280,15 @@ window.SITE_CONTENT = {
     "contact.modalClose": "Chiudi la finestra dei contatti",
     "contact.email": "Posta elettronica",
     "projects.nutrition": "Consultare un piano alimentare settimanale, le preparazioni e le alternative.",
-    "projects.skills": "Organizzare lo studio del supporto IT con argomenti tecnici ed esercitazioni."
+    "projects.skills": "Organizzare lo studio del supporto IT con argomenti tecnici ed esercitazioni.",
+    "social.title": "I miei social",
+    "social.discordCopy": "Discord: copia il nome utente",
+    "social.discordCopied": "Nome utente Discord copiato:",
+    "social.discordManual": "Nome utente Discord (copialo):",
+    "social.discordOpen": "Apri Discord",
+    "og.alt": "Juan Matías Coria Brera. La tecnologia al servizio dei tuoi obiettivi.",
+    "index.ogDescription": "Consulenza IT, supporto da remoto e soluzioni digitali su misura.",
+    "consult.ogDescription": "Assistenza tecnica da remoto e consulenza tecnologica per imprese e persone.",
+    "digital.ogDescription": "Idee, servizi e prodotti trasformati in soluzioni digitali accessibili."
   }
 };

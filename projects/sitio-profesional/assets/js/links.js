@@ -1,4 +1,4 @@
-/* Cambia aquí las URL públicas. Una cadena vacía desactiva el enlace. */
+/* Destinos externos editables y configuración de datos visibles. Una URL vacía desactiva un enlace. */
 window.SITE_LINKS = {
   "portfolio": "https://maticoriabrera.github.io/",
   "contact": "mailto:mati.coria.brera@gmail.com",
@@ -13,5 +13,18 @@ window.SITE_LINKS = {
   "multiview": "https://maticoriabrera.github.io/projects/multiview/",
   "joystick": "https://maticoriabrera.github.io/projects/web-browser-joystick/",
   "nutrition": "https://maticoriabrera.github.io/projects/plan-nutricional/",
-  "skills": "https://maticoriabrera.github.io/projects/roadmap-professional-skills/"
+  "skills": "https://maticoriabrera.github.io/projects/roadmap-professional-skills/",
+  "facebook": "https://www.facebook.com/profile.php?id=61588894200653",
+  "github": "https://github.com/maticoriabrera",
+  "instagram": "https://www.instagram.com/mati.coria.brera/",
+  "reddit": "https://www.reddit.com/user/maticoriabrera/",
+  "slack": "https://maticoriabrera.slack.com/",
+  "snapchat": "https://www.snapchat.com/add/maticoriabrera",
+  "telegram": "https://t.me/maticoriabrera",
+  "tiktok": "https://www.tiktok.com/@mati.coria.brera",
+  "x": "https://x.com/maticoriabrera",
+  "youtube": "https://www.youtube.com/@MatiCoriaBrera",
+  "discord": "https://discord.gg/WdcQnsxY",
+  "discordUsername": "mati.coria.brera",
+  "whatsappLabel": "+54 9 261 468 0828"
 };

@@ -8,6 +8,11 @@
   <meta name="description" content="Consultoría tecnológica, soporte IT remoto y soluciones digitales para profesionales y negocios.">
   <!-- Metadatos de búsqueda y vistas previas de enlaces. -->
   <link rel="canonical" href="https://maticoriabrera.github.io/projects/sitio-profesional/index.html">
+  <link rel="alternate" hreflang="es" href="https://maticoriabrera.github.io/projects/sitio-profesional/es/index.html">
+  <link rel="alternate" hreflang="it" href="https://maticoriabrera.github.io/projects/sitio-profesional/it/index.html">
+  <link rel="alternate" hreflang="en" href="https://maticoriabrera.github.io/projects/sitio-profesional/en/index.html">
+  <link rel="alternate" hreflang="x-default" href="https://maticoriabrera.github.io/projects/sitio-profesional/index.html">
+
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Juan Matías Coria Brera">
@@ -21,11 +26,16 @@
   <meta property="og:image:height" content="400">
   <meta property="og:image:alt" content="Juan Matías Coria Brera. La tecnología al servicio de tus objetivos.">
   <meta property="og:locale" content="es_AR">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+
   <!-- Fin de los metadatos de vistas previas. -->
   <link rel="icon" href="assets/img/favicon.ico">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/Montserrat_700Bold.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="assets/fonts/Inter_400Regular.woff" as="font" type="font/woff" crossorigin>
+
+  <script src="assets/js/language.js"></script>
   <link rel="stylesheet" href="assets/css/styles.css">
   <script defer src="assets/js/content.js"></script>
   <script defer src="assets/js/links.js"></script>
@@ -42,9 +52,7 @@
   <div class="header-actions">
     
     <nav class="language-switch" aria-label="Seleccionar idioma" data-i18n-aria="languageLabel">
-      <a href="?lang=es" data-lang="es" lang="es" hreflang="es" aria-current="true">ES</a><span aria-hidden="true">·</span>
-      <a href="?lang=en" data-lang="en" lang="en" hreflang="en">EN</a><span aria-hidden="true">·</span>
-      <a href="?lang=it" data-lang="it" lang="it" hreflang="it">IT</a>
+      <a href="es/index.html" data-lang="es" lang="es" hreflang="es" aria-current="true">ES</a><span aria-hidden="true">·</span><a href="it/index.html" data-lang="it" lang="it" hreflang="it">IT</a><span aria-hidden="true">·</span><a href="en/index.html" data-lang="en" lang="en" hreflang="en">EN</a>
     </nav>
   </div>
 </div></header>
@@ -66,7 +74,7 @@
   <div class="feature-content">
   <span class="icon icon-box feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 3h10l4 4v13H5z"/><path d="M15 3v5h4M8 11h7M8 15h5"/><circle cx="18" cy="19" r="4" fill="var(--icon-bg,#dceeff)"/><path d="m16.5 19 1 1 2-2"/></svg></span>
   <h3 data-i18n="portfolio.title">Portfolio profesional</h3><p class="feature-subtitle" data-i18n="portfolio.subtitle">Conoce mi trayectoria</p><p class="feature-description" data-i18n="portfolio.body">Mi currículo, formación continua y proyectos en los que he aplicado mis conocimientos.</p>
-  <a class="text-link" href="https://maticoriabrera.github.io/" data-link="portfolio"><span data-i18n="portfolio.link">Explorar mi portfolio</span> <span class="arrow" aria-hidden="true">→</span></a>
+  <a class="text-link" href="https://maticoriabrera.github.io/?lang=es" data-link="portfolio"><span data-i18n="portfolio.link">Explorar mi portfolio</span> <span class="arrow" aria-hidden="true">→</span></a>
   </div>
 </article>
   <article class="feature-card art-support">
@@ -74,7 +82,7 @@
   <div class="feature-content">
   <span class="icon icon-box feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 13V9a8 8 0 0 1 16 0v4M4 11H2.8v6H6v-6ZM20 11h1.2v6H18v-6ZM20 17c0 3-2 4-5 4"/><circle cx="13.5" cy="21" r="1"/></svg></span>
   <h3 data-i18n="consult.title">Consultoría y soporte IT</h3><p class="feature-subtitle" data-i18n="consult.subtitle">Resuelve tus necesidades tecnológicas</p><p class="feature-description" data-i18n="consult.body">Asistencia remota y asesoramiento tecnológico para profesionales y negocios.</p>
-  <a class="text-link" href="consultoria.html" data-internal><span data-i18n="consult.link">Conocer mis servicios</span> <span class="arrow" aria-hidden="true">→</span></a>
+  <a class="text-link" href="es/consultoria.html" data-internal><span data-i18n="consult.link">Conocer mis servicios</span> <span class="arrow" aria-hidden="true">→</span></a>
   </div>
 </article>
   <article class="feature-card art-digital">
@@ -82,7 +90,7 @@
   <div class="feature-content">
   <span class="icon icon-box feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M8 18c0-2-1-3-2-4a7 7 0 1 1 12 0c-1 1-2 2-2 4M8 18h8v3H8zM10 23h4"/><path d="M10 18v-7m4 7v-7M12 18V8"/><circle cx="10" cy="10" r="1"/><circle cx="14" cy="10" r="1"/><circle cx="12" cy="7" r="1"/></svg></span>
   <h3 data-i18n="digital.title">Soluciones digitales</h3><p class="feature-subtitle" data-i18n="digital.subtitle">Convierte tus ideas en realidad</p><p class="feature-description" data-i18n="digital.body">Digitalización de ideas, productos y servicios mediante soluciones accesibles y personalizadas.</p>
-  <a class="text-link" href="soluciones-digitales.html" data-internal><span data-i18n="digital.link">Descubrir las posibilidades</span> <span class="arrow" aria-hidden="true">→</span></a>
+  <a class="text-link" href="es/soluciones-digitales.html" data-internal><span data-i18n="digital.link">Descubrir las posibilidades</span> <span class="arrow" aria-hidden="true">→</span></a>
   </div>
 </article>
  </div>
@@ -124,7 +132,7 @@
         <span class="contact-option-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 2.4a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.9-1.3A9.5 9.5 0 1 0 12 2.4Z"/><path d="M8.2 6.9c-.5-.4-1.1-.1-1.5.5-.7 1.1-.5 3.2 1.7 5.7 2 2.3 4.8 3.9 6.6 3.5.9-.2 1.6-.9 1.8-1.7.1-.5-.2-.7-.6-.9l-2.2-1c-.4-.2-.7 0-.9.4l-.6.7a9.3 9.3 0 0 1-3.5-3.1l.6-.8c.3-.4.3-.7.1-1.1Z"/></svg>
         </span>
-        <span class="contact-option-info"><span class="contact-option-name">WhatsApp</span><span class="contact-option-value">+54 9 261 468 0828</span></span>
+        <span class="contact-option-info"><span class="contact-option-name">WhatsApp</span><span class="contact-option-value" data-link-label="whatsappLabel">+54 9 261 468 0828</span></span>
         <span class="contact-option-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M6 18 18 6M10 6h8v8"/></svg></span>
       </a>
     </li>
@@ -139,6 +147,26 @@
     </li>
   </ul>
 </dialog>
-<footer class="site-footer"><p data-i18n="footer">© 2026. Todos los derechos reservados.</p></footer>
+<footer class="site-footer site-footer-social" aria-labelledby="social-title">
+  <h2 class="social-title" id="social-title" data-i18n="social.title">Mis Redes</h2>
+  <ul class="social-list">
+    <li><a class="social-link" href="https://www.linkedin.com/in/mati-coria-brera-39614260/" data-link="linkedin" target="_blank" rel="noopener noreferrer"><span class="social-icon" aria-hidden="true"><span class="social-brand">&#xf0e1;</span></span><span>LinkedIn</span></a></li>
+    <li><a class="social-link" href="https://github.com/maticoriabrera" data-link="github" target="_blank" rel="noopener noreferrer"><span class="social-icon" aria-hidden="true"><span class="social-brand">&#xf09b;</span></span><span>GitHub</span></a></li>
+    <li><a class="social-link" href="https://www.instagram.com/mati.coria.brera/" data-link="instagram" target="_blank" rel="noopener noreferrer"><span class="social-icon" aria-hidden="true"><span class="social-brand">&#xf16d;</span></span><span>Instagram</span></a></li>
+    <li><a class="social-link" href="https://www.facebook.com/profile.php?id=61588894200653" data-link="facebook" target="_blank" rel="noopener noreferrer"><span class="social-icon" aria-hidden="true"><span class="social-brand">&#xf39e;</span></span><span>Facebook</span></a></li>
+    <li><a class="social-link" href="https://www.youtube.com/@MatiCoriaBrera" data-link="youtube" target="_blank" rel="noopener noreferrer"><span class="social-icon" aria-hidden="true"><span class="social-brand">&#xf167;</span></span><span>YouTube</span></a></li>
+    <li><a class="social-link" href="https://www.tiktok.com/@mati.coria.brera" data-link="tiktok" target="_blank" rel="noopener noreferrer"><span class="social-icon" aria-hidden="true"><span class="social-brand">&#xe07b;</span></span><span>TikTok</span></a></li>
+    <li><a class="social-link" href="https://x.com/maticoriabrera" data-link="x" target="_blank" rel="noopener noreferrer"><span class="social-icon" aria-hidden="true"><span class="social-brand">&#xe61b;</span></span><span>X</span></a></li>
+    <li><a class="social-link" href="https://www.reddit.com/user/maticoriabrera/" data-link="reddit" target="_blank" rel="noopener noreferrer"><span class="social-icon" aria-hidden="true"><span class="social-brand">&#xf1a1;</span></span><span>Reddit</span></a></li>
+    <li><a class="social-link" href="https://maticoriabrera.slack.com/" data-link="slack" target="_blank" rel="noopener noreferrer"><span class="social-icon" aria-hidden="true"><span class="social-brand">&#xf198;</span></span><span>Slack</span></a></li>
+    <li><a class="social-link" href="https://www.snapchat.com/add/maticoriabrera" data-link="snapchat" target="_blank" rel="noopener noreferrer"><span class="social-icon" aria-hidden="true"><span class="social-brand">&#xf2ab;</span></span><span>Snapchat</span></a></li>
+    <li><a class="social-link" href="https://discord.gg/WdcQnsxY" data-link="discord" target="_blank" rel="noopener noreferrer"><span class="social-icon" aria-hidden="true"><span class="social-brand">&#xf392;</span></span><span>Discord</span></a></li>
+    <li><a class="social-link" href="https://t.me/maticoriabrera" data-link="telegram" target="_blank" rel="noopener noreferrer"><span class="social-icon" aria-hidden="true"><span class="social-brand">&#xf2c6;</span></span><span>Telegram</span></a></li>
+    <li><a class="social-link" href="https://wa.me/5492614680828" data-link="whatsapp" target="_blank" rel="noopener noreferrer"><span class="social-icon" aria-hidden="true"><span class="social-brand">&#xf232;</span></span><span>WhatsApp</span></a></li>
+    <li><a class="social-link" href="mailto:mati.coria.brera@gmail.com" data-link="contact"><span class="social-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg></span><span>Gmail</span></a></li>
+  </ul>
+  <p class="social-copy-status" id="discord-status" role="status" hidden><span id="discord-status-message"></span> <code id="discord-status-username"></code> <a href="https://discord.com/app" target="_blank" rel="noopener noreferrer" data-i18n="social.discordOpen">Abrir Discord</a></p>
+  <p class="social-copyright" data-i18n="footer">© 2026. Todos los derechos reservados.</p>
+</footer>
 </body>
 </html>

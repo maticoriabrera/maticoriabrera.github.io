@@ -1,67 +1,189 @@
 # Sitio profesional — Juan Matías Coria Brera
-## Versión 5 · diciembre de 2026
+## Versión 6 · diciembre de 2026
 
-Sitio estático independiente del portfolio profesional existente. HTML5, CSS y JavaScript sin frameworks, dependencias externas ni necesidad de instalación.
+Sitio profesional estático, independiente del portfolio. HTML5, CSS y
+JavaScript sin frameworks, servidor de aplicaciones ni servicios externos
+para determinar el idioma. Los recursos de diseño se sirven desde el propio
+sitio.
 
-### Cómo abrirlo
+### Novedades de la V6
 
-1. Extraer **todo** el contenido del ZIP en una carpeta conservando la estructura.
-2. Abrir `index.html` con un navegador. También se puede utilizar Live Server de VS Code.
-3. Para publicar en GitHub Pages basta con que los archivos estén en la carpeta de publicación del repositorio elegido.
+- Detección del idioma del navegador en las entradas neutras.
+- Español, italiano e inglés con HTML completo e independiente: traducciones
+  disponibles aunque JavaScript esté desactivado.
+- Selector ES · IT · EN, navegación entre páginas del mismo idioma y
+  almacenamiento de la elección manual.
+- Footer «Mis Redes» con **14** plataformas, solo en las páginas de inicio
+  (no en consultoría ni en soluciones digitales). Iconos azules, adaptación
+  a escritorio, tablet y móvil y copyright centrado.
+- WhatsApp argentino, conservando el número confirmado; nuevo enlace de
+  invitación de Discord confirmado por el titular. Se añaden las tres
+  plataformas presentes en el portfolio publicado, Reddit, Slack y Snapchat.
+- Metadatos de búsqueda y Open Graph localizados, enlaces hreflang
+  recíprocos, x-default y sitemap. Imagen OG original en español e imágenes
+  equivalentes en italiano e inglés.
+- Se preservan las diez tarjetas de proyectos, todas las fotografías y
+  variantes responsive de la V5, las páginas de consultoría y soluciones
+  digitales, y el diálogo de contacto.
 
-**Importante:** el enlace a tu portfolio apunta al sitio existente `https://maticoriabrera.github.io/`. No se debe sobrescribir el portfolio con esta web en esa misma dirección sin reubicarlo y actualizar el enlace. La ubicación confirmada para el sitio es la subcarpeta `projects/sitio-profesional/` del repositorio de GitHub Pages. Todas las rutas de navegación internas son relativas; las URL públicas de SEO y Open Graph son absolutas.
+### Abrir y publicar
+
+1. Extraer **todo** el contenido del ZIP conservando las subcarpetas.
+2. Abrir `index.html`. Se recomienda Live Server de VS Code para simular
+   el comportamiento de la publicación, especialmente la preferencia
+   persistente de idioma. También funciona al abrir el archivo local.
+3. Para publicar, sustituir el contenido de la carpeta existente
+   `projects/sitio-profesional/` del repositorio GitHub Pages por el
+   contenido del ZIP (no crear un nivel de carpeta adicional).
+
+La ubicación confirmada del sitio sigue siendo:
+`https://maticoriabrera.github.io/projects/sitio-profesional/`.
+**No** sobrescribir el portfolio principal `https://maticoriabrera.github.io/`
+ni las carpetas de los diez proyectos. Este ZIP contiene el sitio
+profesional completo, no los archivos de los proyectos externos.
+No requiere configurar dominio ni hosting nuevos.
 
 ### Estructura
 
-- `index.html`: presentación, tres ejes y ventana modal de contacto.
-- `consultoria.html`: consultoría y soporte IT, método de trabajo, soporte empresarial y necesidades habituales.
-- `soluciones-digitales.html`: propuesta, principios y diez proyectos.
-- `assets/css/styles.css`: diseño común, colores, fuentes, iconos, tarjetas, banners y adaptación responsive.
-- `assets/js/content.js`: todos los textos traducibles en ES/EN/IT.
-- `assets/js/links.js`: destinos externos editables.
-- `assets/js/site.js`: navegación y selección de idioma.
-- `assets/js/contact.js`: apertura y cierre de la ventana modal nativa del index.
-- `assets/fonts/`: Montserrat e Inter en pesos 400/700, fuentes WOFF comprimidas sin pérdida, TTF de respaldo y sus licencias OFL.
-- `assets/img/`: recursos fotográficos, iconos de sitio, diez imágenes individuales de proyectos con variantes responsive, los banners y la imagen Open Graph compartida `og-profesional.png`.
-- `sitemap.xml`: las tres URL canónicas, para facilitar su descubrimiento por buscadores.
-
-### Editar enlaces
-
-Abre `assets/js/links.js`. Cada propiedad representa un destino. Por ejemplo:
-
-```js
-"portfolio": "https://maticoriabrera.github.io/",
-"contact": "mailto:mati.coria.brera@gmail.com",
-"whatsapp": "https://wa.me/5492614680828",
-"linkedin": "https://www.linkedin.com/in/mati-coria-brera-39614260/",
-"teammates": "https://maticoriabrera.github.io/projects/teammates/"
+```
+index.html                  Entrada neutra y fallback en español
+consultoria.html             Entrada neutra (consultoría)
+soluciones-digitales.html    Entrada neutra (soluciones)
+es/                         Tres documentos HTML en español
+it/                         Tres documentos HTML en italiano
+en/                         Tres documentos HTML en inglés
+assets/css/styles.css        Diseño común + footer responsive
+assets/js/content.js         Diccionario completo ES/IT/EN
+assets/js/links.js           Destinos externos y datos visibles
+assets/js/language.js        Detección y redirección de entradas neutras
+assets/js/site.js            Preferencia manual y enlaces
+assets/js/contact.js         Diálogo de contacto
+assets/fonts/                Fuentes locales, iconos y licencias
+assets/img/                  Imágenes y versiones responsive; Open Graph
+tools/build_locales.py       Regeneración opcional del HTML y sitemap
+tools/social-glyphs.json     Identificadores de la fuente de iconos
+sitemap.xml                  URL localizadas y entradas neutras
+.nojekyll                    Publicación estática sin Jekyll
 ```
 
-Para dejar un enlace sin destino, utiliza una cadena vacía (`""`). El script retirará el atributo href; el texto seguirá visible y quedará señalado como pendiente. No es necesario modificar el código JS de navegación. Si quieres que el destino funcione también con JavaScript desactivado, actualiza el `href` correspondiente en el HTML; para desactivarlo permanentemente, elimínalo allí también.
+### Detección y navegación de idioma
 
-Las rutas de los ocho proyectos anteriores se dedujeron de las carpetas del sitio original facilitado. En la V5 se incorporaron Mi plan alimentario (`projects/plan-nutricional/`) e IT Support Skills Lab (`projects/roadmap-professional-skills/`), a partir de sus archivos ZIP y de la ubicación de publicación indicada por el titular. Se comprobó que existe un index.html para cada ruta en los materiales aportados, pero **no se verificó su publicación en Internet**. No se incluyen los archivos de los dos proyectos en este ZIP: permanecen en sus propias carpetas de publicación. Los tres destinos de contacto fueron confirmados por el titular del sitio. No hay formulario ni envío automático.
+En las entradas de raíz, se evalúa en orden:
 
+1. Una URL antigua con parámetro explícito `?lang=es`, `?lang=it` o
+   `?lang=en` (también se admiten variantes como `es-AR`).
+2. La última elección **manual** del visitante.
+3. El primer idioma compatible de la lista ordenada
+   `navigator.languages`. Se usa el código principal, por lo que todas
+   las variantes regionales son contempladas: es-AR, es-ES, es-GQ, es-US,
+   es-419, it-CH, en-AU, etc.
+4. Inglés si ningún idioma preferido es compatible.
 
-### Ventana de contacto (V3)
+Si se accede directamente a una URL localizada (por ejemplo,
+`/it/consultoria.html`), se respeta esa ruta, sin redirigir según el
+navegador ni la elección guardada. Un enlace compartido no cambia la
+preferencia permanente; elegir con el selector sí lo hace. Los enlaces
+internos apuntan directamente a la versión correspondiente. Las antiguas
+URL con `?lang=` siguen funcionando desde las entradas neutras; esta
+redirección conserva los demás parámetros y el fragmento.
 
-El botón Contactar del index abre un diálogo modal nativo de HTML, con fondo oscurecido y tres filas seleccionables:
+La preferencia utiliza `localStorage` con una clave nueva en V6. La V5
+guardaba el idioma incluso cuando el usuario no lo había elegido; por eso
+no se hereda automáticamente ese valor antiguo. La primera visita a V6
+detectará el idioma, salvo que se abra un enlace localizado o explícito.
+Si el almacenamiento está bloqueado, los enlaces localizados siguen
+funcionando. No se consultan ubicación, IP, cookies ni servicios de terceros.
 
-- Correo electrónico: abre el cliente de correo predeterminado (mailto).
-- WhatsApp: abre el enlace click-to-chat con el número en formato internacional sin signos ni espacios.
-- LinkedIn: abre el perfil público.
+Si JavaScript está deshabilitado, las entradas neutras muestran el
+contenido español completo y permiten ir a cualquier idioma mediante
+enlaces HTML ordinarios. Todas las versiones traducidas son HTML completo.
 
-La ventana puede cerrarse con la X, Escape o pulsando fuera de ella. Utiliza el mismo idioma seleccionado en el sitio y permite navegación por teclado. Al cerrarse, devuelve el foco al botón Contactar. En navegadores sin soporte de diálogo nativo o con JavaScript desactivado se conserva el enlace de correo directo, para evitar que Contactar quede inutilizable.
+### Redes sociales y contacto
 
-Los destinos pueden modificarse en `assets/js/links.js`. Si cambias un dato, actualiza también el texto visible y el href de respaldo en el diálogo HTML de `index.html`; no se realiza ninguna búsqueda o validación de los perfiles en servicios externos. La versión normal no muestra el enlace alternativo de correo junto al botón. La modal solo existe en index.html; las otras dos páginas permanecen sin contacto adicional.
+El footer contiene, en este orden: LinkedIn, GitHub, Instagram, Facebook,
+YouTube, TikTok, X, Reddit, Slack, Snapchat, Discord, Telegram, WhatsApp
+y Gmail. Los destinos se obtuvieron de la sección social del portfolio
+publicado, excepto WhatsApp y Discord, revisados con el titular. El
+nuevo enlace de Discord (invitación al servidor Mati Coria Brera)
+respondió HTTP 200 al comprobarlo; las invitaciones pueden caducar.
+El enlace de Slack es el del espacio de trabajo que el titular publica
+en su portfolio y puede exigir una cuenta o una invitación.
 
-Los tres datos son públicos una vez que el sitio esté publicado, ya que el visitante puede leerlos y utilizar los enlaces. No se envían datos a los servicios hasta que el visitante seleccione un canal.
+- `assets/js/links.js` permite modificar los destinos. Se abre una
+  pestaña nueva para las redes y se conserva el mailto para Gmail.
+- `whatsapp` y `whatsappLabel` definen el enlace y el dato que aparece en
+  el diálogo de contacto. Cuando el nombre de usuario de WhatsApp permita
+  generar enlaces, sustituir ambos valores (usar el enlace real generado
+  por WhatsApp) y regenerar las páginas para que el número anterior no
+  permanezca en el HTML.
+- `discord` es la invitación actual; `discordUsername` es el nombre de
+  usuario confirmado. Si se quita la invitación, el icono puede copiar el
+  nombre y ofrecer acceso a Discord, en lugar de inventar una URL de
+  perfil. Con JavaScript deshabilitado se conserva el acceso a Discord.
+- Todos los enlaces y datos incluidos son públicos en el HTML/código
+  cuando el sitio está publicado. No hay formularios ni envíos automáticos.
 
-### Idiomas y textos
+La ventana modal de contacto existente sigue disponible solo en index y en
+sus versiones por idioma. Contiene Gmail, WhatsApp y LinkedIn, respeta el
+idioma, tiene cierre con X, Escape y clic exterior, y devuelve el foco al
+botón. Si no está disponible el diálogo nativo se conserva el contacto
+directo por email.
 
-La página presenta el contenido original en español y, con JavaScript habilitado, permite seleccionar inglés o italiano. La elección se conserva mediante la URL y, cuando el navegador lo permite, almacenamiento local. Los enlaces entre páginas mantienen el idioma elegido. El portfolio existente reconoce el parámetro `lang`.
+### Cómo mantener el sitio sin duplicar trabajo
 
-Para cambiar los textos traducidos, edita las mismas claves en cada uno de los tres bloques de `content.js` (es/en/it). Si cambias el texto en español, actualiza también el texto HTML correspondiente para conservar el contenido inicial y el fallback sin JS. Los nombres de los proyectos se mantienen iguales en los tres idiomas por ser nombres propios.
+- Editar textos en `assets/js/content.js` (claves es/it/en).
+- Editar enlaces en `assets/js/links.js`.
+- Editar la estructura y los recursos en los tres HTML de la raíz.
+- Regenerar las páginas estáticas con **Python 3**, opcionalmente, desde
+  la raíz del proyecto:
 
+```bash
+python tools/build_locales.py
+```
+
+No requiere instalar paquetes. Genera las nueve versiones localizadas y
+actualiza las entradas y el sitemap. No se ejecuta en GitHub Pages: las
+páginas listas para publicar ya están incluidas. No editar las versiones
+localizadas directamente si se desea conservar los cambios tras
+regenerarlas. El script sincroniza también los href de respaldo sin JS y
+los textos de contacto configurables. Si se modifica una URL sin ejecutar
+el script, JavaScript utilizará el destino nuevo, pero el HTML estático
+conservará el anterior hasta regenerar.
+
+### Open Graph y SEO
+
+Cada página localizada incluye HTML con títulos, descripciones, lang,
+canonical, hreflang recíprocos y og:title/description/url/locale
+correspondientes. Las tres entradas originales son x-default y dirigen
+a las versiones localizadas al abrirse en un navegador con JavaScript.
+Las URL canónicas localizadas utilizan `/es/index.html`,
+`/it/index.html` y `/en/index.html` (rutas equivalentes para las otras
+dos páginas). Las direcciones de carpeta con barra final funcionan
+también en GitHub Pages.
+
+Las imágenes OG son PNG cuadrados de 400 × 400 px: el original español
+`og-profesional.png`, y las dos versiones localizadas
+`og-profesional-it.png` y `og-profesional-en.png`. Cada previsualización
+utiliza la imagen y los datos de su idioma; las entradas neutras
+conservan la vista previa española. No depende de ejecutar JS.
+
+El sitemap lista las 12 URL y las cuatro alternativas de cada página.
+Después de publicar, probar las URL de los tres idiomas, las imágenes OG
+y el sitemap. Verificar que el robots.txt de la raíz del dominio no bloquee
+esta subcarpeta y enviar el sitemap en Google Search Console. No se añade
+robots.txt en la subcarpeta para no interferir en otros proyectos.
+La indexación y la vista previa real dependen de cada buscador/plataforma.
+
+### Futuro dominio propio
+
+El sitio no depende de la dirección actual para funcionar. Al mudar a un
+dominio propio, establecer la URL final (https) en `PUBLIC_BASE` de
+`tools/build_locales.py` y regenerar. Eso actualiza las URL públicas del
+canonical, hreflang, Open Graph y sitemap. Las imágenes, estilos y
+navegación interna usan rutas relativas. Si se reubica además el portfolio
+o alguno de los proyectos, actualizar sus destinos en `links.js`.
+Un dominio requiere registro y configuración de DNS/hosting aparte;
+esta versión no registra ni configura dominios.
 ### Imágenes y adaptación a pantallas (V4 y V5)
 
 La V4 mantiene las fotografías de la versión anterior y corrige su presentación. La V5 añade las dos fotografías ilustrativas de los nuevos proyectos siguiendo el mismo diseño. Los proyectos reservan una superficie 16:9 independiente de los atributos de altura de la imagen, respetando la composición horizontal. La cuadrícula pasa de cuatro columnas en escritorio a dos en tablet y una en móviles de hasta 520 px.
@@ -87,53 +209,47 @@ Pesos reales de las diez imágenes de proyectos, sin contar fuentes ni otras im�
 
 Los pesos indicados son la suma de un mismo candidato para los diez proyectos, no una medición de descarga real: el navegador selecciona cada imagen según el espacio, densidad y política de carga. El archivo comprimido y el repositorio ocupan algo más porque contienen todas las variantes, pero no se descargan todas al visitar una página.
 
-Las fotografías fueron generadas para reproducir la dirección visual de las maquetas; no son capturas reales de los proyectos ni fotografías documentales de Milán o Mendoza. Para sustituir una imagen de proyecto por una captura real, prepara las cuatro resoluciones, conserva el formato WebP y la proporción 16:9, mantén los nombres o actualiza todos los srcset y src del picture correspondiente en soluciones-digitales.html. Si los anchos cambian, actualiza sus descriptores w para que coincidan con los tamaños reales.
+Las fotografías fueron generadas para reproducir la dirección visual de las maquetas; no son capturas reales de los proyectos ni fotografías documentales de Milán o Mendoza. Para sustituir una imagen de proyecto por una captura real, prepara las cuatro resoluciones, conserva el formato WebP y la proporción 16:9, mantén los nombres o actualiza todos los srcset y src del picture correspondiente en el soluciones-digitales.html de la raíz y vuelve a generar las versiones. Si los anchos cambian, actualiza sus descriptores w para que coincidan con los tamaños reales.
 
-### Open Graph (WhatsApp y otras plataformas)
 
-Las tres páginas incluyen metadatos estáticos en el head; al compartir cada página se solicita la misma imagen, pero el título y la descripción son propios de esa página y og:url es su URL pública correspondiente. Las vistas previas están en español (el contenido web sigue disponible en ES/EN/IT).
+### Licencias de los recursos de diseño
 
-- Imagen: `assets/img/og-profesional.png`, PNG, 400 × 400 px, 30.890 bytes.
-- URL pública de la imagen: `https://maticoriabrera.github.io/projects/sitio-profesional/assets/img/og-profesional.png`
-- No se depende de JavaScript para que WhatsApp lea los metadatos.
-- Si cambias la ubicación de publicación, actualiza og:url, og:image, og:image:secure_url, canonical y sitemap.xml con las URL reales.
-- Para sustituir la imagen, puedes mantener el nombre y actualizar el tamaño/tipo declarado en los tres HTML si cambia. Si una plataforma conserva una versión antigua en caché, prueba con un nuevo nombre de archivo y actualiza las tres referencias.
+Se mantienen Montserrat e Inter y sus licencias OFL. Los iconos de redes
+se renderizan con un subconjunto local de Font Awesome Free 6.7.2
+(licencia incluida; solo 13 glifos, **3,6 KB**). El logotipo
+monocromático de Gmail proviene de Simple Icons 11.10.0 (licencia incluida).
+Los iconos representan las marcas correspondientes: su empleo no implica
+afiliación ni patrocinio.
 
-**Prueba después de publicar:** abrir directamente la URL de la imagen; debe responder públicamente y mostrar el PNG. Después pegar por separado el enlace a index.html, consultoria.html y soluciones-digitales.html en WhatsApp, y esperar la vista previa sin enviar todavía. Cada plataforma decide si muestra la vista previa; no puede garantizarse de antemano.
+### Comprobaciones V6
 
-### SEO y publicación en Google
+**Resultado final:** 84 comprobaciones superadas en Chromium real, sin errores de JavaScript ni HTTP en recursos locales. Además se comprobaron 12 HTML, 380 nodos traducidos, 971 referencias locales, la coherencia recíproca de las alternativas SEO, y la regeneración idempotente.
 
-En la V2 se mantienen títulos y descripciones únicos, contenido principal presente en HTML, enlaces rastreables, estructura semántica y CSS adaptable. Cada página tiene una URL canónica absoluta, una directiva explícita de indexación y forma parte del sitemap.
+- Pruebas en Chromium real: detección en variantes regionales, lista de
+  preferencias, idioma no admitido, almacenamiento bloqueado, elección
+  manual, retorno posterior, URL explícita, enlace legado, query y fragmento.
+- Navegación entre páginas equivalentes con el idioma conservado.
+- Renderizado de todas las páginas y los tres idiomas en 1440, 1280, 1024,
+  760, 390 y 320 px: cargas de imágenes y fuentes, ausencia de desbordamiento
+  horizontal, 10 proyectos y 14 redes donde corresponden. El footer se
+  comprobó visualmente en escritorio y móvil; se mantuvieron los otros
+  elementos del diseño.
+- Apertura y cierre del diálogo de contacto y devolución de foco.
+- Las nueve páginas localizadas con JavaScript deshabilitado; entrada
+  neutra y selector de idioma; apertura desde file://.
+- Nuevas imágenes OG revisadas a 400 × 400 px; enlaces canónicos y
+  alternativos recíprocos, sitemap y archivos referenciados.
+- Destino nuevo de Discord validado con respuesta HTTP 200.
 
-Sitemap previsto: `https://maticoriabrera.github.io/projects/sitio-profesional/sitemap.xml`
+Las pruebas se realizaron localmente, simulando la subcarpeta de GitHub
+Pages. No se publicó la V6 ni se confirmó el acceso a todos los canales
+externos (algunos requieren inicio de sesión). El listado de redes
+coincide con las 14 presentes en el portfolio consultado y las últimas
+indicaciones del titular. El sitio anterior y el portfolio no se
+modificaron en GitHub.
 
-Pasos tras publicar:
-
-1. Comprobar que las tres páginas y la imagen OG responden HTTP 200 y son accesibles sin autenticación.
-2. Verificar que el robots.txt de la raíz del dominio (si existe) no bloquee `/projects/sitio-profesional/`. No se añade un robots.txt en la subcarpeta: las reglas de rastreo se aplican desde la raíz del host y no se debe modificar el archivo que pueda gestionar otros proyectos.
-3. En Google Search Console, verificar la propiedad del sitio o prefijo de URL y enviar el sitemap.
-4. Inspeccionar las tres URL públicas y solicitar indexación cuando corresponda.
-5. Revisar rendimiento real, indexación y posibles problemas de experiencia móvil en el sitio publicado.
-
-Los requisitos técnicos de Google hacen que una página sea elegible para indexarse, pero no garantizan la indexación ni una posición determinada. El HTML de partida es español. Aunque el selector admite parámetros lang y ofrece traducciones completas por JavaScript, esta versión conserva las tres URL canónicas principales: para optimizar las búsquedas en inglés e italiano de forma independiente, una mejora posterior sería servir versiones HTML localizadas con URL propia y anotaciones hreflang recíprocas.
-
-Documentación oficial:
-- https://developers.google.com/search/docs/essentials/technical
-- https://developers.google.com/search/docs/fundamentals/seo-starter-guide
-- https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites
-- https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap
-- https://developers.facebook.com/documentation/business-messaging/whatsapp/link-previews/
-
-### Alcance de las comprobaciones
-
-Se comprobaron los tres documentos HTML, la correspondencia exacta de los textos en español con el diccionario, las claves en cada idioma, los archivos y rutas relativas, la carga de las fuentes, la decodificación de las imágenes, la estructura aprobada y el funcionamiento del JavaScript en 29 escenarios de prueba con un DOM simulado. Los contrastes de colores planos principales superan 4.5:1. El diseño CSS define puntos de adaptación para escritorio, tablet y móvil.
-
-**V2:** verificación adicional de las etiquetas OG, la coherencia de las URL canónicas con el sitemap y el archivo PNG compartido.
-
-**V3:** implementación y comprobación estructural de la modal de contacto, tres canales confirmados, traducción en los tres idiomas y pruebas de la lógica de apertura y cierre con un DOM simulado.
-
-**V4:** variantes responsive y encuadres móviles comprobados visualmente como recursos independientes; estructura de las tres páginas, tamaños declarados, peso y archivos referenciados, fuentes comprimidas y comprobaciones de regresión de scripts. Los contenidos, los enlaces, la modal, las etiquetas OG, las URL canónicas y el sitemap conservan los valores de V3. El sitio completo no se ha renderizado en un navegador por la indisponibilidad de un ejecutable de navegador local.
-
-**V5:** dos nuevas tarjetas y sus enlaces, textos ES/EN/IT y cuatro variantes WebP por proyecto. Los ocho proyectos anteriores, las demás páginas, los estilos, las fuentes, la modal, las etiquetas OG, las URL canónicas y el sitemap se conservan. Se comprobaron los recursos nuevos, la correspondencia de los enlaces con las carpetas aportadas, las traducciones y las pruebas de regresión de scripts.
-
-**Pendiente:** validación de las URL en producción, la vista previa real en WhatsApp y la indexación en Google Search Console; validación visual y navegación interactiva en un navegador real. El entorno de trabajo no permitió abrir la vista previa local en navegador. No se afirma que se haya realizado esa prueba ni una auditoría completa de accesibilidad. Antes de publicar, comprobar las tres páginas a las resoluciones habituales y confirmar los destinos de los enlaces.
+**Nota:** el portfolio existente todavía contenía una antigua URL de
+WhatsApp por nombre de usuario que aún no está habilitada y la invitación
+anterior de Discord, que había caducado. Las URL correctas ya se usan en
+este sitio profesional V6; para actualizar el portfolio habría que editar
+ese proyecto por separado.

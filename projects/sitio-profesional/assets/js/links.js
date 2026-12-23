@@ -1,0 +1,13 @@
+/* Cambia aquí las URL públicas. Una cadena vacía desactiva el enlace. */
+window.SITE_LINKS = {
+  "portfolio": "https://maticoriabrera.github.io/",
+  "contact": "mailto:mati.coria.brera@gmail.com",
+  "alojamiento": "https://maticoriabrera.github.io/projects/il-mio-alloggio/",
+  "italiano": "https://maticoriabrera.github.io/projects/Italiano_A2_V15/",
+  "libro": "https://maticoriabrera.github.io/projects/roadmap-libro-digital/",
+  "taskmanager": "https://maticoriabrera.github.io/projects/taskmanager/",
+  "teammates": "https://maticoriabrera.github.io/projects/teammates/",
+  "newsview": "https://maticoriabrera.github.io/projects/news-viewer/",
+  "multiview": "https://maticoriabrera.github.io/projects/multiview/",
+  "joystick": "https://maticoriabrera.github.io/projects/web-browser-joystick/"
+};

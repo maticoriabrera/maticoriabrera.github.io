@@ -1,5 +1,5 @@
 # Sitio profesional — Juan Matías Coria Brera
-## Versión 4 · diciembre de 2026
+## Versión 5 · diciembre de 2026
 
 Sitio estático independiente del portfolio profesional existente. HTML5, CSS y JavaScript sin frameworks, dependencias externas ni necesidad de instalación.
 
@@ -15,14 +15,14 @@ Sitio estático independiente del portfolio profesional existente. HTML5, CSS y 
 
 - `index.html`: presentación, tres ejes y ventana modal de contacto.
 - `consultoria.html`: consultoría y soporte IT, método de trabajo, soporte empresarial y necesidades habituales.
-- `soluciones-digitales.html`: propuesta, principios y ocho proyectos.
+- `soluciones-digitales.html`: propuesta, principios y diez proyectos.
 - `assets/css/styles.css`: diseño común, colores, fuentes, iconos, tarjetas, banners y adaptación responsive.
 - `assets/js/content.js`: todos los textos traducibles en ES/EN/IT.
 - `assets/js/links.js`: destinos externos editables.
 - `assets/js/site.js`: navegación y selección de idioma.
 - `assets/js/contact.js`: apertura y cierre de la ventana modal nativa del index.
 - `assets/fonts/`: Montserrat e Inter en pesos 400/700, fuentes WOFF comprimidas sin pérdida, TTF de respaldo y sus licencias OFL.
-- `assets/img/`: recursos fotográficos, iconos de sitio, ocho imágenes individuales de proyectos con variantes responsive, los banners y la imagen Open Graph compartida `og-profesional.png`.
+- `assets/img/`: recursos fotográficos, iconos de sitio, diez imágenes individuales de proyectos con variantes responsive, los banners y la imagen Open Graph compartida `og-profesional.png`.
 - `sitemap.xml`: las tres URL canónicas, para facilitar su descubrimiento por buscadores.
 
 ### Editar enlaces
@@ -39,7 +39,7 @@ Abre `assets/js/links.js`. Cada propiedad representa un destino. Por ejemplo:
 
 Para dejar un enlace sin destino, utiliza una cadena vacía (`""`). El script retirará el atributo href; el texto seguirá visible y quedará señalado como pendiente. No es necesario modificar el código JS de navegación. Si quieres que el destino funcione también con JavaScript desactivado, actualiza el `href` correspondiente en el HTML; para desactivarlo permanentemente, elimínalo allí también.
 
-Las rutas a los ocho proyectos se dedujeron de las carpetas del sitio original facilitado. Se comprobó que existe un index.html para cada ruta en ese material, pero **no se verificó su publicación en Internet**. Los tres destinos de contacto fueron confirmados por el titular del sitio. No hay formulario ni envío automático.
+Las rutas de los ocho proyectos anteriores se dedujeron de las carpetas del sitio original facilitado. En la V5 se incorporaron Mi plan alimentario (`projects/plan-nutricional/`) e IT Support Skills Lab (`projects/roadmap-professional-skills/`), a partir de sus archivos ZIP y de la ubicación de publicación indicada por el titular. Se comprobó que existe un index.html para cada ruta en los materiales aportados, pero **no se verificó su publicación en Internet**. No se incluyen los archivos de los dos proyectos en este ZIP: permanecen en sus propias carpetas de publicación. Los tres destinos de contacto fueron confirmados por el titular del sitio. No hay formulario ni envío automático.
 
 
 ### Ventana de contacto (V3)
@@ -62,9 +62,9 @@ La página presenta el contenido original en español y, con JavaScript habilita
 
 Para cambiar los textos traducidos, edita las mismas claves en cada uno de los tres bloques de `content.js` (es/en/it). Si cambias el texto en español, actualiza también el texto HTML correspondiente para conservar el contenido inicial y el fallback sin JS. Los nombres de los proyectos se mantienen iguales en los tres idiomas por ser nombres propios.
 
-### Imágenes y adaptación a pantallas (V4)
+### Imágenes y adaptación a pantallas (V4 y V5)
 
-La V4 mantiene las fotografías de la versión anterior y corrige su presentación. Los proyectos reservan una superficie 16:9 independiente de los atributos de altura de la imagen, respetando la composición horizontal. La cuadrícula pasa de cuatro columnas en escritorio a dos en tablet y una en móviles de hasta 520 px.
+La V4 mantiene las fotografías de la versión anterior y corrige su presentación. La V5 añade las dos fotografías ilustrativas de los nuevos proyectos siguiendo el mismo diseño. Los proyectos reservan una superficie 16:9 independiente de los atributos de altura de la imagen, respetando la composición horizontal. La cuadrícula pasa de cuatro columnas en escritorio a dos en tablet y una en móviles de hasta 520 px.
 
 Todas las secciones comparten un marco centrado con un ancho máximo de 1480 px; en pantallas superiores, incluidas las configuraciones de zoom reducido, el exterior se presenta con un fondo azul grisáceo discreto, sin que los banners se extiendan fuera del marco. El pie se sitúa directamente después del contenido.
 
@@ -77,15 +77,15 @@ Las imágenes emplean picture, srcset y sizes para que el navegador elija un ún
 - Las fotografías tenues de las tarjetas son ahora recursos independientes de 160, 240 y 400 px. El mosaico anterior ya no es necesario.
 - Las fuentes WOFF contienen las mismas fuentes y tablas que las TTF anteriores, con compresión sin pérdida. Se mantienen los archivos TTF como respaldo.
 
-Pesos reales de las ocho imágenes de proyectos, sin contar fuentes ni otras imágenes:
+Pesos reales de las diez imágenes de proyectos, sin contar fuentes ni otras imágenes:
 | Candidato | Peso total | Reducción frente a originales |
 | --- | ---: | ---: |
-| 836 px (original) | 346.362 bytes | — |
-| 640 px | 184.356 bytes | 46,8 % |
-| 480 px | 126.748 bytes | 63,4 % |
-| 320 px | 74.326 bytes | 78,5 % |
+| 836 px (original) | 449.582 bytes | — |
+| 640 px | 247.800 bytes | 44,9 % |
+| 480 px | 168.740 bytes | 62,5 % |
+| 320 px | 98.088 bytes | 78,2 % |
 
-Los pesos indicados son la suma de un mismo candidato para los ocho proyectos, no una medición de descarga real: el navegador selecciona cada imagen según el espacio, densidad y política de carga. El archivo comprimido y el repositorio ocupan algo más porque contienen todas las variantes, pero no se descargan todas al visitar una página.
+Los pesos indicados son la suma de un mismo candidato para los diez proyectos, no una medición de descarga real: el navegador selecciona cada imagen según el espacio, densidad y política de carga. El archivo comprimido y el repositorio ocupan algo más porque contienen todas las variantes, pero no se descargan todas al visitar una página.
 
 Las fotografías fueron generadas para reproducir la dirección visual de las maquetas; no son capturas reales de los proyectos ni fotografías documentales de Milán o Mendoza. Para sustituir una imagen de proyecto por una captura real, prepara las cuatro resoluciones, conserva el formato WebP y la proporción 16:9, mantén los nombres o actualiza todos los srcset y src del picture correspondiente en soluciones-digitales.html. Si los anchos cambian, actualiza sus descriptores w para que coincidan con los tamaños reales.
 
@@ -133,5 +133,7 @@ Se comprobaron los tres documentos HTML, la correspondencia exacta de los textos
 **V3:** implementación y comprobación estructural de la modal de contacto, tres canales confirmados, traducción en los tres idiomas y pruebas de la lógica de apertura y cierre con un DOM simulado.
 
 **V4:** variantes responsive y encuadres móviles comprobados visualmente como recursos independientes; estructura de las tres páginas, tamaños declarados, peso y archivos referenciados, fuentes comprimidas y comprobaciones de regresión de scripts. Los contenidos, los enlaces, la modal, las etiquetas OG, las URL canónicas y el sitemap conservan los valores de V3. El sitio completo no se ha renderizado en un navegador por la indisponibilidad de un ejecutable de navegador local.
+
+**V5:** dos nuevas tarjetas y sus enlaces, textos ES/EN/IT y cuatro variantes WebP por proyecto. Los ocho proyectos anteriores, las demás páginas, los estilos, las fuentes, la modal, las etiquetas OG, las URL canónicas y el sitemap se conservan. Se comprobaron los recursos nuevos, la correspondencia de los enlaces con las carpetas aportadas, las traducciones y las pruebas de regresión de scripts.
 
 **Pendiente:** validación de las URL en producción, la vista previa real en WhatsApp y la indexación en Google Search Console; validación visual y navegación interactiva en un navegador real. El entorno de trabajo no permitió abrir la vista previa local en navegador. No se afirma que se haya realizado esa prueba ni una auditoría completa de accesibilidad. Antes de publicar, comprobar las tres páginas a las resoluciones habituales y confirmar los destinos de los enlaces.

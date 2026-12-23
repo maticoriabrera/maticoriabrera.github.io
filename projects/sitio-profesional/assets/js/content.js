@@ -84,7 +84,9 @@ window.SITE_CONTENT = {
     "features.label": "Portfolio profesional, consultoría IT y soluciones digitales",
     "contact.modalTitle": "Contacto",
     "contact.modalClose": "Cerrar ventana de contacto",
-    "contact.email": "Correo electrónico"
+    "contact.email": "Correo electrónico",
+    "projects.nutrition": "Consultar un plan alimentario semanal, sus preparaciones y alternativas.",
+    "projects.skills": "Organizar el aprendizaje de soporte IT con temas técnicos y prácticas."
   },
   "en": {
     "degree": "Bachelor’s Degree in Information Systems",
@@ -170,7 +172,9 @@ window.SITE_CONTENT = {
     "features.label": "Professional portfolio, IT consulting and digital solutions",
     "contact.modalTitle": "Contact",
     "contact.modalClose": "Close contact dialog",
-    "contact.email": "Email"
+    "contact.email": "Email",
+    "projects.nutrition": "Consult a weekly meal plan, its recipes and alternatives.",
+    "projects.skills": "Organize IT support learning through technical topics and practical exercises."
   },
   "it": {
     "degree": "Laurea in Sistemi Informativi",
@@ -256,6 +260,8 @@ window.SITE_CONTENT = {
     "features.label": "Portfolio professionale, consulenza IT e soluzioni digitali",
     "contact.modalTitle": "Contatti",
     "contact.modalClose": "Chiudi la finestra dei contatti",
-    "contact.email": "Posta elettronica"
+    "contact.email": "Posta elettronica",
+    "projects.nutrition": "Consultare un piano alimentare settimanale, le preparazioni e le alternative.",
+    "projects.skills": "Organizzare lo studio del supporto IT con argomenti tecnici ed esercitazioni."
   }
 };

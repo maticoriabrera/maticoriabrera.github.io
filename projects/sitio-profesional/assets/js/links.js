@@ -11,5 +11,7 @@ window.SITE_LINKS = {
   "teammates": "https://maticoriabrera.github.io/projects/teammates/",
   "newsview": "https://maticoriabrera.github.io/projects/news-viewer/",
   "multiview": "https://maticoriabrera.github.io/projects/multiview/",
-  "joystick": "https://maticoriabrera.github.io/projects/web-browser-joystick/"
+  "joystick": "https://maticoriabrera.github.io/projects/web-browser-joystick/",
+  "nutrition": "https://maticoriabrera.github.io/projects/plan-nutricional/",
+  "skills": "https://maticoriabrera.github.io/projects/roadmap-professional-skills/"
 };

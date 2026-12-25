@@ -93,7 +93,7 @@
     return reflective(v, ['o','i','a','amo','ate','ano'].map(e => stem+e));
   }
   function futureStem(v) {
-    const irregular = {andare:'andr',avere:'avr',dare:'dar',dire:'dir',dovere:'dovr',essere:'sar',fare:'far',mangiare:'manger',potere:'potr',sapere:'sapr',vedere:'vedr',venire:'verr',stare:'star',rimanere:'rimarr',bere:'berr',vivere:'vivr',volere:'vorr'};
+    const irregular = {andare:'andr',avere:'avr',dare:'dar',dire:'dir',dovere:'dovr',essere:'sar',fare:'far',mangiare:'manger',passeggiare:'passegger',potere:'potr',sapere:'sapr',vedere:'vedr',venire:'verr',stare:'star',rimanere:'rimarr',bere:'berr',vivere:'vivr',volere:'vorr'};
     if (irregular[v.id]) return irregular[v.id];
     if (v.id === 'esserci') return 'sar';
     const inf = baseInf(v), root = inf.slice(0, -3);
@@ -111,6 +111,35 @@
     return reflective(v, f);
   }
   const SUBJ = {
+    // Lezione 21 · congiuntivi controllati dei nuovi lemmi.
+    ritornare: ["ritorni", "ritorni", "ritorni", "ritorniamo", "ritorniate", "ritornino"],
+    controllare: ["controlli", "controlli", "controlli", "controlliamo", "controlliate", "controllino"],
+    consegnare: ["consegni", "consegni", "consegni", "consegniamo", "consegniate", "consegnino"],
+    rileggere: ["rilegga", "rilegga", "rilegga", "rileggiamo", "rileggiate", "rileggano"],
+    separare: ["separi", "separi", "separi", "separiamo", "separiate", "separino"],
+    migliorare: ["migliori", "migliori", "migliori", "miglioriamo", "miglioriate", "migliorino"],
+    tardare: ["tardi", "tardi", "tardi", "tardiamo", "tardiate", "tardino"],
+    cominciare: ["cominci", "cominci", "cominci", "cominciamo", "cominciate", "comincino"],
+    mandare: ["mandi", "mandi", "mandi", "mandiamo", "mandiate", "mandino"],
+    suonare: ["suoni", "suoni", "suoni", "suoniamo", "suoniate", "suonino"],
+    gridare: ["gridi", "gridi", "gridi", "gridiamo", "gridiate", "gridino"],
+    pesare: ["pesi", "pesi", "pesi", "pesiamo", "pesiate", "pesino"],
+    coprire: ["copra", "copra", "copra", "copriamo", "copriate", "coprano"],
+    accogliere: ["accolga", "accolga", "accolga", "accogliamo", "accogliate", "accolgano"],
+    variare: ["vari", "vari", "vari", "variamo", "variate", "varino"],
+
+    esprimere:["esprima", "esprima", "esprima", "esprimiamo", "esprimiate", "esprimano"],
+    misurare:["misuri", "misuri", "misuri", "misuriamo", "misuriate", "misurino"],
+    tirare:["tiri", "tiri", "tiri", "tiriamo", "tiriate", "tirino"],
+    toccare:["tocchi", "tocchi", "tocchi", "tocchiamo", "tocchiate", "tocchino"],
+
+    rappresentare:["rappresenti", "rappresenti", "rappresenti", "rappresentiamo", "rappresentiate", "rappresentino"],
+    osservare:["osservi", "osservi", "osservi", "osserviamo", "osserviate", "osservino"],
+    collegare:["colleghi", "colleghi", "colleghi", "colleghiamo", "colleghiate", "colleghino"],
+    passeggiare:["passeggi", "passeggi", "passeggi", "passeggiamo", "passeggiate", "passeggino"],
+    decorare:["decori", "decori", "decori", "decoriamo", "decoriate", "decorino"],
+    coltivare:["coltivi", "coltivi", "coltivi", "coltiviamo", "coltiviate", "coltivino"],
+
     // Forme verificate per verbi già presenti nella biblioteca (precedentemente prive del congiuntivo).
     condizionare:['condizioni','condizioni','condizioni','condizioniamo','condizioniate','condizionino'],
     dividere:['divida','divida','divida','dividiamo','dividiate','dividano'],
@@ -296,7 +325,10 @@
     if (v.id==='avere') return REM_AVERE;
     if (v.id==='dare') return ['diedi','desti','diede','demmo','deste','diedero'];
     if (v.id==='fare') return ['feci','facesti','fece','facemmo','faceste','fecero'];
+     if (v.id==='esprimere') return ['espressi','esprimesti','espresse','esprimemmo','esprimeste','espressero'];
     if (v.id==='scrivere') return ['scrissi','scrivesti','scrisse','scrivemmo','scriveste','scrissero'];
+    if (v.id==='rileggere') return ['rilessi','rileggesti','rilesse','rileggemmo','rileggeste','rilessero'];
+    if (v.id==='accogliere') return ['accolsi','accogliesti','accolse','accogliemmo','accoglieste','accolsero'];
     if (v.id==='correggere') return ['corressi','correggesti','corresse','correggemmo','correggeste','corressero'];
     // Solo i verbi regolari in -are/-ire: le forme irregolari non si inventano.
     const inf=baseInf(v);
@@ -383,6 +415,11 @@
   }
   const VERBI_AGGIUNTI_V13 = new Set(["acquistare","aggiungere","assistere","avvenire","garantire","mancare","prescrivere","rilasciare","riscrivere","segnalare","telefonare","tutelare","accendere","aiutare","arrestare","asciugare","asciugarsi","attraversare","cenare","compiere","comprare","coniugare","correre","corrispondere","diventare","durare","incontrare","insegnare","iscrivere","laurearsi","ottenere","proteggere","pulire","radersi","recitare","ricevere","ricominciare","salvare","scegliere","scivolare","sedere","seguire","sorridere","sostenere","sottolineare","spendere","superare","svegliare","trasformare","vedersi",'addormentare','addormentarsi','andarsene','salire','svegliarsi','alzarsi','pettinarsi','vestirsi','conoscersi','incontrarsi','spostarsi','trovarsi','riposarsi','ferirsi','vomitare','rimettere','perdere','ridere','guardare','trasferirsi','sposarsi','pagare','organizzare','difendere','lavare','vestire','alzare','sedersi','pettinare','iscriversi','convincersi','truccarsi','informarsi','sbagliarsi','riunirsi','organizzarsi','curare','curarsi','guardarsi','fermare','fermarsi','colpire','colpirsi','tagliare','tagliarsi','perdersi','dimenticare','dimenticarsi','preparare','prepararsi','mettersi','ammalarsi','licenziarsi','aspettare','entrare','piangere','farsi','diplomarsi','arrabbiarsi','accorgersi','licenziare']);
   function renderVerb(v) {
+    if (v.id === 'piovere') {
+      byId('verb-details').innerHTML = `<div class="card"><h2>Piovere</h2><p class="verb-meaning"><strong>Significato:</strong> Cadere la pioggia; verbo meteorologico normalmente impersonale.</p><section class="mode-group"><header class="mode-head"><h3>Indicativo</h3></header><div class="mode-grid"><section class="tense-box"><header class="tense-head"><div><strong>Presente</strong></div><span class="level-tag level-A1">A1</span></header><table class="tense-table"><tbody><tr><td>forma impersonale</td><td>piove</td></tr></tbody></table></section><section class="tense-box"><header class="tense-head"><div><strong>Passato prossimo</strong></div><span class="level-tag level-A2">A2</span></header><table class="tense-table"><tbody><tr><td>forma impersonale</td><td>è piovuto / ha piovuto</td></tr></tbody></table></section><section class="tense-box"><header class="tense-head"><div><strong>Imperfetto</strong></div><span class="level-tag level-A2">A2</span></header><table class="tense-table"><tbody><tr><td>forma impersonale</td><td>pioveva</td></tr></tbody></table></section></div></section><section class="mode-group"><header class="mode-head"><h3>Forme non personali</h3></header><div class="mode-grid"><section class="tense-box"><header class="tense-head"><div><strong>Infinito e participio passato</strong></div></header><table class="tense-table"><tbody><tr><td>Infinito</td><td>piovere</td></tr><tr><td>Participio</td><td>piovuto</td></tr></tbody></table></section></div></section><p class="small muted">Le forme con tutte e sei le persone e l’imperativo non sono presentate come regolari, perché nell’uso meteorologico il verbo è prevalentemente impersonale.</p></div>`;
+      return;
+    }
+
     if (v.id === 'andarsene') {
       byId('verb-details').innerHTML = `<div class="card"><h2>Andarsene</h2><p class="verb-meaning"><strong>Significato:</strong> Andare via; allontanarsi da un luogo. È un verbo pronominale, non un riflessivo in senso stretto.</p><div class="scrollbox"><table class="table"><thead><tr><th>Persona</th><th>Presente</th><th>Passato prossimo</th></tr></thead><tbody>${['me ne vado','te ne vai','se ne va','ce ne andiamo','ve ne andate','se ne vanno'].map((s,i)=>`<tr><td>${PERSONE[i]}</td><td>${s}</td><td>${['me ne sono andato/a','te ne sei andato/a','se ne è andato/a','ce ne siamo andati/e','ve ne siete andati/e','se ne sono andati/e'][i]}</td></tr>`).join('')}</tbody></table></div><p class="small muted">Le forme qui riportate sono limitate ai tempi necessari al ripasso della Lezione 07.</p></div>`;
       return;

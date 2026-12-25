@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="794" height="1123" viewBox="0 0 794 1123" role="img" aria-label="A + articolo">
+<rect width="794" height="1123" fill="#f6f9fa"/>
+<rect width="794" height="168" fill="#164c61"/>
+<text x="49" y="60" font-family="Arial,sans-serif" font-size="19" fill="#a9e3df" letter-spacing="3">ITALIANO A2 · LEZIONE 21</text>
+<text x="49" y="121" font-family="Arial,sans-serif" font-size="36" font-weight="bold" fill="#fff">A + articolo</text>
+<text x="49" y="207" font-family="Arial,sans-serif" font-size="20" fill="#355769">Sette forme delle preposizioni articolate</text>
+<rect x="46" y="239" width="702" height="116" rx="15" fill="#fff" stroke="#d3e2e8" stroke-width="2"/>
+<rect x="46" y="239" width="9" height="116" rx="4" fill="#25939d"/>
+<text x="71" y="279" font-family="Arial,sans-serif" font-size="24" font-weight="bold" fill="#185567">Singolare femminile</text>
+<text x="72" y="321" font-family="Arial,sans-serif" font-size="20" fill="#263845">A + LA = ALLA   →   alla fermata</text>
+<rect x="46" y="373" width="702" height="156" rx="15" fill="#fff" stroke="#d3e2e8" stroke-width="2"/>
+<rect x="46" y="373" width="9" height="156" rx="4" fill="#25939d"/>
+<text x="71" y="413" font-family="Arial,sans-serif" font-size="24" font-weight="bold" fill="#185567">Singolare maschile</text>
+<text x="72" y="455" font-family="Arial,sans-serif" font-size="20" fill="#263845">A + IL = AL      →   al cinema</text>
+<text x="72" y="495" font-family="Arial,sans-serif" font-size="20" fill="#263845">A + LO = ALLO  →   allo stadio</text>
+<rect x="46" y="547" width="702" height="116" rx="15" fill="#fff" stroke="#d3e2e8" stroke-width="2"/>
+<rect x="46" y="547" width="9" height="116" rx="4" fill="#25939d"/>
+<text x="71" y="587" font-family="Arial,sans-serif" font-size="24" font-weight="bold" fill="#185567">Davanti a vocale</text>
+<text x="72" y="629" font-family="Arial,sans-serif" font-size="20" fill="#263845">A + L’ = ALL’  →   all’ufficio postale</text>
+<rect x="46" y="681" width="702" height="196" rx="15" fill="#fff" stroke="#d3e2e8" stroke-width="2"/>
+<rect x="46" y="681" width="9" height="196" rx="4" fill="#25939d"/>
+<text x="71" y="721" font-family="Arial,sans-serif" font-size="24" font-weight="bold" fill="#185567">Plurale</text>
+<text x="72" y="763" font-family="Arial,sans-serif" font-size="20" fill="#263845">A + LE = ALLE  →   alle scuole</text>
+<text x="72" y="803" font-family="Arial,sans-serif" font-size="20" fill="#263845">A + I = AI         →   ai ristoranti</text>
+<text x="72" y="843" font-family="Arial,sans-serif" font-size="20" fill="#263845">A + GLI = AGLI  →   agli alberghi</text>
+<line x1="46" y1="1050" x2="749" y2="1050" stroke="#c6dce2"/>
+<text x="48" y="1083" font-family="Arial,sans-serif" font-size="16" fill="#4f7381">Il nome determina l’articolo: non basta aggiungere A.</text>
+</svg>

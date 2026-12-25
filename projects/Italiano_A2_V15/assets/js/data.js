@@ -6127,3 +6127,544 @@ window.TOPICS.find(t => t.id === "preposizioni-semplici").sezioni.find(s => s.ti
 window.TOPICS.find(t => t.id === "verbo-esserci").sezioni.find(s => s.titolo === "Descrivere la propria città").html += "<p><strong>Esempi originali della Lezione 02:</strong> «A Mendoza <strong>ci sono</strong> molti alberi» (plurale) e «A Teheran <strong>c’è</strong> una torre che si chiama Milad» (singolare). Le due costruzioni servono a dire che cosa è presente nel luogo descritto.</p>";
 window.TOPICS.find(t => t.id === "preposizioni-semplici").sezioni.find(s => s.titolo === "Luogo e provenienza").html += "<p><strong>Lezione 03 — verbi e preposizioni di luogo.</strong> Nella tabella del libro: «Vado <strong>in</strong> Francia», «Vado <strong>a</strong> Parigi», «Vado <strong>in</strong> Europa»; invece «Parto <strong>per</strong> la Francia», «Parto <strong>per</strong> Parigi», «Parto <strong>per</strong> l’Europa». La preposizione si sceglie in base alla costruzione e al nome che segue; <em>per la</em> e <em>per l’</em> sono preposizione semplice seguita da articolo, non una parola articolata.</p>";
 window.TOPICS.find(t => t.id === "preposizioni-articolate").sezioni.find(s => s.titolo === "Esempi della lezione").html += "<p><strong>Lezione 03 — provenienza con da.</strong> Il libro propone «Vengo <strong>dalla</strong> Francia» e «Vengo <strong>dall’</strong>Europa», ma «Vengo <strong>da</strong> Parigi» (città senza articolo). La lavagna aggiunge «Vengo <strong>dal</strong> Bangladesh» e «Vengo <strong>dall’</strong>Iran». <em>Dalla, dall’, dal</em> uniscono <em>da</em> a un articolo; <em>da Parigi</em> resta una preposizione semplice.</p>";
+
+
+// Lezione 19 — dicembre 2026: il quiz originale è la sola fonte dei verbi elencati.
+window.LESSONS.push({
+  "id": "19",
+  "titolo": "Lezione 19",
+  "data": "15 dicembre 2026",
+  "descrizione": "Alla scoperta di Milano: quiz dopo una visita guidata, comprensione e lessico dei luoghi.",
+  "abilitata": true,
+  "infografiche": [
+    {
+      "src": "assets/infografiche/lezione-19/infografica-01.svg",
+      "miniatura": "assets/infografiche/lezione-19/infografica-01.svg"
+    },
+    {
+      "src": "assets/infografiche/lezione-19/infografica-02.svg",
+      "miniatura": "assets/infografiche/lezione-19/infografica-02.svg"
+    },
+    {
+      "src": "assets/infografiche/lezione-19/infografica-03.svg",
+      "miniatura": "assets/infografiche/lezione-19/infografica-03.svg"
+    }
+  ],
+  "documenti": [
+    {
+      "src": "assets/documenti/lezione-19/01-duomo-e-piazza.jpg",
+      "miniatura": "assets/miniature/lezione-19/01-duomo-e-piazza.jpg",
+      "formato": "verticale"
+    },
+    {
+      "src": "assets/documenti/lezione-19/02-duomo-e-galleria.jpg",
+      "miniatura": "assets/miniature/lezione-19/02-duomo-e-galleria.jpg",
+      "formato": "verticale"
+    },
+    {
+      "src": "assets/documenti/lezione-19/03-galleria-e-palazzo-marino.jpg",
+      "miniatura": "assets/miniature/lezione-19/03-galleria-e-palazzo-marino.jpg",
+      "formato": "verticale"
+    },
+    {
+      "src": "assets/documenti/lezione-19/04-scala-e-castello.jpg",
+      "miniatura": "assets/miniature/lezione-19/04-scala-e-castello.jpg",
+      "formato": "verticale"
+    },
+    {
+      "src": "assets/documenti/lezione-19/05-castello-e-prova-finale.jpg",
+      "miniatura": "assets/miniature/lezione-19/05-castello-e-prova-finale.jpg",
+      "formato": "verticale"
+    }
+  ],
+  "grammatica": [
+    {
+      "id": "frasi-interrogative",
+      "esempio": "«<strong>Come</strong> si chiama la Galleria?» · «<strong>Che cosa</strong> troviamo...?»",
+      "nota": "Comprendere le domande poste nel quiz."
+    },
+    {
+      "id": "avverbi-interrogativi",
+      "esempio": "«<strong>Come</strong> è rappresentato il re?» · «<strong>Perché</strong> un castello aveva mura e torri?»",
+      "nota": "Interpretare come e perché nelle richieste d’informazioni."
+    },
+    {
+      "id": "pronomi-interrogativi",
+      "esempio": "«<strong>Chi</strong> lavora a Palazzo Marino?» · «<strong>Che cosa</strong> troviamo nella Galleria?»",
+      "nota": "Identificare persone e oggetti richiesti dalle domande."
+    },
+    {
+      "id": "presente-indicativo",
+      "esempio": "«Il Duomo <strong>è</strong> una grande chiesa» · «Come <strong>si chiama</strong> la torre?»",
+      "nota": "Riconoscere il presente nelle domande sui luoghi."
+    },
+    {
+      "id": "passato-prossimo",
+      "esempio": "«<strong>Abbiamo osservato</strong>» · «<strong>È iniziata</strong> la costruzione».",
+      "nota": "Riconoscere azioni già compiute nelle domande."
+    },
+    {
+      "id": "imperfetto",
+      "esempio": "«A che cosa <strong>serviva</strong> il Castello?» · «Le porte <strong>servivano</strong>».",
+      "nota": "Riconoscere descrizioni e funzioni nel passato."
+    },
+    {
+      "id": "preposizioni-articolate",
+      "esempio": "«<strong>Nella</strong> Galleria» · «<strong>Al</strong> centro <strong>della</strong> piazza».",
+      "nota": "Riconoscere le combinazioni di preposizione e articolo."
+    },
+    {
+      "id": "proposizioni-finali",
+      "esempio": "«<strong>Per</strong> difendere il castello» · «<strong>Per</strong> entrare e uscire».",
+      "nota": "Comprendere lo scopo indicato da per + infinito."
+    },
+    {
+      "id": "verbo-esserci",
+      "esempio": "«Nella Galleria <strong>ci sono</strong> grandi volte».",
+      "nota": "Esprimere la presenza di elementi in un luogo."
+    },
+    {
+      "id": "participio-passato",
+      "esempio": "«Il Duomo <strong>è costruito</strong>» · «Il re è <strong>rappresentato</strong>».",
+      "nota": "Riconoscere il participio in descrizioni passive: non confonderle con un passato prossimo."
+    }
+  ],
+  "verbi_studiati": [],
+  "verbi": [
+    "leggere",
+    "mettere",
+    "essere",
+    "iniziare",
+    "costruire",
+    "vedere",
+    "chiamarsi",
+    "rappresentare",
+    "trovare",
+    "osservare",
+    "avere",
+    "collegare",
+    "potere",
+    "fare",
+    "passeggiare",
+    "prendere",
+    "giocare",
+    "lavorare",
+    "ascoltare",
+    "servire",
+    "entrare",
+    "uscire",
+    "decorare",
+    "attraversare",
+    "portare",
+    "difendere",
+    "coltivare",
+    "scrivere",
+    "esserci",
+    "completare"
+  ]
+});
+window.VERBS.push({"id": "rappresentare", "p": ["rappresento", "rappresenti", "rappresenta", "rappresentiamo", "rappresentate", "rappresentano"], "aux": "a", "part": "rappresentato"});
+window.VERB_MEANINGS["rappresentare"] = "Raffigurare o mostrare una persona, un oggetto o un’idea.";
+window.VERBS.push({"id": "osservare", "p": ["osservo", "osservi", "osserva", "osserviamo", "osservate", "osservano"], "aux": "a", "part": "osservato"});
+window.VERB_MEANINGS["osservare"] = "Guardare con attenzione.";
+window.VERBS.push({"id": "collegare", "p": ["collego", "colleghi", "collega", "colleghiamo", "collegate", "collegano"], "aux": "a", "part": "collegato"});
+window.VERB_MEANINGS["collegare"] = "Unire, mettere in relazione.";
+window.VERBS.push({"id": "passeggiare", "p": ["passeggio", "passeggi", "passeggia", "passeggiamo", "passeggiate", "passeggiano"], "aux": "a", "part": "passeggiato"});
+window.VERB_MEANINGS["passeggiare"] = "Camminare con calma, fare una passeggiata.";
+window.VERBS.push({"id": "decorare", "p": ["decoro", "decori", "decora", "decoriamo", "decorate", "decorano"], "aux": "a", "part": "decorato"});
+window.VERB_MEANINGS["decorare"] = "Abbellire con ornamenti.";
+window.VERBS.push({"id": "coltivare", "p": ["coltivo", "coltivi", "coltiva", "coltiviamo", "coltivate", "coltivano"], "aux": "a", "part": "coltivato"});
+window.VERB_MEANINGS["coltivare"] = "Far crescere piante o fiori curandoli.";
+window.TOPICS.find(t => t.id === "frasi-interrogative").sezioni.push({"titolo": "Le domande della visita guidata — Lezione 19", "html": "<p>Nel quiz «Alla scoperta di Milano» le domande chiedono informazioni differenti: <strong>«Come si chiama la Galleria?»</strong> richiede un nome; <strong>«Chi lavora a Palazzo Marino?»</strong> richiede una persona o una funzione; <strong>«A che cosa servivano le porte della città?»</strong> chiede la funzione. Per rispondere è utile identificare prima la parola interrogativa, poi cercare l’informazione pertinente tra le opzioni.</p>"});
+window.TOPICS.find(t => t.id === "imperfetto").sezioni.push({"titolo": "Funzioni nel passato — Lezione 19", "html": "<p>Le domande del quiz usano l’imperfetto per descrivere funzioni o situazioni nel passato: <em>serviva</em>, <em>servivano</em>, <em>era</em>, <em>portava</em>, <em>aveva</em>. <strong>«A che cosa servivano le porte della città?»</strong> non indica una sola azione terminata, ma chiede quale funzione avevano normalmente.</p>"});
+window.TOPICS.find(t => t.id === "proposizioni-finali").sezioni.push({"titolo": "Per + infinito nelle risposte del quiz — Lezione 19", "html": "<p><strong>«Per difendere il castello»</strong> e <strong>«per entrare e uscire da Milano»</strong> esprimono lo scopo (a che cosa serviva qualcosa). La costruzione è <em>per + infinito</em>: <em>per difendere</em>, <em>per entrare</em>, <em>per uscire</em>.</p>"});
+window.TOPICS.find(t => t.id === "participio-passato").sezioni.push({"titolo": "È costruito / è rappresentato — Lezione 19", "html": "<p>Nel quiz si legge <em>«Di quale materiale è costruito il Duomo?»</em> e <em>«Come è rappresentato il re?»</em>. Qui <strong>è costruito</strong> ed <strong>è rappresentato</strong> descrivono il soggetto mediante una forma passiva al presente: non vanno automaticamente interpretati come passato prossimo. Invece <em>«abbiamo osservato»</em> è un passato prossimo con <em>avere</em>.</p>"});
+window.TOPICS.find(t => t.id === "preposizioni-articolate").sezioni.push({"titolo": "Preposizioni nei luoghi di Milano — Lezione 19", "html": "<p>Nel testo della visita compaiono <em>al centro della piazza</em> (<strong>a + il = al</strong>; <strong>di + la = della</strong>), <em>nella Galleria</em> (<strong>in + la = nella</strong>) e <em>alla Scala</em> (<strong>a + la = alla</strong>). La scelta dipende dal nome e dalla costruzione usata.</p>"});
+window.TOPICS.find(t => t.id === "passato-prossimo").sezioni.push({"titolo": "Azioni concluse nel quiz — Lezione 19", "html": "<p>Le frasi <em>«Quale simbolo abbiamo osservato nella Galleria?»</em> e <em>«In quale anno è iniziata la costruzione?»</em> contengono il passato prossimo. <strong>Abbiamo osservato</strong> usa <em>avere</em>, mentre <strong>è iniziata</strong> usa <em>essere</em> e il participio concorda con <em>la costruzione</em> (femminile singolare).</p>"});
+
+
+// Lezione 20 — 17 dicembre 2026: elenco verbale verificato solo sulle fotografie originali.
+window.LESSONS.push({
+  "id": "20",
+  "titolo": "Lezione 20",
+  "data": "17 dicembre 2026",
+  "descrizione": "Imperativo affermativo e negativo; forme irregolari; aggettivi, quantità e concordanza.",
+  "abilitata": true,
+  "infografiche": [
+    {
+      "src": "assets/infografiche/lezione-20/infografica-01.svg",
+      "miniatura": "assets/infografiche/lezione-20/infografica-01.svg"
+    },
+    {
+      "src": "assets/infografiche/lezione-20/infografica-02.svg",
+      "miniatura": "assets/infografiche/lezione-20/infografica-02.svg"
+    },
+    {
+      "src": "assets/infografiche/lezione-20/infografica-03.svg",
+      "miniatura": "assets/infografiche/lezione-20/infografica-03.svg"
+    }
+  ],
+  "documenti": [
+    {
+      "src": "assets/documenti/lezione-20/pagina-35-imperativo.jpg",
+      "miniatura": "assets/miniature/lezione-20/pagina-35-imperativo.jpg",
+      "formato": "verticale"
+    },
+    {
+      "src": "assets/documenti/lezione-20/pagina-36-esercizi-imperativo.jpg",
+      "miniatura": "assets/miniature/lezione-20/pagina-36-esercizi-imperativo.jpg",
+      "formato": "verticale"
+    },
+    {
+      "src": "assets/documenti/lezione-20/lavagna-aggettivi-concordanza.jpg",
+      "miniatura": "assets/miniature/lezione-20/lavagna-aggettivi-concordanza.jpg",
+      "formato": "orizzontale"
+    }
+  ],
+  "grammatica": [
+    {
+      "id": "imperativo",
+      "esempio": "«<strong>Aspetta</strong> qui!» · «<strong>Non mangiare!</strong>»",
+      "nota": "Forme affermative e negative con tu, noi e voi."
+    },
+    {
+      "id": "coniugazioni-verbali",
+      "esempio": "«aspett<strong>are</strong>» · «chiud<strong>ere</strong>» · «dorm<strong>ire</strong>»",
+      "nota": "Le tre coniugazioni usate nella pagina 35."
+    },
+    {
+      "id": "presente-indicativo",
+      "esempio": "«Tu <strong>aspetti</strong> qui?» · «<strong>Aspetta</strong> qui!»",
+      "nota": "Confronto tra presente e imperativo per tu."
+    },
+    {
+      "id": "verbi-irregolari",
+      "esempio": "«<strong>Sii</strong> gentile!» · «<strong>Abbi</strong> pazienza!» · «<strong>Va’</strong> via!»",
+      "nota": "Forme particolari dell’imperativo di tu."
+    },
+    {
+      "id": "infinito",
+      "esempio": "«<strong>Non respirare!</strong>» · «<strong>Non chiudere!</strong>»",
+      "nota": "La forma negativa con tu richiede non + infinito."
+    },
+    {
+      "id": "aggettivi-qualificativi",
+      "esempio": "«Il mio cane è <strong>bianco</strong>».",
+      "nota": "La lavagna identifica la qualità del nome."
+    },
+    {
+      "id": "aggettivi-possessivi",
+      "esempio": "«Il <strong>mio</strong> cane è bianco».",
+      "nota": "Il possessivo concorda con il nome cane."
+    },
+    {
+      "id": "concordanza",
+      "esempio": "«<strong>Tanti fiori</strong>» · «Il mio cane è <strong>bianco</strong>».",
+      "nota": "Concordanza maschile singolare e plurale."
+    },
+    {
+      "id": "verbo-esserci",
+      "esempio": "«C’è due appartamenti» → «<strong>Ci sono</strong> due appartamenti».",
+      "nota": "Correzione indicata dalla freccia nella lavagna."
+    }
+  ],
+  "verbi_studiati": [
+    "aspettare",
+    "chiudere",
+    "dormire",
+    "essere",
+    "avere",
+    "andare",
+    "fare",
+    "dare",
+    "dire",
+    "stare"
+  ],
+  "verbi": [
+    "essere",
+    "avere",
+    "usare",
+    "esprimere",
+    "aspettare",
+    "chiudere",
+    "fare",
+    "dormire",
+    "finire",
+    "misurare",
+    "andare",
+    "respirare",
+    "mettere",
+    "dare",
+    "dire",
+    "stare",
+    "sentirsi",
+    "scrivere",
+    "prendere",
+    "toccare",
+    "sentire",
+    "cambiare",
+    "aprire",
+    "tirare",
+    "mangiare",
+    "bere",
+    "riposare",
+    "leggere",
+    "ascoltare",
+    "cercare",
+    "sottolineare",
+    "chiedere",
+    "trovare",
+    "guardare",
+    "dovere",
+    "spiegare",
+    "trasformare",
+    "correre",
+    "uscire",
+    "rispondere",
+    "pulire",
+    "fumare",
+    "venire",
+    "parlare",
+    "indicare",
+    "esserci"
+  ]
+});
+window.VERBS.push({"id": "esprimere", "p": ["esprimo", "esprimi", "esprime", "esprimiamo", "esprimete", "esprimono"], "aux": "a", "part": "espresso"});
+window.VERB_MEANINGS["esprimere"] = "Comunicare un pensiero, un sentimento o un ordine con parole.";
+window.VERBS.push({"id": "misurare", "p": ["misuro", "misuri", "misura", "misuriamo", "misurate", "misurano"], "aux": "a", "part": "misurato"});
+window.VERB_MEANINGS["misurare"] = "Determinare la misura di qualcosa, per esempio la pressione.";
+window.VERBS.push({"id": "tirare", "p": ["tiro", "tiri", "tira", "tiriamo", "tirate", "tirano"], "aux": "a", "part": "tirato"});
+window.VERB_MEANINGS["tirare"] = "Trascinare o spostare; nell’esercizio: tirare fuori la lingua.";
+window.VERBS.push({"id": "toccare", "p": ["tocco", "tocchi", "tocca", "tocchiamo", "toccate", "toccano"], "aux": "a", "part": "toccato"});
+window.VERB_MEANINGS["toccare"] = "Entrare in contatto con qualcosa, anche con una parte del corpo.";
+window.TOPICS.find(t => t.id === "imperativo").sezioni.push({"titolo": "Forme affermative, negative e irregolari — Lezione 20", "html": "<p><strong>Imperativo di TU:</strong> con i verbi regolari in <em>-are</em> si usa la forma in <strong>-a</strong> (<em>aspetta!</em>); con le forme regolari in <em>-ere</em> e <em>-ire</em> si usa generalmente <strong>-i</strong> (<em>chiudi!</em>, <em>dormi!</em>). Le persone <strong>noi</strong> e <strong>voi</strong> utilizzano le stesse forme del presente indicativo: <em>aspettiamo!</em>, <em>aspettate!</em>.</p><p><strong>Imperativo negativo:</strong> per <strong>tu</strong> si usa <strong>non + infinito</strong> (<em>non mangiare!</em>, <em>non respirare!</em>); per <strong>noi</strong> e <strong>voi</strong> si usa <strong>non + forma dell’imperativo</strong> (<em>non andiamo!</em>, <em>non rispondete!</em>).</p><p><strong>Forme irregolari di TU mostrate a pagina 35:</strong> <em>sii!</em> (essere), <em>abbi!</em> (avere), <em>va’!</em> (andare), <em>fa’!</em> (fare), <em>da’!</em> (dare), <em>di’!</em> (dire), <em>sta’!</em> (stare). Gli esercizi 15–18 della pagina 36 richiedono di completare imperativi e trasformare frasi dalla forma affermativa alla negativa e viceversa. Le righe non compilate sul foglio originale restano vuote nella lezione.</p>"} );
+window.TOPICS.find(t => t.id === "concordanza").sezioni.push({"titolo": "Quantità e qualità — Lavagna della Lezione 20", "html": "<p>La lavagna presenta «<strong>tanti fiori</strong>»: <em>tanti</em> indica quantità e concorda con <em>fiori</em> al maschile plurale. In «<strong>Il mio cane è bianco</strong>», <em>il</em>, <em>mio</em>, <em>cane</em> e <em>bianco</em> sono al maschile singolare. La forma dell’aggettivo dipende dal nome a cui si riferisce.</p>"} );
+window.TOPICS.find(t => t.id === "verbo-esserci").sezioni.push({"titolo": "La correzione sulla lavagna — Lezione 20", "html": "<p>La lavagna riporta la frase «<em>c’è due appartamenti</em>» e una freccia che indica «<strong>ci sono</strong>». È una correzione della concordanza: si dice <em>c’è un appartamento</em> al singolare e <strong>ci sono due appartamenti</strong> al plurale. La frase scritta originariamente è conservata come fonte, senza presentarla come forma corretta.</p>"} );
+window.TOPICS.find(t => t.id === "aggettivi-qualificativi").sezioni.push({"titolo": "Aggettivo come caratteristica — Lezione 20", "html": "<p>La lavagna definisce gli <strong>aggettivi</strong> come parole che indicano una caratteristica del nome. In <em>«Il mio cane è bianco»</em>, <strong>bianco</strong> descrive una qualità del cane e concorda con il nome maschile singolare.</p>"} );
+
+// Lezione 21 — fonti: cinque fotografie del 22 dicembre 2026.
+window.LESSONS.push({
+  "id": "21",
+  "titolo": "Lezione 21",
+  "data": "22 dicembre 2026",
+  "descrizione": "Scrittura di un racconto, preposizione A e infanzia: passato prossimo e imperfetto.",
+  "abilitata": true,
+  "infografiche": [
+    {
+      "src": "assets/infografiche/lezione-21/infografica-01.svg",
+      "miniatura": "assets/infografiche/lezione-21/infografica-01.svg"
+    },
+    {
+      "src": "assets/infografiche/lezione-21/infografica-02.svg",
+      "miniatura": "assets/infografiche/lezione-21/infografica-02.svg"
+    },
+    {
+      "src": "assets/infografiche/lezione-21/infografica-03.svg",
+      "miniatura": "assets/infografiche/lezione-21/infografica-03.svg"
+    }
+  ],
+  "documenti": [
+    {
+      "src": "assets/documenti/lezione-21/01-scheda-7-preparo-il-mio-racconto.jpg",
+      "miniatura": "assets/miniature/lezione-21/01-scheda-7-preparo-il-mio-racconto.jpg",
+      "formato": "verticale"
+    },
+    {
+      "src": "assets/documenti/lezione-21/02-scheda-8-controllo-il-mio-testo.jpg",
+      "miniatura": "assets/miniature/lezione-21/02-scheda-8-controllo-il-mio-testo.jpg",
+      "formato": "verticale"
+    },
+    {
+      "src": "assets/documenti/lezione-21/03-libro-pagina-37-preposizione-a.jpg",
+      "miniatura": "assets/miniature/lezione-21/03-libro-pagina-37-preposizione-a.jpg",
+      "formato": "verticale"
+    },
+    {
+      "src": "assets/documenti/lezione-21/04-libro-pagina-42-sono-nato-io.jpg",
+      "miniatura": "assets/miniature/lezione-21/04-libro-pagina-42-sono-nato-io.jpg",
+      "formato": "verticale"
+    },
+    {
+      "src": "assets/documenti/lezione-21/05-libro-pagina-43-infanzia.jpg",
+      "miniatura": "assets/miniature/lezione-21/05-libro-pagina-43-infanzia.jpg",
+      "formato": "verticale"
+    }
+  ],
+  "grammatica": [
+    {
+      "id": "preposizioni-semplici",
+      "esempio": "«Vieni <strong>a</strong> Roma.» · «Continua <strong>a</strong> leggere.» · «<strong>A</strong> mezzogiorno.»",
+      "nota": "Usi della preposizione a: luogo, destinatario, tempo, finalità, modo."
+    },
+    {
+      "id": "preposizioni-articolate",
+      "esempio": "«<strong>Al</strong> cinema» · «<strong>Alla</strong> fermata» · «<strong>Agli</strong> alberghi».",
+      "nota": "Combinazioni a + articolo; esercizi 19–20 della pagina 37."
+    },
+    {
+      "id": "articoli-determinativi",
+      "esempio": "«<strong>Il</strong> cinema» → «<strong>al</strong> cinema»; «<strong>gli</strong> alberghi» → «<strong>agli</strong> alberghi».",
+      "nota": "Scelta dell’articolo corretto in base al nome."
+    },
+    {
+      "id": "passato-prossimo",
+      "esempio": "«<strong>Sono nato</strong>» · «<strong>Ho conosciuto</strong> nuovi amici».",
+      "nota": "Eventi conclusi e racconto di una giornata."
+    },
+    {
+      "id": "imperfetto",
+      "esempio": "«<strong>Era</strong> una fredda mattina» · «<strong>Andavo</strong> all’asilo».",
+      "nota": "Descrizioni, stati e abitudini nel passato."
+    },
+    {
+      "id": "ausiliari-essere-avere",
+      "esempio": "«<strong>Siamo andati</strong>» · «<strong>Abbiamo preso</strong> la metro».",
+      "nota": "Scelta dell’ausiliare nel passato prossimo; verifica nella Scheda 8."
+    },
+    {
+      "id": "concordanza-participio",
+      "esempio": "«<strong>Siamo andati</strong> al parco» · «<strong>Mi sono sentito</strong> felice».",
+      "nota": "Accordo del participio con essere; scelta della forma in base al soggetto."
+    },
+    {
+      "id": "verbi-riflessivi",
+      "esempio": "«<strong>Mi sono messo</strong> al computer» · «<strong>divertirsi</strong>».",
+      "nota": "Verbi pronominali e costruzione al passato."
+    },
+    {
+      "id": "frasi-interrogative",
+      "esempio": "«In che stagione <strong>è nato</strong> David?» · «Quanto <strong>pesava</strong>?».",
+      "nota": "Domande di comprensione e di produzione orale."
+    },
+    {
+      "id": "ordine-della-frase",
+      "esempio": "«<strong>Domenica scorsa</strong> … <strong>Prima</strong> … <strong>Dopo</strong> … <strong>Poi</strong>…».",
+      "nota": "Ordine cronologico e controllo del testo scritto."
+    },
+    {
+      "id": "proposizioni-causali",
+      "esempio": "«Mi sono sentito felice <strong>perché</strong>…».",
+      "nota": "Motivazione in un racconto personale."
+    },
+    {
+      "id": "concordanza",
+      "esempio": "«Ero un bambino <strong>tranquillo</strong>» · «Le strade erano <strong>deserte</strong>».",
+      "nota": "Accordo tra nomi e aggettivi nella descrizione."
+    }
+  ],
+  "verbi_studiati": [],
+  "verbi": [
+    "accogliere",
+    "andare",
+    "arrivare",
+    "aspettare",
+    "assistere",
+    "avere",
+    "avvenire",
+    "bere",
+    "camminare",
+    "chiamare",
+    "chiedere",
+    "cominciare",
+    "completare",
+    "coniugare",
+    "conoscere",
+    "consegnare",
+    "continuare",
+    "controllare",
+    "coprire",
+    "correre",
+    "corrispondere",
+    "divertirsi",
+    "dovere",
+    "essere",
+    "fare",
+    "giocare",
+    "gridare",
+    "guardare",
+    "guidare",
+    "iniziare",
+    "iscriversi",
+    "lavorare",
+    "leggere",
+    "mandare",
+    "mangiare",
+    "mettere",
+    "mettersi",
+    "migliorare",
+    "nascere",
+    "pagare",
+    "pensare",
+    "pesare",
+    "piacere",
+    "piangere",
+    "piovere",
+    "portare",
+    "potere",
+    "prendere",
+    "preparare",
+    "raccontare",
+    "ricevere",
+    "ricordare",
+    "rileggere",
+    "rimanere",
+    "rispondere",
+    "ritornare",
+    "scrivere",
+    "sentirsi",
+    "separare",
+    "smettere",
+    "sorridere",
+    "sottolineare",
+    "stare",
+    "studiare",
+    "suonare",
+    "tardare",
+    "telefonare",
+    "tornare",
+    "trovare",
+    "usare",
+    "variare",
+    "vedersi",
+    "venire",
+    "volere"
+  ]
+});
+window.VERBS.push({"id": "ritornare", "p": ["ritorno", "ritorni", "ritorna", "ritorniamo", "ritornate", "ritornano"], "aux": "e", "part": "ritornato"});
+window.VERB_MEANINGS["ritornare"] = "Tornare nuovamente in un luogo o a una situazione.";
+window.VERBS.push({"id": "controllare", "p": ["controllo", "controlli", "controlla", "controlliamo", "controllate", "controllano"], "aux": "a", "part": "controllato"});
+window.VERB_MEANINGS["controllare"] = "Verificare che qualcosa sia corretto; rileggere e controllare un testo.";
+window.VERBS.push({"id": "consegnare", "p": ["consegno", "consegni", "consegna", "consegniamo", "consegnate", "consegnano"], "aux": "a", "part": "consegnato"});
+window.VERB_MEANINGS["consegnare"] = "Dare un lavoro o un documento alla persona che deve riceverlo.";
+window.VERBS.push({"id": "rileggere", "p": ["rileggo", "rileggi", "rilegge", "rileggiamo", "rileggete", "rileggono"], "aux": "a", "part": "riletto"});
+window.VERB_MEANINGS["rileggere"] = "Leggere di nuovo un testo per capirlo o correggerlo.";
+window.VERBS.push({"id": "separare", "p": ["separo", "separi", "separa", "separiamo", "separate", "separano"], "aux": "a", "part": "separato"});
+window.VERB_MEANINGS["separare"] = "Dividere due o più elementi; nella scheda, separare le parole.";
+window.VERBS.push({"id": "migliorare", "p": ["miglioro", "migliori", "migliora", "miglioriamo", "migliorate", "migliorano"], "aux": "a", "part": "migliorato"});
+window.VERB_MEANINGS["migliorare"] = "Rendere qualcosa migliore; migliorare una frase scritta.";
+window.VERBS.push({"id": "tardare", "p": ["tardo", "tardi", "tarda", "tardiamo", "tardate", "tardano"], "aux": "a", "part": "tardato"});
+window.VERB_MEANINGS["tardare"] = "Arrivare o fare qualcosa in ritardo.";
+window.VERBS.push({"id": "cominciare", "p": ["comincio", "cominci", "comincia", "cominciamo", "cominciate", "cominciano"], "aux": "a", "part": "cominciato"});
+window.VERB_MEANINGS["cominciare"] = "Iniziare a fare qualcosa.";
+window.VERBS.push({"id": "piovere", "p": ["—", "—", "piove", "—", "—", "—"], "aux": "e", "part": "piovuto"});
+window.VERB_MEANINGS["piovere"] = "Cadere la pioggia; verbo meteorologico prevalentemente impersonale.";
+window.VERBS.push({"id": "mandare", "p": ["mando", "mandi", "manda", "mandiamo", "mandate", "mandano"], "aux": "a", "part": "mandato"});
+window.VERB_MEANINGS["mandare"] = "Inviare un messaggio, una persona o una cosa.";
+window.VERBS.push({"id": "suonare", "p": ["suono", "suoni", "suona", "suoniamo", "suonate", "suonano"], "aux": "a", "part": "suonato"});
+window.VERB_MEANINGS["suonare"] = "Produrre un suono; suonare il clacson o uno strumento.";
+window.VERBS.push({"id": "gridare", "p": ["grido", "gridi", "grida", "gridiamo", "gridate", "gridano"], "aux": "a", "part": "gridato"});
+window.VERB_MEANINGS["gridare"] = "Parlare o chiamare a voce molto alta.";
+window.VERBS.push({"id": "pesare", "p": ["peso", "pesi", "pesa", "pesiamo", "pesate", "pesano"], "aux": "a", "part": "pesato"});
+window.VERB_MEANINGS["pesare"] = "Avere un determinato peso o misurare il peso.";
+window.VERBS.push({"id": "coprire", "p": ["copro", "copri", "copre", "copriamo", "coprite", "coprono"], "aux": "a", "part": "coperto"});
+window.VERB_MEANINGS["coprire"] = "Mettere qualcosa sopra un oggetto; nel testo: le case erano coperte di neve.";
+window.VERBS.push({"id": "accogliere", "p": ["accolgo", "accogli", "accoglie", "accogliamo", "accogliete", "accolgono"], "aux": "a", "part": "accolto"});
+window.VERB_MEANINGS["accogliere"] = "Ricevere e ospitare persone; accogliere i bambini.";
+window.VERBS.push({"id": "variare", "p": ["vario", "vari", "varia", "variamo", "variate", "variano"], "aux": "a", "part": "variato"});
+window.VERB_MEANINGS["variare"] = "Cambiare qualcosa (transitivo: ho variato il prezzo) oppure cambiare stato (intransitivo: il prezzo è variato). La tabella usa avere per il senso transitivo.";
+window.TOPICS.find(t => t.id === "preposizioni-semplici").sezioni.push({"titolo": "La preposizione «a»: funzioni della pagina 37 — Lezione 21", "html": "<p><strong>A</strong> ha diversi usi: destinazione (<em>a scuola, a Roma</em>), persona destinataria (<em>telefonare al dottore</em>), orario (<em>alle 8, a mezzogiorno</em>), verbo dopo alcune espressioni (<em>cominciare a lavorare, continuare a leggere</em>), modo (<em>a voce alta</em>), frequenza e quantità (<em>due volte al mese, otto euro al chilo</em>). Questi sono esempi del libro, pagina 37; la scelta dipende dalla costruzione e dal nome che segue.</p>"});
+window.TOPICS.find(t => t.id === "preposizioni-articolate").sezioni.push({"titolo": "«A» più articolo: forme, esempi e verifica — Lezione 21", "html": "<p>La pagina 37 propone <strong>a + la = alla; a + il = al; a + lo = allo; a + l’ = all’; a + le = alle; a + i = ai; a + gli = agli</strong>. Esempi: <em>alla fermata, al cinema, allo stadio, all’ufficio postale, alle scuole, ai ristoranti, agli alberghi</em>. L’articolo si sceglie in base al sostantivo: <em>gli alberghi → agli alberghi</em>; <em>le erbe → alle erbe</em>; <em>i gamberetti → ai gamberetti</em>.</p><p><strong>Correzioni utili degli inserimenti manoscritti nell’esercizio 20:</strong> <em>al gamberetti</em> → <strong>ai gamberetti</strong>; <em>al erbe</em> → <strong>alle erbe</strong>; <em>alle una</em> → <strong>all’una</strong>; <em>al letto</em> → <strong>a letto</strong>. Non tutte le espressioni di luogo usano un articolo: si dice per esempio <em>a casa</em>, <em>a piedi</em>, <em>a letto</em>. La trascrizione della lezione conserva la risposta manoscritta anche quando non è corretta.</p>"});
+window.TOPICS.find(t => t.id === "ausiliari-essere-avere").sezioni.push({"titolo": "Correzione del racconto personale — Schede 7–8, Lezione 21", "html": "<p>Nella scheda manoscritta compare «<em>abbiamo andato al parco</em>». Nel passato prossimo di <strong>andare</strong> si usa <strong>essere</strong>: «<strong>siamo andati al parco</strong>» se il soggetto è <em>noi</em> maschile o misto; «<strong>siamo andate</strong>» per un gruppo tutto femminile. Compare anche «<em>ho ritornato a casa</em>»: per il ritorno senza oggetto diretto si usa comunemente <strong>sono tornato/a a casa</strong> oppure <strong>sono ritornato/a a casa</strong>. Al contrario si dice «<strong>abbiamo preso</strong> la metro» con <em>avere</em>.</p><p>La nota manoscritta «<em>Si usa essere per verbi di grande movimenti</em>» è conservata come fonte, ma non costituisce una regola grammaticale completa: l’ausiliare dipende dal verbo e dal suo uso; per esempio si dice <em>ho camminato</em>, anche se si descrive un movimento.</p>"});
+window.TOPICS.find(t => t.id === "imperfetto").sezioni.push({"titolo": "L’infanzia di David: sfondo e abitudini — Lezione 21", "html": "<p>Nel testo <em>Sono nato io!</em> (pagina 42), le forme <strong>era, erano, correva, guidava, suonava, gridava, pesavo, avevo, smettevo, piaceva, ero, giocavo, sorridevo, andavo, piangevo, volevo</strong> descrivono situazioni, caratteristiche e abitudini del passato. Nell’esercizio 2 si richiede di individuare soprattutto le forme in <strong>-va</strong> e <strong>-vo</strong>. Attenzione: la terminazione non basta senza il contesto, e non tutti i verbi all’imperfetto terminano esattamente in quei due modi.</p><p>Il confronto con <em>passato prossimo</em> aiuta a distinguere una situazione abituale (<em>andavo all’asilo tutti i giorni</em>) da un evento concluso (<em>ho conosciuto nuovi amici</em>).</p>"});
+window.TOPICS.find(t => t.id === "passato-prossimo").sezioni.push({"titolo": "Eventi conclusi nel testo «Sono nato io!» — Lezione 21", "html": "<p>Il racconto introduce avvenimenti puntuali con <strong>sono nato, mi hanno chiamato, è stata, ho conosciuto, ho iniziato</strong>. Nella Scheda 7 il passato prossimo è usato per scrivere una giornata conclusa: <em>abbiamo preso la metro</em>, <em>abbiamo fatto una passeggiata</em>. Quando si rilegge, occorre controllare ausiliare, persona e participio, mantenendo distinti i casi corretti dalle forme scritte a mano con errori.</p>"});
+window.TOPICS.find(t => t.id === "ordine-della-frase").sezioni.push({"titolo": "Laboratorio di scrittura: preparare e rileggere — Lezione 21", "html": "<p>La Scheda 7 guida la composizione di un racconto con riferimenti cronologici: <strong>il giorno…; ero con…; prima…; dopo…; poi…; perché…</strong>. La Scheda 8 richiede una rilettura sistematica: frasi complete, tempo verbale, ausiliare, persona, articoli, genere, numero, accordi degli aggettivi, separazione delle parole, maiuscole e punteggiatura. Le caselle dell’originale non sono marcate.</p>"});

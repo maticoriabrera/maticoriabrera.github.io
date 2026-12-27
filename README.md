@@ -41,6 +41,7 @@ More than a traditional résumé, it provides an accessible way to explore my ex
 | Section | What you will find | Link |
 | :--- | :--- | :--- |
 | **Professional Profile** | Experience, education, skills, contact information, and personal interests. | [Open CV →](https://maticoriabrera.github.io/) |
+| **Professional References** | Two letters of recommendation and three testimonials in the selected language. | [View References →](https://maticoriabrera.github.io/references.html) |
 | **Courses & Training** | A searchable-by-filter course catalog with certificates and training statistics. | [Explore Courses →](https://maticoriabrera.github.io/courses.html) |
 | **Projects & Portfolio** | Project descriptions, technologies, repository links, and portfolio statistics. | [View Projects →](https://maticoriabrera.github.io/portfolio.html) |
 
@@ -50,6 +51,7 @@ More than a traditional résumé, it provides an accessible way to explore my ex
 - **Responsive layout:** designed for desktop and smaller screens.
 - **Online CV:** a central overview of professional experience, education, and skills.
 - **Downloadable résumés:** PDF versions in English, Spanish, and Italian.
+- **Professional references:** text-only recommendation letters and testimonials, with a localized document viewer.
 - **Training catalog:** course and certificate records, filters, pagination, and training statistics.
 - **Project portfolio:** individual project cards with available repository, README, and live-demo links.
 - **Portfolio filters and statistics:** browse projects by institution, language, or technology, and explore visual summaries.
@@ -84,14 +86,17 @@ Language support is implemented through `assets/js/i18n.js` and `assets/data/i18
 ```text
 maticoriabrera.github.io/
 ├── index.html                 # Professional profile and online CV
+├── references.html            # Professional references
 ├── courses.html               # Training and certificates
 ├── portfolio.html             # Project portfolio
 ├── assets/
 │   ├── css/
 │   │   ├── styles-cv.css
+│   │   ├── styles-references.css
 │   │   ├── styles-portfolio.css
 │   │   └── styles-stats.css
 │   ├── data/
+│   │   ├── references.js
 │   │   ├── courses.json       # Course records
 │   │   ├── i18n.json          # Multilingual content
 │   │   └── portfolio.json     # Portfolio project records
@@ -136,6 +141,7 @@ No additional dependencies need to be installed for the site's own HTML, CSS, or
 | To update… | Edit… |
 | :--- | :--- |
 | Profile and résumé page | `index.html` |
+| Professional references | `assets/data/references.json` |
 | Course information | `assets/data/courses.json` |
 | Project information | `assets/data/portfolio.json` |
 | Translations | `assets/data/i18n.json` |

@@ -54,16 +54,13 @@
   font-weight: 600;
 }
 
-.reference-card__icon {
-  flex: 0 0 62px;
+.reference-card__photo {
+  flex: 0 0 72px;
+  display: block;
+  width: 72px;
   height: 72px;
-  display: grid;
-  place-items: center;
-  color: var(--accent);
-  font-size: 30px;
-  border: 1px solid rgba(var(--accent-rgb), .13);
-  border-radius: 12px;
-  background: linear-gradient(180deg, #fff, #eaf3ff);
+  border-radius: 50%;
+  object-fit: cover;
 }
 
 .reference-card:hover {
@@ -241,7 +238,7 @@ html.reference-dialog-open {
 
 @media (max-width: 520px) {
   .reference-card__inner { gap: 10px; padding: 12px; }
-  .reference-card__icon { flex-basis: 40px; height: 50px; font-size: 22px; }
+  .reference-card__photo { flex-basis: 50px; width: 50px; height: 50px; }
   .reference-card__excerpt { -webkit-line-clamp: 2; font-size: 14px; }
   .reference-dialog { width: calc(100% - 20px); max-height: 94vh; max-height: 94dvh; }
   .reference-dialog__header { padding: 10px 12px; }

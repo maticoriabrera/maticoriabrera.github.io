@@ -58,10 +58,12 @@
         element("span", "item-p reference-card__excerpt", content.body[0]),
         element("span", "reference-card__read", label("references_read"))
       );
-      const icon = element("span", "reference-card__icon");
-      icon.setAttribute("aria-hidden", "true");
-      icon.append(element("i", reference.type === "letter" ? "fa-regular fa-file-lines" : "fa-regular fa-comment-dots"));
-      inner.append(info, icon);
+      const photo = element("img", "reference-card__photo");
+      photo.src = reference.photo;
+      photo.alt = "";
+      photo.width = 120;
+      photo.height = 120;
+      inner.append(info, photo);
       card.append(inner);
       card.addEventListener("click", () => openReference(reference, card));
       section.append(card);

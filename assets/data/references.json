@@ -1,6 +1,7 @@
 [
   {
     "id": "juan-pablo-torrisi",
+    "photo": "assets/img/references/candido.png",
     "type": "letter",
     "name": "Juan Pablo Torrisi",
     "email": "juanpablotorrisi@gmail.com",
@@ -52,6 +53,7 @@
   },
   {
     "id": "ezequiel-quiroga",
+    "photo": "assets/img/references/ezequiel.png",
     "type": "letter",
     "name": "Ezequiel Quiroga",
     "email": "ezequielquiroga@hotmail.com",
@@ -106,6 +108,7 @@
   },
   {
     "id": "juan-pablo-maure",
+    "photo": "assets/img/references/juan-pablo.png",
     "type": "testimonial",
     "name": "Juan Pablo Maure",
     "email": "jpablomaure@gmail.com",
@@ -148,6 +151,7 @@
   },
   {
     "id": "veronica-bermudez",
+    "photo": "assets/img/references/veronica.png",
     "type": "testimonial",
     "name": "Verónica Bermúdez",
     "email": "od.cruzdental@gmail.com",
@@ -190,6 +194,7 @@
   },
   {
     "id": "miguel-ullo",
+    "photo": "assets/img/references/miguel.png",
     "type": "testimonial",
     "name": "Miguel Ullo",
     "email": "petitmuebles@hotmail.com",

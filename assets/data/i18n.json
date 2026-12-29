@@ -189,6 +189,7 @@
       "references_referee": "Reference",
       "references_mendoza": "Mendoza, Argentina",
       "references_translation": "Translated from the original Spanish text.",
+      "references_translation_it": "Translated from the original Italian text.",
       "references_page_title": "CV - Professional References"
     },
     "attributes": {
@@ -397,6 +398,7 @@
       "references_referee": "Referente",
       "references_mendoza": "Mendoza, Argentina",
       "references_translation": "",
+      "references_translation_it": "Traducido del texto original en italiano.",
       "references_page_title": "CV - Referencias Profesionales"
     },
     "attributes": {
@@ -605,6 +607,7 @@
       "references_referee": "Referente",
       "references_mendoza": "Mendoza, Argentina",
       "references_translation": "Tradotto dal testo originale in spagnolo.",
+      "references_translation_it": "",
       "references_page_title": "CV - Referenze Professionali"
     },
     "attributes": {

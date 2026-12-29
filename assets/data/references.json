@@ -1,58 +1,55 @@
 [
   {
-    "id": "juan-pablo-torrisi",
-    "photo": "assets/img/references/candido.png",
-    "type": "letter",
-    "name": "Juan Pablo Torrisi",
-    "email": "juanpablotorrisi@gmail.com",
-    "detailType": "period",
+    "id": "melina-dealbero",
+    "sortDate": "2026-12",
+    "photo": "assets/img/references/melina.webp",
+    "type": "testimonial",
+    "name": "Melina Dealbero",
+    "email": "performance7digital@gmail.com",
+    "detailType": "relationship",
+    "originalLanguage": "it",
     "locales": {
       "es": {
-        "role": "Abogado",
-        "context": "Asesoría Legal y Protección de Datos",
-        "detail": "Abril 2014 – Noviembre 2019",
-        "date": "Junio de 2024",
-        "salutation": "A quien corresponda:",
-        "closing": "Atentamente,",
+        "role": "Profesional independiente en el sector de los servicios digitales",
+        "context": "Profesional independiente en el sector de los servicios digitales",
+        "detail": "2 años y 2 meses",
+        "location": "Terme Vigliatore, ME, Sicilia",
+        "date": "Diciembre de 2026",
+        "salutation": "",
+        "closing": "",
         "body": [
-          "Dejo constancia de mi recomendación profesional respecto de Juan Matías Coria, con quien trabajé de manera directa entre abril de 2014 y noviembre de 2019 en la ciudad de Mendoza.",
-          "Por razones de reserva profesional y acuerdos de confidencialidad (NDA), no corresponde mencionar la denominación ni datos internos de la entidad involucrada. Sí puedo acreditar que colaboramos conjuntamente para un estudio jurídico de relevancia, donde mi función consistió en definir los lineamientos legales para la protección de la información sensible, permitiendo que él ejecutara las tareas de tecnología e infraestructura bajo estrictos estándares de seguridad.",
-          "Durante todo ese ciclo, Matías se destacó por su criterio prudente, el respeto a las jerarquías y protocolos internos, y un manejo riguroso de los entornos críticos. Ante contingencias técnicas o escenarios de presión, priorizó siempre la integridad de los datos y el cumplimiento de las pautas acordadas.",
-          "Lo recomiendo sin reservas para equipos u organizaciones que requieran discreción, orden operativo y confiabilidad técnica en el trato de información confidencial."
+          "Desde octubre de 2024 cuento con el asesoramiento de Matías en diversos aspectos relacionados con mis servicios digitales. Su apoyo me ha permitido identificar oportunidades de mejora, incorporar nuevas herramientas tecnológicas y adaptar mis recursos a la evolución de mi actividad profesional. Asimismo, me ha asesorado en la elección y adquisición de equipamiento informático, teniendo en cuenta mis necesidades y los recursos disponibles. Valoro especialmente su profesionalidad, disponibilidad y competencia técnica."
         ]
       },
       "en": {
-        "role": "Lawyer",
-        "context": "Legal Advisory and Data Protection",
-        "detail": "April 2014 – November 2019",
-        "date": "June 2024",
-        "salutation": "To whom it may concern:",
-        "closing": "Sincerely,",
+        "role": "Independent digital services professional",
+        "context": "Independent digital services professional",
+        "detail": "2 years and 2 months",
+        "location": "Terme Vigliatore, ME, Sicily",
+        "date": "December 2026",
+        "salutation": "",
+        "closing": "",
         "body": [
-          "I hereby formally recommend Juan Matías Coria, with whom I worked directly between April 2014 and November 2019 in the city of Mendoza.",
-          "For reasons of professional confidentiality and non-disclosure agreements (NDA), it would be inappropriate to disclose the name or internal details of the entity involved. I can, however, confirm that we collaborated at a prominent law firm, where my role was to establish the legal guidelines for the protection of sensitive information, enabling him to carry out technology and infrastructure tasks under strict security standards.",
-          "Throughout that period, Matías stood out for his sound, prudent judgment, respect for internal hierarchies and protocols, and rigorous handling of critical environments. In the face of technical contingencies or high-pressure situations, he always prioritized data integrity and compliance with the agreed guidelines.",
-          "I recommend him without reservation to teams or organizations that require discretion, operational discipline and technical reliability when handling confidential information."
+          "Since October 2024, I have relied on Matías’s advice on various aspects of my digital services. His support has enabled me to identify opportunities for improvement, adopt new technological tools and adapt my resources to the evolution of my professional activity. He has also advised me on the selection and purchase of IT equipment, taking into account my needs and available resources. I particularly appreciate his professionalism, availability and technical expertise."
         ]
       },
       "it": {
-        "role": "Avvocato",
-        "context": "Consulenza legale e protezione dei dati",
-        "detail": "Aprile 2014 – Novembre 2019",
-        "date": "Giugno 2024",
-        "salutation": "A chi di competenza:",
-        "closing": "Cordiali saluti,",
+        "role": "Libera professionista nel settore dei servizi digitali",
+        "context": "Libera professionista nel settore dei servizi digitali",
+        "detail": "2 anni e 2 mesi",
+        "location": "Terme Vigliatore, ME, Sicilia",
+        "date": "Dicembre 2026",
+        "salutation": "",
+        "closing": "",
         "body": [
-          "Con la presente desidero esprimere la mia raccomandazione professionale nei confronti di Juan Matías Coria, con il quale ho lavorato direttamente da aprile 2014 a novembre 2019 nella città di Mendoza.",
-          "Per ragioni di riservatezza professionale e in virtù di accordi di non divulgazione (NDA), non è opportuno indicare la denominazione né i dati interni dell’ente coinvolto. Posso tuttavia attestare che abbiamo collaborato presso un importante studio legale, dove il mio compito consisteva nel definire le linee guida legali per la protezione delle informazioni sensibili, consentendogli di svolgere attività tecnologiche e infrastrutturali nel rispetto di rigorosi standard di sicurezza.",
-          "Durante tutto quel periodo, Matías si è distinto per la prudenza di giudizio, il rispetto delle gerarchie e dei protocolli interni e una gestione rigorosa degli ambienti critici. Di fronte a imprevisti tecnici o situazioni di forte pressione, ha sempre dato la priorità all’integrità dei dati e al rispetto delle direttive concordate.",
-          "Lo raccomando senza riserve a gruppi di lavoro o organizzazioni che richiedano discrezione, ordine operativo e affidabilità tecnica nella gestione delle informazioni riservate."
+          "Da ottobre 2024 mi avvalgo della consulenza di Matías per diversi aspetti legati ai miei servizi digitali. Il suo supporto mi ha permesso di individuare opportunità di miglioramento, adottare nuovi strumenti tecnologici e adeguare le mie risorse all’evoluzione della mia attività professionale. Mi ha inoltre fornito consulenza nella scelta e nell’acquisto di apparecchiature informatiche, tenendo conto delle mie esigenze e delle risorse disponibili. Apprezzo in particolare la sua professionalità, disponibilità e competenza tecnica."
         ]
       }
     }
   },
   {
     "id": "ezequiel-quiroga",
+    "sortDate": "2024-08",
     "photo": "assets/img/references/ezequiel.png",
     "type": "letter",
     "name": "Ezequiel Quiroga",
@@ -107,50 +104,8 @@
     }
   },
   {
-    "id": "juan-pablo-maure",
-    "photo": "assets/img/references/juan-pablo.png",
-    "type": "testimonial",
-    "name": "Juan Pablo Maure",
-    "email": "jpablomaure@gmail.com",
-    "detailType": "relationship",
-    "locales": {
-      "es": {
-        "role": "Contador",
-        "context": "Contador",
-        "detail": "8 años de relación profesional",
-        "date": "Junio de 2024",
-        "salutation": "",
-        "closing": "",
-        "body": [
-          "“Trabajo con Matías hace 8 años y siempre respondió con la misma seriedad. Cumple con lo que pacta, es ordenado y resuelve sin vueltas. Lo he recomendado a colegas y clientes porque no es fácil dar con alguien tan confiable.”"
-        ]
-      },
-      "en": {
-        "role": "Accountant",
-        "context": "Accountant",
-        "detail": "8 years of professional association",
-        "date": "June 2024",
-        "salutation": "",
-        "closing": "",
-        "body": [
-          "“I have worked with Matías for 8 years, and he has always shown the same professionalism. He delivers on what he agrees to do, is organized and solves problems without fuss. I have recommended him to colleagues and clients because it is not easy to find someone so reliable.”"
-        ]
-      },
-      "it": {
-        "role": "Commercialista",
-        "context": "Commercialista",
-        "detail": "8 anni di rapporto professionale",
-        "date": "Giugno 2024",
-        "salutation": "",
-        "closing": "",
-        "body": [
-          "“Lavoro con Matías da 8 anni e ha sempre dimostrato la stessa serietà. Rispetta gli accordi, è organizzato e risolve i problemi senza complicazioni. L’ho raccomandato a colleghi e clienti perché non è facile trovare una persona così affidabile.”"
-        ]
-      }
-    }
-  },
-  {
     "id": "veronica-bermudez",
+    "sortDate": "2024-07",
     "photo": "assets/img/references/veronica.png",
     "type": "testimonial",
     "name": "Verónica Bermúdez",
@@ -194,6 +149,7 @@
   },
   {
     "id": "miguel-ullo",
+    "sortDate": "2024-07",
     "photo": "assets/img/references/miguel.png",
     "type": "testimonial",
     "name": "Miguel Ullo",
@@ -231,6 +187,103 @@
         "closing": "",
         "body": [
           "“Matías mi offre consulenza sia a livello personale sia per il mio negozio su tutto ciò che riguarda l’acquisto di apparecchiature e materiali di consumo. Ha un ottimo criterio nel consigliarmi esattamente cosa conviene acquistare in base alle mie esigenze, senza farmi spendere più del necessario. Mi spiega sempre le cose con chiarezza e rapidità. È una persona di cui mi fido completamente e che raccomando senza esitazione alla mia rete di contatti.”"
+        ]
+      }
+    }
+  },
+  {
+    "id": "juan-pablo-torrisi",
+    "sortDate": "2024-06",
+    "photo": "assets/img/references/candido.png",
+    "type": "letter",
+    "name": "Juan Pablo Torrisi",
+    "email": "juanpablotorrisi@gmail.com",
+    "detailType": "period",
+    "locales": {
+      "es": {
+        "role": "Abogado",
+        "context": "Asesoría Legal y Protección de Datos",
+        "detail": "Abril 2014 – Noviembre 2019",
+        "date": "Junio de 2024",
+        "salutation": "A quien corresponda:",
+        "closing": "Atentamente,",
+        "body": [
+          "Dejo constancia de mi recomendación profesional respecto de Juan Matías Coria, con quien trabajé de manera directa entre abril de 2014 y noviembre de 2019 en la ciudad de Mendoza.",
+          "Por razones de reserva profesional y acuerdos de confidencialidad (NDA), no corresponde mencionar la denominación ni datos internos de la entidad involucrada. Sí puedo acreditar que colaboramos conjuntamente para un estudio jurídico de relevancia, donde mi función consistió en definir los lineamientos legales para la protección de la información sensible, permitiendo que él ejecutara las tareas de tecnología e infraestructura bajo estrictos estándares de seguridad.",
+          "Durante todo ese ciclo, Matías se destacó por su criterio prudente, el respeto a las jerarquías y protocolos internos, y un manejo riguroso de los entornos críticos. Ante contingencias técnicas o escenarios de presión, priorizó siempre la integridad de los datos y el cumplimiento de las pautas acordadas.",
+          "Lo recomiendo sin reservas para equipos u organizaciones que requieran discreción, orden operativo y confiabilidad técnica en el trato de información confidencial."
+        ]
+      },
+      "en": {
+        "role": "Lawyer",
+        "context": "Legal Advisory and Data Protection",
+        "detail": "April 2014 – November 2019",
+        "date": "June 2024",
+        "salutation": "To whom it may concern:",
+        "closing": "Sincerely,",
+        "body": [
+          "I hereby formally recommend Juan Matías Coria, with whom I worked directly between April 2014 and November 2019 in the city of Mendoza.",
+          "For reasons of professional confidentiality and non-disclosure agreements (NDA), it would be inappropriate to disclose the name or internal details of the entity involved. I can, however, confirm that we collaborated at a prominent law firm, where my role was to establish the legal guidelines for the protection of sensitive information, enabling him to carry out technology and infrastructure tasks under strict security standards.",
+          "Throughout that period, Matías stood out for his sound, prudent judgment, respect for internal hierarchies and protocols, and rigorous handling of critical environments. In the face of technical contingencies or high-pressure situations, he always prioritized data integrity and compliance with the agreed guidelines.",
+          "I recommend him without reservation to teams or organizations that require discretion, operational discipline and technical reliability when handling confidential information."
+        ]
+      },
+      "it": {
+        "role": "Avvocato",
+        "context": "Consulenza legale e protezione dei dati",
+        "detail": "Aprile 2014 – Novembre 2019",
+        "date": "Giugno 2024",
+        "salutation": "A chi di competenza:",
+        "closing": "Cordiali saluti,",
+        "body": [
+          "Con la presente desidero esprimere la mia raccomandazione professionale nei confronti di Juan Matías Coria, con il quale ho lavorato direttamente da aprile 2014 a novembre 2019 nella città di Mendoza.",
+          "Per ragioni di riservatezza professionale e in virtù di accordi di non divulgazione (NDA), non è opportuno indicare la denominazione né i dati interni dell’ente coinvolto. Posso tuttavia attestare che abbiamo collaborato presso un importante studio legale, dove il mio compito consisteva nel definire le linee guida legali per la protezione delle informazioni sensibili, consentendogli di svolgere attività tecnologiche e infrastrutturali nel rispetto di rigorosi standard di sicurezza.",
+          "Durante tutto quel periodo, Matías si è distinto per la prudenza di giudizio, il rispetto delle gerarchie e dei protocolli interni e una gestione rigorosa degli ambienti critici. Di fronte a imprevisti tecnici o situazioni di forte pressione, ha sempre dato la priorità all’integrità dei dati e al rispetto delle direttive concordate.",
+          "Lo raccomando senza riserve a gruppi di lavoro o organizzazioni che richiedano discrezione, ordine operativo e affidabilità tecnica nella gestione delle informazioni riservate."
+        ]
+      }
+    }
+  },
+  {
+    "id": "juan-pablo-maure",
+    "sortDate": "2024-06",
+    "photo": "assets/img/references/juan-pablo.png",
+    "type": "testimonial",
+    "name": "Juan Pablo Maure",
+    "email": "jpablomaure@gmail.com",
+    "detailType": "relationship",
+    "locales": {
+      "es": {
+        "role": "Contador",
+        "context": "Contador",
+        "detail": "8 años de relación profesional",
+        "date": "Junio de 2024",
+        "salutation": "",
+        "closing": "",
+        "body": [
+          "“Trabajo con Matías hace 8 años y siempre respondió con la misma seriedad. Cumple con lo que pacta, es ordenado y resuelve sin vueltas. Lo he recomendado a colegas y clientes porque no es fácil dar con alguien tan confiable.”"
+        ]
+      },
+      "en": {
+        "role": "Accountant",
+        "context": "Accountant",
+        "detail": "8 years of professional association",
+        "date": "June 2024",
+        "salutation": "",
+        "closing": "",
+        "body": [
+          "“I have worked with Matías for 8 years, and he has always shown the same professionalism. He delivers on what he agrees to do, is organized and solves problems without fuss. I have recommended him to colleagues and clients because it is not easy to find someone so reliable.”"
+        ]
+      },
+      "it": {
+        "role": "Commercialista",
+        "context": "Commercialista",
+        "detail": "8 anni di rapporto professionale",
+        "date": "Giugno 2024",
+        "salutation": "",
+        "closing": "",
+        "body": [
+          "“Lavoro con Matías da 8 anni e ha sempre dimostrato la stessa serietà. Rispetta gli accordi, è organizzato e risolve i problemi senza complicazioni. L’ho raccomandato a colleghi e clienti perché non è facile trovare una persona così affidabile.”"
         ]
       }
     }

@@ -80,6 +80,8 @@
 
   function renderDocument(reference) {
     const content = localize(reference);
+    const location = content.location || label("references_mendoza");
+    const originalLanguage = reference.originalLanguage || "es";
     title.textContent = typeLabel(reference);
     const article = element("article", "reference-doc");
     article.lang = window.currentLanguage;
@@ -91,11 +93,11 @@
     const metadata = element("dl", "reference-doc__metadata");
     addMetadata(metadata, "references_referee", `${reference.name} (${content.role})`);
     addMetadata(metadata, `references_${reference.detailType}`, content.detail);
-    addMetadata(metadata, "references_location", label("references_mendoza"));
+    addMetadata(metadata, "references_location", location);
     addMetadata(metadata, "references_contact", reference.email);
     article.append(metadata);
 
-    article.append(element("p", "reference-doc__date", `${label("references_mendoza")} — ${content.date}`));
+    article.append(element("p", "reference-doc__date", `${location} — ${content.date}`));
     const text = element("div", "reference-doc__text");
     if (content.salutation) text.append(element("p", "", content.salutation));
     for (const paragraph of content.body) text.append(element("p", "", paragraph));
@@ -106,13 +108,14 @@
     signature.append(
       element("strong", "", reference.name),
       element("span", "", reference.detailType === "business" ? `${content.role} · ${content.context}` : content.role),
-      element("span", "", label("references_mendoza")),
+      element("span", "", location),
       element("span", "reference-doc__email", reference.email)
     );
     article.append(signature);
 
-    if (window.currentLanguage !== "es") {
-      article.append(element("p", "reference-doc__translation", label("references_translation")));
+    if (window.currentLanguage !== originalLanguage) {
+      const translationKey = originalLanguage === "it" ? "references_translation_it" : "references_translation";
+      article.append(element("p", "reference-doc__translation", label(translationKey)));
     }
     body.replaceChildren(article);
   }
@@ -167,7 +170,11 @@
       if (!response.ok) throw new Error("Could not load references.json");
       const data = await response.json();
       if (!Array.isArray(data)) throw new Error("Invalid references.json format");
-      references = data;
+      // ISO year-month order, with letters before testimonials for equal months.
+      references = data.sort((a, b) =>
+        (b.sortDate || "").localeCompare(a.sortDate || "") ||
+        Number(b.type === "letter") - Number(a.type === "letter")
+      );
     } catch (error) {
       console.error("Professional references could not be loaded:", error);
       loadError = true;
